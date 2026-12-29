@@ -1,0 +1,112 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1594 >>
+stream
+BT
+50 780 Td
+/F2 20 Tf
+(HR Tools: One Example Guide) Tj
+0 -30 Td
+/F1 11 Tf
+(By the HRToolsHub team) Tj
+0 -18 Td
+/F1 11 Tf
+0 -18 Td
+/F2 14 Tf
+(One worked example: salary to hourly pay) Tj
+0 -21 Td
+/F1 11 Tf
+(Annual salary: $52,000) Tj
+0 -18 Td
+/F1 11 Tf
+(Hours per week: 40) Tj
+0 -18 Td
+/F1 11 Tf
+(Weeks per year: 52) Tj
+0 -18 Td
+/F1 11 Tf
+(Hours per year: 40 x 52 = 2,080) Tj
+0 -18 Td
+/F1 11 Tf
+(Hourly pay before tax: $52,000 / 2,080 = $25.00 an hour) Tj
+0 -18 Td
+/F1 11 Tf
+(Weekly pay before tax: $25.00 x 40 = $1,000) Tj
+0 -18 Td
+/F1 11 Tf
+(Pay every two weeks before tax: $1,000 x 2 = $2,000) Tj
+0 -18 Td
+/F1 11 Tf
+0 -18 Td
+/F2 14 Tf
+(Check it yourself) Tj
+0 -21 Td
+/F1 11 Tf
+(Divide the annual salary by hours per week times weeks per year.) Tj
+0 -18 Td
+/F1 11 Tf
+(If hours or weeks change, the hourly rate changes too. At 37.5 hours) Tj
+0 -18 Td
+/F1 11 Tf
+(a week for 52 weeks, the divisor is 1,950 hours and the same) Tj
+0 -18 Td
+/F1 11 Tf
+($52,000 salary pays $26.67 an hour before tax.) Tj
+0 -18 Td
+/F1 11 Tf
+0 -18 Td
+/F2 14 Tf
+(How figures are checked) Tj
+0 -21 Td
+/F1 11 Tf
+(Rules on HRToolsHub come from official sources named on the page,) Tj
+0 -18 Td
+/F1 11 Tf
+(such as the Internal Revenue Service, the Bureau of Labor Statistics) Tj
+0 -18 Td
+/F1 11 Tf
+(and the Department of Labor. Calculator results show the formula) Tj
+0 -18 Td
+/F1 11 Tf
+(so you can repeat the arithmetic by hand.) Tj
+0 -18 Td
+/F1 11 Tf
+0 -18 Td
+/F1 11 Tf
+(General information only, not legal or tax advice.) Tj
+0 -18 Td
+/F1 11 Tf
+(Full calculator: hrtoolshub.com/salary-to-hourly-calculator/) Tj
+0 -18 Td
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2042
+%%EOF

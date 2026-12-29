@@ -383,3 +383,56 @@ Method: Google hl=en gl=us, SBMM Free plan; Keywords tab volume/CPC/trend and lo
 - Fitted on page 27 Dec: $25 an hour yearly salary card ($52,000 = 25 x 2,080), California named in by-state card. Already present: monthly, after tax, overtime, hourly to salary, $60,000/$50,000 examples.
 - Excluded branded/local/non-US: Indeed (brand), near me/NYC (local intent, gross formula is national), Australia/Canada/UK (non-US).
 - Status: SBMM OBTAINED 27 Dec. Free-plan locks noted above.
+
+## Fix pass 30 Dec 2026 (design unchanged, local only)
+
+Applied on the tool page, design/template untouched except the removals and calculator controls named below:
+
+- $75,000 worked card: weekly pay corrected to $75,000 / 52 = $1,442.31 (was $1,442.40 from the rounded $36.06 x 40). $1,442.40 now appears nowhere on the page; table row already read $1,442.31.
+- PDF regenerated: salary-to-hourly-one-example-guide.pdf, 1 page, "Sample PDF for owner review" line removed. Monthly/weekly/hourly starting points added with the same verified figures ($4,000/mo = $23.08/hr; $1,000/wk = $52,000/yr; $25/hr = $52,000/yr). Byline: HRToolsHub team, figures checked 30 December 2026.
+- Calculator validation: amount (salary/monthly/weekly/hourly) must be $0 or more, hours per week 1-168, paid weeks 1-52, overtime not negative. Invalid input shows a clear role=alert message naming the limit, marks the field aria-invalid, and clears the old result (hourly, weekly, biweekly, semimonthly, monthly, annual, hours, hero snapshot and chart all cleared to a dash/empty) so no stale figure stays on screen. Fixing the input restores results.
+- Calculator modes added: Annual salary (existing, numbers unchanged: $52,000 = $25.00/hr, $60,000 = $28.85/hr, $60,000 + 5 overtime hrs = $71,250/yr and $1,370.19/wk), Monthly salary (x12), Weekly pay (x paid weeks), Hourly to salary (x paid hours, main result shows yearly salary). Switching mode converts the current amount to the equivalent in the new mode. Presets still set annual mode.
+- Visitor wording: "Searches related to this calculator" / "Questions from related searches" replaced with H2 "More pay conversion questions" (eyebrow "More questions", section id #more-pay-questions). No related-searches wording anywhere in visitor copy.
+- Inline questions reduced 8 to 7: the "Is the result gross or net pay?" card removed as a duplicate of the after-tax card. Bento rows rebalanced so no empty slot remains.
+- H4 related terms added as real headings from the locked related pool: "Salaried vs hourly: a quick check", "Salary bands, converted" ($50,000-$60,000 = $24.04-$28.85/hr), "40/hr salary, worked out" ($1,600/wk, $83,200/yr). Off-intent related terms (vp salary, average salary in mn) still not forced onto the page.
+- Video blocks removed: the "Video walkthrough space" card beside the calculator and the Listen player block under the questions section, with their unused CSS. Calculator card now spans the full shell width. Listen button in the hero toolbar remains.
+- Shared footer with real absolute links: /, /pay-and-salary/, /salary-to-hourly-calculator/, /event-workforce-management-software/, /how-many-hours-is-part-time/, /about/, /contact/, /privacy/, /terms/. All targets exist locally.
+- TOC/shortcut anchors verified against section ids (#calculator, #chart, #more-pay-questions, #faq); section ids added for #monthly, #common-mistakes, #problems, #related-pages, #worked-examples. No missing anchor.
+- Byline added under the direct answer and in the footer: "By the HRToolsHub team - Figures checked 30 December 2026". Schema dateModified 2026-12-30.
+- Ask guide matcher unchanged and re-confirmed: known question ($60,000 a year hourly) returns the FAQ answer ($28.85); unknown/off-topic questions refuse with "I do not know that from this page."
+
+### Expanded PAA: separate session note
+
+Expanded PAA (12-15 questions) capture is a SEPARATE session item, alag se hoga. It was not captured in this fix pass and no verbatim expanded PAA is claimed here. Existing evidence stands as labelled above: Google PAA was not shown on the captured SERP (26 Dec), SBMM showed 4 PAA questions (27 Dec), and the inline questions come from People Also Search / autocomplete / SBMM intents. When the expanded PAA session runs, its questions get mapped into the table below and the page updated from that evidence only.
+
+### Question mapping table (actual page, 30 Dec 2026)
+
+| Question | Placement | Also in FAQ | Source label |
+|---|---|---|---|
+| How much is a salary per hour after tax? | Inline card 1 | Yes, same wording | PAS/autocomplete intent, SBMM "after taxes" |
+| How do I convert salary to weekly pay? | Inline card 2 | Yes, same wording | PAS/autocomplete intent |
+| How does overtime change salary to hourly? | Inline card 3 | Yes, as "How does overtime affect the result?" | SBMM "with overtime" |
+| What if I work 37.5 hours a week? | Inline card 4 | Yes, same wording | Competitor FAQ theme |
+| Does paid time off change the hourly rate? | Inline card 5 | Yes, same wording | Competitor FAQ theme |
+| Does the state change the hourly conversion? | Inline card 6 | No | SBMM long-tail, California variant |
+| What is $25 an hour as a yearly salary? | Inline card 7 | No | SBMM PAA shown 27 Dec |
+| How do I convert salary to hourly pay? | FAQ only | - | SBMM PAA shown 27 Dec |
+| How much is 50,000 a year hourly? | FAQ only | - | SBMM PAA shown 27 Dec |
+| How much is 60,000 a year hourly? | FAQ only | - | SBMM PAA shown 27 Dec |
+| How much is 100,000 a year hourly? | FAQ only | - | Competitor FAQ theme |
+| Why is 2,080 hours used? | FAQ only | - | Competitor FAQ theme |
+| Is salary better than hourly? | FAQ only + H3 on page | - | Tertiary keyword |
+| What is a base salary? | FAQ only + H3 on page | - | Tertiary keyword |
+| How do I convert monthly salary to hourly? | FAQ only + H2 section | - | Secondary keyword, SBMM "monthly" |
+| How are weekly, biweekly and monthly pay worked out? | FAQ only | - | Competitor FAQ theme |
+| Can I download the example as a PDF? | FAQ only | - | Page tool feature |
+
+FAQ total 15: visible = schema = faq-data, exact text match re-verified 30 Dec. Inline questions 7.
+
+### Verification 30 Dec 2026 (static + node, local only)
+
+- Node harness ran the page calculator JS directly: annual $52k=$25.00, $60k=$28.85, $60k+5OT=$71,250/$1,370.19, $75k weekly=$1,442.31; monthly $4,000=$23.08/hr and $48,000/yr; weekly $1,000=$25.00/hr and $52,000/yr (x50 weeks = $50,000); hourly $25=$52,000/yr main result, +5OT=$61,750/yr and $1,187.50/wk; mode switching converts amounts (75,000 annual to 6,250 monthly). All PASS.
+- Invalid cases in node: negative salary, hours 0, hours 169, weeks 0, weeks 53, empty salary, empty hours, negative overtime: each shows the limit message and clears the previous result and chart. Boundaries valid: salary $0, hours 1 and 168, weeks 1 and 52. Recovery after invalid restores $25.00. All PASS.
+- Python recompute of every figure above matches to the cent.
+- Static: one H1 "Salary to Hourly Calculator", title 50 chars, meta 144 chars, FAQ 15=15=15 exact, inline 7, H4 x3, footer 9 real links all resolving locally, anchors 0 missing, leak scan 0 (SERP/PAA/related searches/keyword/volume/sample/owner review/video/walkthrough/em dash), PDF 1 page with no owner-review line.
+- Not checked: rendered desktop/mobile visual, real browser click-through, live site (local only, not pushed).

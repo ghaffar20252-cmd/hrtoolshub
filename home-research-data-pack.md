@@ -274,3 +274,39 @@ Method: Google hl=en gl=us, SBMM Free plan. Keywords tab volume/CPC/trend and lo
 - Fitted on page 27 Dec: HR tools for recruitment, HR AI tools, HR analytics tools and HR metrics cards added in existing guide-card style. Already present: HR tools list, free HR tools, HR software, HR activities.
 - Excluded branded/navigational, NOT targeted: HR tools Disney, hr tools phillips 66, hr tools barnes and noble (employer portals). HR Toolbox/HRMS/top/best variants kept as evidence related terms, not forced as headings.
 - Status: SBMM OBTAINED 27 Dec. Free-plan locks remain: Keywords tab volume/CPC/trend per related term and long-tail detail locked.
+
+---
+
+# Home Fix Pass — 30 Dec 2026
+
+Note on PAA evidence: the expanded PAA capture was a separate session from this fix pass. This pass did not re-capture Google PAA, AI Overview or People Also Search, and does not claim to. Inline questions below are mapped to the evidence already in this pack: the SBMM PAA list obtained 27 Dec 2026 (top 10 HR analytics tools, most common HR softwares, 5 key HR metrics, 7 major HR activities) and competitor FAQ themes fetched 26 Dec 2026 (Workable, Pocketsquare, Soteria HR). Wording on the page is the site's own; no verbatim Google PAA claim is made.
+
+## Inline question mapping table (7 inline, down from 10)
+
+| # | Inline question on page | Section | Evidence source in this pack | Answer fitted |
+|---|---|---|---|---|
+| 1 | What are HR tech tools? | People also ask about HR tools | Competitor FAQ themes, 26 Dec 2026 | Definition across recruiting, payroll, onboarding, performance, engagement |
+| 2 | What are the 7 major HR activities? | People also ask about HR tools | SBMM PAA, 27 Dec 2026 | Complete 7 list: recruitment and selection, onboarding, training and development, performance management, compensation and benefits, employee relations, compliance and workplace safety |
+| 3 | What are the top HR analytics tools? | People also ask about HR tools | SBMM PAA, 27 Dec 2026 | Dedicated people analytics vs suite reporting, judged on metrics, data quality, permissions, export; no vendor ranking claimed |
+| 4 | What is the most popular HR software? | People also ask about HR tools | SBMM PAA "most common HR softwares", 27 Dec 2026 | No single most popular product; size and main problem decide; confirm pricing with vendor |
+| 5 | What are the 5 key HR metrics? | More questions people ask | SBMM PAA, 27 Dec 2026 | Turnover rate, time to hire, cost per hire, absenteeism rate, employee engagement |
+| 6 | Which type of HR software do I actually need? | More questions people ask | Competitor FAQ themes, 26 Dec 2026 | Core HR vs payroll vs specialist by main problem |
+| 7 | What is the difference between HRIS and HR software? | More questions people ask | Competitor FAQ themes, 26 Dec 2026 | HR software is the broad term; HRIS is the employee record type |
+
+Removed from inline (10 to 7): What is HR process, HR tools for recruitment card, HR AI tools card, suite vs separate tools, best HR administration tools for a small business. Recruitment and AI remain covered in the types list and common problems sections.
+
+## Fixes applied 30 Dec 2026
+- Title set exactly: HR Tools 2027: Free Calculators and HR Guides | HRToolsHub (58 chars). Meta 132 chars. H1 "HR Tools" (1).
+- Ask guide matcher copied from the Salary to Hourly tool page logic: stopword set, question words score 2, answer words score 1, threshold score 4, Enter key submits. Unrelated questions answer "I do not know that from this page." Ask chips changed to questions that pass the threshold.
+- Every video block, panel and button removed: video card in the calculator section, player bar, play icon, video CSS and the data-video script. Calculator shell is now one full width column, no layout gap. Listen remains in the Share/Print/Listen toolbar.
+- Footer rebuilt as the shared clean footer with only real page links: Home /, Pay and Salary /pay-and-salary/, Salary to Hourly Calculator /salary-to-hourly-calculator/, Event Workforce Management Software /event-workforce-management-software/, How Many Hours Is Part Time /how-many-hours-is-part-time/, About /about/, Contact /contact/, Privacy /privacy/, Terms /terms/. No category name links to a wrong page; the same fix was applied to the Browse by topic cards (only the real Pay and Salary hub keeps a link) and the Event Workforce shortcut label.
+- Free PDF created: hr-tools-one-example-guide.pdf (one worked example, $52,000 to $25.00 an hour, figures checked line, no sample or owner wording), linked from the gradient panel as "Free PDF guide" and named in the free calculators FAQ answer.
+- Contents list added under the direct answer with anchor links to calculator, types, topics, problems, how to choose, start tools, people also ask, related pages, worked numbers and FAQ.
+- Byline added: By HRToolsHub team, with a how figures are checked line (official sources named on the page, formula shown with a worked example).
+- Templates section removed in full, including all template cards that linked to wrong pages. The worked numbers cards remain as their own section.
+- Unsourced claims removed or rewritten: "failures people report most" heading text, "New hires quit early", HR setup "in a couple of weeks" FAQ answer (now depends on data, modules and payroll checks, written vendor timeline, parallel payroll run), "ask about every week" frequency claim, and "date checked" wording where no date is shown.
+- Explore state resources card removed; quote panel now spans the full width with no gap.
+- FAQ visible, FAQ schema and faq-data kept in exact sync after every answer change (15 = 15 = 15).
+
+## Verification 30 Dec 2026 (static, local file)
+H1 count 1 ("HR Tools"); title exact as above; meta 132 chars (limit 154); FAQ visible 15 = schema 15 = faq-data 15, questions and answers exact match; inline PAA cards 7; leak terms in visitor text 0 (sample, planned, locked, 224, SBMM, video, methodology, template, state resources, owner); em dashes 0, en dashes 0; dead local links 0 excluding the four trust pages (/about/, /contact/, /privacy/, /terms/) which the parent is creating; footer links exactly the 9 listed pages plus the logo home link; contents anchors all resolve to section ids on the page; PDF exists and is linked; page script passes node --check; Ask matcher simulated: salary calculator, free software and setup questions answered from FAQ, unrelated questions (pizza, weather, stock price) refused with "I do not know that from this page". Santorini design unchanged apart from the removals above and the contents/byline additions in existing card style. Rendered screenshot check not re-run in this pass; static verification only, stated honestly. Local only, nothing pushed.

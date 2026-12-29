@@ -304,3 +304,29 @@ Method: Google hl=en gl=us, SBMM Free plan; Keywords tab volume/CPC/trend and lo
 - Fitted on page 27 Dec: Texas/Florida/New York named in state caution with no invented state rule, part time hours per week and full time vs part time wording. Already present: per week, California sourced note, 30/25/20 hour questions, considered part time.
 - Excluded branded/non-US: Walmart, Amazon (employer-specific, not targeted as headings), UK, Australia.
 - Status: SBMM OBTAINED 27 Dec. Free-plan locks noted above.
+
+---
+
+# Fix Pass — 30 Dec 2026 (local only, design unchanged, no push)
+
+## Expanded PAA session and mapping
+Source: live Google SERP capture 26 Dec 2026 (hl=en, gl=us), People Also Ask expanded in that session to 15 questions: is 32, 24, 20, 28, 25, 35, 15 and 29 hours part time; how many hours is considered part time; is 30 hours part time or full time; how many hours is full time; can part time work 40 hours; is 37.5 hours part time; California part time hours; maximum part time hours. No screenshot files attached (unchanged gap).
+Mapping to page: inline cards (32, 24, 20) in People also ask; inline cards (30, 40, 37.5, maximum) in More questions people ask; FAQ 15 covers all 15 expanded PAA questions (considered part time = FAQ 1 "How many hours is part time?", California = FAQ 14). Visible FAQ = FAQPage schema = faq-data, exact sync re-verified 30 Dec.
+
+## Reddit verified (supersedes Reddit NOT VERIFIED above)
+Capture file: competitor-reddit-2026-12-26.pdf beside this pack. Thread: r/jobs, "How many hours is part time?" Theme verified from capture text 30 Dec: it depends entirely on the employer; employers set their own part time line, usually under 35 or under 30ish hours; general range 15 to 25 hours mentioned; 2 to 3 days at 6 to 8 hours a day still part time; 35 hours over 5 days is 7 hours a day. Fitted on page as themes only (employer decides line in Part time job meaning; 2 to 3 days at 6 to 8 hours in the 20 hour worked example). No quotes, usernames or platform name on page.
+
+## Fixes applied 30 Dec
+- Internal notes deleted from page: "each one needs its own checked source. Until then" state caution and "not folded into this page, because their intent is different" sources note. State line added: "Check your state labor department for local rules."
+- Direct answer replaced with supplied text, 62 words (50 to 70 range, no adjustment needed).
+- Affordable Care Act limit "(employers with 50 or more full-time equivalents)" added in hero 30 hours card and checker verdict (static sub-line, both JS verdict branches and result sentence).
+- Typical ranges 15 to 25 / 20 to 30 / 30 to 34 kept with honest source label on page: common schedule ranges reported in employer and career guides, checked December 2026, typical schedules not legal definitions. Evidence source in this pack: AI Overview captured ranges from the 26 Dec live SERP session (cited ADP, DOL, Coursera, Netchex, Paylocity); AI Overview wording itself kept off the public page.
+- Worked example added: 20 hours a week over 5 days = 4 hours a day, 40 hours biweekly, 1,040 hours a year, about 87 a month; no federal legal minimum or maximum part time hours.
+- Video card removed; same layout slot now carries the free PDF card. Free PDF created: part-time-hours-one-example-guide.pdf (one page, 20 hour example, three lines, sources, byline), linked from PDF card and worked example.
+- Shared footer with real links: Home /, Pay and Salary /pay-and-salary/, Salary to Hourly Calculator /salary-to-hourly-calculator/, Event Workforce Software /event-workforce-management-software/, How Many Hours Is Part Time /how-many-hours-is-part-time/, About /about/, Contact /contact/, Privacy /privacy/, Terms /terms/ (written as relative ../ paths matching site pattern).
+- Contents (TOC) card added after shortcuts with anchor links; byline "By the HRToolsHub team, figures checked 25 December 2026" in TOC card and PDF.
+- Ask guide matcher: tool/checker-logic questions now refused with a pointer to the checker section; stopwords added and threshold raised to 4 so weak matches refuse instead of guessing. Suggestion chips still answer from FAQ data.
+- Schema dateModified updated to 2026-12-30. FAQ text unchanged.
+
+## Verification 30 Dec (static)
+Checker logic recomputed in Node with DOM stub (25, 29, 30, 32, 35, 40 hours), FAQ visible/schema/faq-data exact match, leak scan (internal terms, platform names, AI Overview/PAA wording, em dashes) zero, dead local links/anchors zero, direct answer 62 words, title/meta unchanged. Rendered screenshot and live click-through NOT done in this pass. Local only, not pushed, not approved.

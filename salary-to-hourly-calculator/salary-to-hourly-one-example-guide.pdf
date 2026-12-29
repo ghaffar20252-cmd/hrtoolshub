@@ -6,47 +6,57 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 1348 >>
+<< /Length 2065 >>
 stream
-BT /F1 20 Tf 56 760 Td (HRToolsHub) Tj ET
-BT /F1 11 Tf 56 720 Td () Tj ET
-BT /F1 11 Tf 56 700 Td (Formula: hourly pay = annual salary / \(hours per week x weeks per year\).) Tj ET
-BT /F1 11 Tf 56 680 Td () Tj ET
-BT /F1 13 Tf 56 660 Td (Worked example) Tj ET
-BT /F1 11 Tf 56 640 Td (Annual salary: $52,000) Tj ET
-BT /F1 11 Tf 56 620 Td (Schedule: 40 hours per week, 52 weeks per year) Tj ET
-BT /F1 11 Tf 56 600 Td (Paid hours: 40 x 52 = 2,080 hours) Tj ET
-BT /F1 11 Tf 56 580 Td (Hourly pay: $52,000 / 2,080 = $25.00 an hour before tax) Tj ET
-BT /F1 11 Tf 56 560 Td (Weekly pay: $52,000 / 52 = $1,000.00) Tj ET
-BT /F1 11 Tf 56 540 Td (Biweekly pay: $1,000.00 x 2 = $2,000.00) Tj ET
-BT /F1 11 Tf 56 520 Td (Monthly pay: $52,000 / 12 = $4,333.33) Tj ET
-BT /F1 11 Tf 56 500 Td () Tj ET
-BT /F1 13 Tf 56 480 Td (Check your own salary) Tj ET
-BT /F1 11 Tf 56 460 Td (1. Write your annual base salary.) Tj ET
-BT /F1 11 Tf 56 440 Td (2. Multiply your hours per week by paid weeks per year.) Tj ET
-BT /F1 11 Tf 56 420 Td (3. Divide salary by paid hours.) Tj ET
-BT /F1 11 Tf 56 400 Td () Tj ET
-BT /F1 11 Tf 56 380 Td (Results are gross pay before tax and deductions.) Tj ET
-BT /F1 11 Tf 56 360 Td (Overtime rule source: US Department of Labor, dol.gov overtime page,) Tj ET
-BT /F1 11 Tf 56 340 Td (checked 25 December 2026. Sample PDF for owner review.) Tj ET
+BT /F2 20 Tf 56 742 Td (HRToolsHub) Tj ET
+BT /F2 14 Tf 56 704 Td (Salary to Hourly Calculator: one worked example) Tj ET
+BT /F1 11 Tf 56 647 Td (Formula: hourly pay = annual salary / \(hours per week x weeks per year\).) Tj ET
+BT /F2 13 Tf 56 599 Td (Worked example) Tj ET
+BT /F1 11 Tf 56 576 Td (Annual salary: $52,000) Tj ET
+BT /F1 11 Tf 56 555 Td (Schedule: 40 hours per week, 52 weeks per year) Tj ET
+BT /F1 11 Tf 56 534 Td (Paid hours: 40 x 52 = 2,080 hours) Tj ET
+BT /F1 11 Tf 56 513 Td (Hourly pay: $52,000 / 2,080 = $25.00 an hour before tax) Tj ET
+BT /F1 11 Tf 56 492 Td (Weekly pay: $52,000 / 52 = $1,000.00) Tj ET
+BT /F1 11 Tf 56 471 Td (Biweekly pay: $1,000.00 x 2 = $2,000.00) Tj ET
+BT /F1 11 Tf 56 440 Td (Monthly pay: $52,000 / 12 = $4,333.33) Tj ET
+BT /F2 13 Tf 56 415 Td (Starting from monthly, weekly or hourly pay) Tj ET
+BT /F1 11 Tf 56 392 Td (Monthly salary: multiply by 12 first. $4,000 a month is $48,000 a year,) Tj ET
+BT /F1 11 Tf 56 371 Td (which is $48,000 / 2,080 = $23.08 an hour at 40 hours a week.) Tj ET
+BT /F1 11 Tf 56 350 Td (Weekly pay: multiply by paid weeks. $1,000 a week for 52 weeks is) Tj ET
+BT /F1 11 Tf 56 329 Td ($52,000 a year, or $25.00 an hour at 40 hours a week.) Tj ET
+BT /F1 11 Tf 56 308 Td (Hourly rate: multiply by paid hours. $25 an hour x 2,080 hours is) Tj ET
+BT /F1 11 Tf 56 277 Td ($52,000 a year before tax.) Tj ET
+BT /F2 13 Tf 56 252 Td (Check your own salary) Tj ET
+BT /F1 11 Tf 56 229 Td (1. Write your annual base salary, or convert monthly, weekly or hourly) Tj ET
+BT /F1 11 Tf 56 208 Td (    pay to a yearly figure first.) Tj ET
+BT /F1 11 Tf 56 187 Td (2. Multiply your hours per week by paid weeks per year.) Tj ET
+BT /F1 11 Tf 56 156 Td (3. Divide salary by paid hours.) Tj ET
+BT /F1 11 Tf 56 135 Td (Results are gross pay before tax and deductions.) Tj ET
+BT /F1 11 Tf 56 114 Td (Overtime rule source: US Department of Labor, dol.gov overtime page,) Tj ET
+BT /F1 11 Tf 56 93 Td (checked 25 December 2026. Figures checked 30 December 2026) Tj ET
+BT /F1 11 Tf 56 72 Td (by the HRToolsHub team.) Tj ET
 endstream
 endobj
 5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
 xref
-0 6
+0 7
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000241 00000 n 
-0000001640 00000 n 
+0000000251 00000 n 
+0000002368 00000 n 
+0000002438 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 7 /Root 1 0 R >>
 startxref
-1710
+2513
 %%EOF

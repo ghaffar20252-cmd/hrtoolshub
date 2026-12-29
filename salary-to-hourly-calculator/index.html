@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Salary to Hourly Calculator 2027: Convert Pay Fast</title><meta name="description" content="Convert annual salary to hourly, weekly, biweekly and monthly pay. Free calculator with formula, salary chart, overtime option and one example PDF.">
+<title>Salary to Hourly Calculator 2027: Convert Pay Fast</title><meta name="description" content="Convert salary to hourly pay, or monthly, weekly and hourly pay back to salary. Free calculator with formula, chart, overtime and a PDF example.">
 <link rel="canonical" href="https://hrtoolshub.com/salary-to-hourly-calculator/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -124,14 +124,6 @@ p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;str
 .bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
 .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
 .bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
-.video-card{position:relative;overflow:hidden;border-radius:32px;min-height:100%;background:var(--navy);color:#fff;box-shadow:var(--shadow)}
-.video-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.video-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,42,91,.05),rgba(11,42,91,.9))}
-.video-copy{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:end;padding:30px}
-.play{width:64px;height:64px;border-radius:50%;border:1px solid rgba(255,255,255,.65);background:rgba(255,255,255,.16);backdrop-filter:blur(12px);color:#fff;display:grid;place-items:center;margin-bottom:auto}
-.video-copy h3{color:#fff;font-size:27px;margin:14px 0 8px;font-family:Fraunces,Georgia,serif;font-weight:600}
-.video-copy p{color:#dbeafe;margin:0}
-.video-tag{align-self:flex-start;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 11px;border-radius:999px;font-size:12px;font-weight:700}
 /* table */
 .table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
 table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
@@ -143,7 +135,7 @@ td strong{color:var(--blue)}
 /* two col prose */
 .split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
 .split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
-.prose h3{margin:26px 0 8px}.prose h3:first-child{margin-top:0}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
 /* quote + panel */
 .inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
 .quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
@@ -158,13 +150,6 @@ td strong{color:var(--blue)}
 .map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
 .mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
 .mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
-/* player */
-.player{margin-top:24px;background:rgba(255,253,249,.95);border:1px solid rgba(255,255,255,.95);border-radius:30px;padding:16px 20px;display:flex;align-items:center;gap:18px;box-shadow:12px 12px 30px rgba(174,156,128,.16)}
-.player img{width:64px;height:64px;border-radius:18px;object-fit:cover}
-.player strong{color:var(--navy);display:block}.player span{font-size:14px;color:var(--muted)}
-.player-controls{margin-left:auto;display:flex;align-items:center;gap:12px}
-.player-controls button{width:46px;height:46px;border-radius:50%;border:0;background:#eef5ff;color:var(--navy);display:grid;place-items:center}
-.player-controls button.main{width:58px;height:58px;background:var(--navy);color:#fff}
 /* faq */
 .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
 .faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
@@ -194,7 +179,7 @@ footer a:hover{color:#fff}
 .mobile-nav{display:none}
 .toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.video-card{min-height:380px}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
  body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
  .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
@@ -206,7 +191,6 @@ footer a:hover{color:#fff}
  .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
  .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
  .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
- .player{flex-wrap:wrap}.mascot-btn{bottom:96px}.mascot-panel{bottom:166px}
  .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
  .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
  .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
@@ -219,7 +203,7 @@ article.tool-card,article.guide-card,article.cat-card,article.card,article.platf
 article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 .guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Salary to Hourly Calculator: Convert Pay Fast", "description": "Convert annual salary to hourly, weekly, biweekly and monthly pay. Free calculator with formula, salary chart, overtime option and one example PDF.", "url": "https://hrtoolshub.com/salary-to-hourly-calculator/", "inLanguage": "en-US", "dateModified": "2026-12-26"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "Salary to Hourly Calculator", "item": "https://hrtoolshub.com/salary-to-hourly-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert salary to hourly pay?", "acceptedAnswer": {"@type": "Answer", "text": "Divide annual salary by hours per week times weeks per year. At 40 hours a week and 52 weeks, the divisor is 2,080 hours, so a 52,000 dollar salary equals 25 dollars an hour before tax."}}, {"@type": "Question", "name": "How much is 50,000 a year hourly?", "acceptedAnswer": {"@type": "Answer", "text": "At 40 hours a week for 52 weeks, 50,000 dollars a year equals 24.04 dollars an hour before tax."}}, {"@type": "Question", "name": "How much is 60,000 a year hourly?", "acceptedAnswer": {"@type": "Answer", "text": "At 40 hours a week for 52 weeks, 60,000 dollars a year equals 28.85 dollars an hour before tax."}}, {"@type": "Question", "name": "How much is 100,000 a year hourly?", "acceptedAnswer": {"@type": "Answer", "text": "At 40 hours a week for 52 weeks, 100,000 dollars a year equals 48.08 dollars an hour before tax."}}, {"@type": "Question", "name": "Why is 2,080 hours used?", "acceptedAnswer": {"@type": "Answer", "text": "2,080 is 40 hours a week times 52 weeks, the standard full time year. Change hours or weeks in the calculator if your schedule differs."}}, {"@type": "Question", "name": "How much is a salary per hour after tax?", "acceptedAnswer": {"@type": "Answer", "text": "This conversion is gross, before tax. After tax hourly pay depends on federal and state tax and deductions, so check a paycheck calculator for take home figures."}}, {"@type": "Question", "name": "How do I convert salary to weekly pay?", "acceptedAnswer": {"@type": "Answer", "text": "Divide annual salary by 52. A 52,000 dollar salary is 1,000 dollars gross a week; divide by your weekly hours for the hourly rate."}}, {"@type": "Question", "name": "How does overtime affect the result?", "acceptedAnswer": {"@type": "Answer", "text": "Paid overtime adds to yearly pay, raising the effective hourly rate. Enter weekly overtime hours in the calculator; unpaid extra hours lower your real rate instead."}}, {"@type": "Question", "name": "What if I work 37.5 hours a week?", "acceptedAnswer": {"@type": "Answer", "text": "Your divisor is 1,950 hours a year: 37.5 times 52. The same salary gives a higher hourly rate than at 40 hours, because fewer hours are being bought."}}, {"@type": "Question", "name": "Does paid time off change the hourly rate?", "acceptedAnswer": {"@type": "Answer", "text": "Paid time off sits inside annual salary, so divide by scheduled hours as usual. Unpaid leave reduces paid weeks and raises the rate per paid hour."}}, {"@type": "Question", "name": "Is salary better than hourly?", "acceptedAnswer": {"@type": "Answer", "text": "Salary gives steady checks and often paid leave; hourly pay rewards extra hours with overtime. Compare both at your real hours, including unpaid extra time."}}, {"@type": "Question", "name": "What is a base salary?", "acceptedAnswer": {"@type": "Answer", "text": "Base salary is the fixed annual amount before bonus, commission, overtime and benefits. Convert base alone for the base hourly rate, then add extras separately."}}, {"@type": "Question", "name": "How do I convert monthly salary to hourly?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply monthly salary by 12 for annual salary, then divide by hours per week times 52. At 40 hours, monthly pay of 4,500 dollars equals about 25.96 dollars an hour."}}, {"@type": "Question", "name": "How are weekly, biweekly and monthly pay worked out?", "acceptedAnswer": {"@type": "Answer", "text": "Weekly is salary divided by 52, biweekly by 26, twice monthly by 24 and monthly by 12. Each figure is gross pay for that period before deductions."}}, {"@type": "Question", "name": "Can I download the example as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The free one page PDF on this page works through a 52,000 dollar example step by step so you can check the method offline."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Salary to Hourly Calculator: Convert Pay Fast", "description": "Convert annual salary to hourly, weekly, biweekly and monthly pay. Free calculator with formula, salary chart, overtime option and one example PDF.", "url": "https://hrtoolshub.com/salary-to-hourly-calculator/", "inLanguage": "en-US", "dateModified": "2026-12-30"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "Salary to Hourly Calculator", "item": "https://hrtoolshub.com/salary-to-hourly-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert salary to hourly pay?", "acceptedAnswer": {"@type": "Answer", "text": "Divide annual salary by hours per week times weeks per year. At 40 hours a week and 52 weeks, the divisor is 2,080 hours, so a 52,000 dollar salary equals 25 dollars an hour before tax."}}, {"@type": "Question", "name": "How much is 50,000 a year hourly?", "acceptedAnswer": {"@type": "Answer", "text": "At 40 hours a week for 52 weeks, 50,000 dollars a year equals 24.04 dollars an hour before tax."}}, {"@type": "Question", "name": "How much is 60,000 a year hourly?", "acceptedAnswer": {"@type": "Answer", "text": "At 40 hours a week for 52 weeks, 60,000 dollars a year equals 28.85 dollars an hour before tax."}}, {"@type": "Question", "name": "How much is 100,000 a year hourly?", "acceptedAnswer": {"@type": "Answer", "text": "At 40 hours a week for 52 weeks, 100,000 dollars a year equals 48.08 dollars an hour before tax."}}, {"@type": "Question", "name": "Why is 2,080 hours used?", "acceptedAnswer": {"@type": "Answer", "text": "2,080 is 40 hours a week times 52 weeks, the standard full time year. Change hours or weeks in the calculator if your schedule differs."}}, {"@type": "Question", "name": "How much is a salary per hour after tax?", "acceptedAnswer": {"@type": "Answer", "text": "This conversion is gross, before tax. After tax hourly pay depends on federal and state tax and deductions, so check a paycheck calculator for take home figures."}}, {"@type": "Question", "name": "How do I convert salary to weekly pay?", "acceptedAnswer": {"@type": "Answer", "text": "Divide annual salary by 52. A 52,000 dollar salary is 1,000 dollars gross a week; divide by your weekly hours for the hourly rate."}}, {"@type": "Question", "name": "How does overtime affect the result?", "acceptedAnswer": {"@type": "Answer", "text": "Paid overtime adds to yearly pay, raising the effective hourly rate. Enter weekly overtime hours in the calculator; unpaid extra hours lower your real rate instead."}}, {"@type": "Question", "name": "What if I work 37.5 hours a week?", "acceptedAnswer": {"@type": "Answer", "text": "Your divisor is 1,950 hours a year: 37.5 times 52. The same salary gives a higher hourly rate than at 40 hours, because fewer hours are being bought."}}, {"@type": "Question", "name": "Does paid time off change the hourly rate?", "acceptedAnswer": {"@type": "Answer", "text": "Paid time off sits inside annual salary, so divide by scheduled hours as usual. Unpaid leave reduces paid weeks and raises the rate per paid hour."}}, {"@type": "Question", "name": "Is salary better than hourly?", "acceptedAnswer": {"@type": "Answer", "text": "Salary gives steady checks and often paid leave; hourly pay rewards extra hours with overtime. Compare both at your real hours, including unpaid extra time."}}, {"@type": "Question", "name": "What is a base salary?", "acceptedAnswer": {"@type": "Answer", "text": "Base salary is the fixed annual amount before bonus, commission, overtime and benefits. Convert base alone for the base hourly rate, then add extras separately."}}, {"@type": "Question", "name": "How do I convert monthly salary to hourly?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply monthly salary by 12 for annual salary, then divide by hours per week times 52. At 40 hours, monthly pay of 4,500 dollars equals about 25.96 dollars an hour."}}, {"@type": "Question", "name": "How are weekly, biweekly and monthly pay worked out?", "acceptedAnswer": {"@type": "Answer", "text": "Weekly is salary divided by 52, biweekly by 26, twice monthly by 24 and monthly by 12. Each figure is gross pay for that period before deductions."}}, {"@type": "Question", "name": "Can I download the example as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The free one page PDF on this page works through a 52,000 dollar example step by step so you can check the method offline."}}]}]}</script>
 <script type="application/json" id="faq-data">[{"q": "How do I convert salary to hourly pay?", "a": "Divide annual salary by hours per week times weeks per year. At 40 hours a week and 52 weeks, the divisor is 2,080 hours, so a 52,000 dollar salary equals 25 dollars an hour before tax."}, {"q": "How much is 50,000 a year hourly?", "a": "At 40 hours a week for 52 weeks, 50,000 dollars a year equals 24.04 dollars an hour before tax."}, {"q": "How much is 60,000 a year hourly?", "a": "At 40 hours a week for 52 weeks, 60,000 dollars a year equals 28.85 dollars an hour before tax."}, {"q": "How much is 100,000 a year hourly?", "a": "At 40 hours a week for 52 weeks, 100,000 dollars a year equals 48.08 dollars an hour before tax."}, {"q": "Why is 2,080 hours used?", "a": "2,080 is 40 hours a week times 52 weeks, the standard full time year. Change hours or weeks in the calculator if your schedule differs."}, {"q": "How much is a salary per hour after tax?", "a": "This conversion is gross, before tax. After tax hourly pay depends on federal and state tax and deductions, so check a paycheck calculator for take home figures."}, {"q": "How do I convert salary to weekly pay?", "a": "Divide annual salary by 52. A 52,000 dollar salary is 1,000 dollars gross a week; divide by your weekly hours for the hourly rate."}, {"q": "How does overtime affect the result?", "a": "Paid overtime adds to yearly pay, raising the effective hourly rate. Enter weekly overtime hours in the calculator; unpaid extra hours lower your real rate instead."}, {"q": "What if I work 37.5 hours a week?", "a": "Your divisor is 1,950 hours a year: 37.5 times 52. The same salary gives a higher hourly rate than at 40 hours, because fewer hours are being bought."}, {"q": "Does paid time off change the hourly rate?", "a": "Paid time off sits inside annual salary, so divide by scheduled hours as usual. Unpaid leave reduces paid weeks and raises the rate per paid hour."}, {"q": "Is salary better than hourly?", "a": "Salary gives steady checks and often paid leave; hourly pay rewards extra hours with overtime. Compare both at your real hours, including unpaid extra time."}, {"q": "What is a base salary?", "a": "Base salary is the fixed annual amount before bonus, commission, overtime and benefits. Convert base alone for the base hourly rate, then add extras separately."}, {"q": "How do I convert monthly salary to hourly?", "a": "Multiply monthly salary by 12 for annual salary, then divide by hours per week times 52. At 40 hours, monthly pay of 4,500 dollars equals about 25.96 dollars an hour."}, {"q": "How are weekly, biweekly and monthly pay worked out?", "a": "Weekly is salary divided by 52, biweekly by 26, twice monthly by 24 and monthly by 12. Each figure is gross pay for that period before deductions."}, {"q": "Can I download the example as a PDF?", "a": "Yes. The free one page PDF on this page works through a 52,000 dollar example step by step so you can check the method offline."}]</script>
 </head><body>
 <aside class="sidebar" aria-label="Site">
@@ -257,6 +241,7 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 <span class="eyebrow"><i></i>Pay calculator 2027</span>
 <h1>Salary to Hourly Calculator</h1>
 <p class="answer">To convert salary to hourly pay, divide annual salary by hours per week times weeks per year. A $52,000 salary at 40 hours a week for 52 weeks is $52,000 divided by 2,080 hours, which equals $25.00 an hour before tax, $1,000 a week, $2,000 biweekly and $4,333.33 a month.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Figures checked 30 December 2026</p>
 <p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
 <div class="hero-actions"><a class="btn btn-primary" href="#calculator">Use the calculator</a><a class="btn btn-glass" href="salary-to-hourly-one-example-guide.pdf" download>Free PDF example</a></div>
 </div>
@@ -290,32 +275,34 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 <nav class="shortcuts" aria-label="On this page">
 <a class="shortcut" href="#calculator"><img src="../assets/hr-team-1.jpg" alt="Calculator" loading="lazy">Calculator</a>
 <a class="shortcut" href="#chart"><img src="../assets/hr-team-2.jpg" alt="Salary chart" loading="lazy">Salary chart</a>
-<a class="shortcut" href="#related-searches"><img src="../assets/hr-team-3.jpg" alt="Related searches" loading="lazy">Related searches</a>
+<a class="shortcut" href="#more-pay-questions"><img src="../assets/hr-team-3.jpg" alt="More pay conversion questions" loading="lazy">More pay questions</a>
 <a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Questions" loading="lazy">Questions</a>
 </nav>
 
 <section class="section" id="calculator">
 <div class="section-head"><div><span class="eyebrow"><i></i>Free tool</span>
 <h2 style="margin-top:14px">Calculate your hourly pay</h2>
-<p>Enter salary, scheduled hours and paid weeks. Add paid overtime if it applies. Every figure is gross pay, before tax and deductions, and updates as you type.</p></div>
+<p>Start from annual salary, monthly salary, weekly pay or an hourly rate. Add scheduled hours, paid weeks and paid overtime if it applies. Every figure is gross pay, before tax and deductions, and updates as you type.</p></div>
 <a class="btn btn-soft" href="salary-to-hourly-one-example-guide.pdf" download>Free PDF example</a></div>
-<div class="calc-shell">
+<div class="calc-shell" style="grid-template-columns:1fr">
 <div class="calc-card">
 <div class="calc-form"><h3>Your salary and hours</h3>
-<p class="note">Formula: hourly pay = annual salary / (hours per week x weeks per year).</p>
+<p class="note">Formula: hourly pay = annual salary / (hours per week x weeks per year). Monthly pay is multiplied by 12, weekly pay by paid weeks, and an hourly rate by paid hours to reach the same yearly figure.</p>
+<div class="presets" aria-label="Input mode"><button type="button" data-mode="annual" class="active" aria-pressed="true">Annual salary</button><button type="button" data-mode="monthly" aria-pressed="false">Monthly salary</button><button type="button" data-mode="weekly" aria-pressed="false">Weekly pay</button><button type="button" data-mode="hourly" aria-pressed="false">Hourly to salary</button></div>
 <div class="presets" aria-label="Example salaries">
 <button type="button" data-preset="52000,40,52,0">$52,000 at 40 hrs</button>
 <button type="button" data-preset="60000,40,52,0">$60,000 at 40 hrs</button>
 <button type="button" data-preset="100000,37.5,52,0">$100,000 at 37.5 hrs</button>
 <button type="button" data-preset="60000,40,52,5">$60,000 plus overtime</button>
 </div>
-<div class="field"><label for="t-salary">Annual salary (USD)</label><div class="input-wrap"><span>$</span><input id="t-salary" type="number" value="52000" min="0" step="100"></div></div>
-<div class="field"><label for="t-hours">Scheduled hours per week</label><div class="input-wrap"><input id="t-hours" type="number" value="40" min="1" max="100" step="0.5"></div></div>
-<div class="field"><label for="t-weeks">Paid weeks per year</label><div class="input-wrap"><input id="t-weeks" type="number" value="52" min="1" max="52" step="1"></div></div>
-<div class="field"><label for="t-ot">Overtime hours per week (optional, paid at 1.5x)</label><div class="input-wrap"><input id="t-ot" type="number" value="0" min="0" max="60" step="0.5"></div></div>
+<div class="field"><label for="t-salary" id="t-amount-label">Annual salary (USD)</label><div class="input-wrap"><span>$</span><input id="t-salary" type="number" value="52000" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-hours">Scheduled hours per week</label><div class="input-wrap"><input id="t-hours" type="number" value="40" min="1" max="168" step="0.5" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-weeks">Paid weeks per year</label><div class="input-wrap"><input id="t-weeks" type="number" value="52" min="1" max="52" step="1" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-ot">Overtime hours per week (optional, paid at 1.5x)</label><div class="input-wrap"><input id="t-ot" type="number" value="0" min="0" step="0.5" inputmode="decimal" aria-describedby="t-error"></div></div>
+<p class="fineprint" id="t-error" role="alert" hidden style="color:#b91c1c;font-weight:700"></p>
 <p class="fineprint">Overtime, if entered, is added on top at one and one half times the hourly rate. Unpaid extra hours work the other way: enter your real weekly hours to see the lower true rate.</p>
 </div>
-<div class="results"><span class="label">Hourly pay before tax</span>
+<div class="results" aria-live="polite"><span class="label" id="t-result-label">Hourly pay before tax</span>
 <div class="net" id="t-hourly">$25.00</div>
 <span class="label" id="t-summary">on $52,000 a year at 40 hours a week</span>
 <div class="breakdown">
@@ -329,11 +316,6 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 <div id="t-chart" style="margin-top:18px" aria-label="Pay period chart"></div>
 <p class="fineprint" style="color:#bfdbfe">Chart compares weekly, biweekly and monthly gross pay from your inputs.</p>
 </div></div>
-<div class="video-card"><img src="../assets/hr-team-1.jpg" alt="People at work" loading="lazy">
-<div class="video-copy"><button class="play" type="button" onclick="listenPage()" aria-label="Listen to the direct answer"><svg class="icon" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg></button>
-<span class="video-tag">Video walkthrough space</span>
-<h3>How salary becomes hourly pay</h3>
-<p>A short visual walkthrough will sit here. Tap play to hear the direct answer now.</p></div></div>
 </div>
 </section>
 
@@ -346,7 +328,7 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 <p class="note" style="margin-top:14px">Computed 25 December 2026 from the formula above. Rounding is to the nearest cent, so weekly pay times 52 can differ from annual salary by a few cents.</p>
 </section>
 
-<section class="section">
+<section class="section" id="monthly">
 <div class="section-head"><div><span class="eyebrow"><i></i>Worked by hand</span>
 <h2 style="margin-top:14px">Monthly salary to hourly calculator, worked by hand</h2></div></div>
 <div class="split">
@@ -355,10 +337,16 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 <p>Biweekly and semimonthly pay sound alike but differ. Biweekly pay arrives every two weeks, 26 times a year. Semimonthly pay arrives twice a month, 24 times a year. A $2,500 semimonthly paycheck is $2,500 times 24, which is $60,000 a year, or $28.85 an hour at 40 hours a week. The same $2,500 paid biweekly would be $65,000 a year.</p>
 <h3>Is salary better than hourly?</h3>
 <p>Neither wins for everyone. Salary usually means steady pay across pay periods and, for exempt roles, no overtime pay for extra hours. Hourly pay usually means every hour is tracked and overtime is paid for covered nonexempt work over 40 hours in a workweek. Compare the true hourly rate, expected hours, overtime, paid leave and benefits together. Paid time off raises what you earn per hour actually worked: a $60,000 salary with 25 paid days off is earned over 1,880 worked hours, which is $31.91 per hour worked, against $28.85 per paid hour. Benefits count too. Add employer health insurance and retirement matching to the salary before dividing, or the comparison understates the salaried offer.</p>
+<h4>Salaried vs hourly: a quick check</h4>
+<p>Put both offers on the same hours before choosing. Convert the salary to an hourly rate at the hours the job really takes, then compare that rate, overtime, paid leave and benefits with the hourly offer.</p>
 <h3>What is a base salary?</h3>
 <p>Base salary is fixed annual pay before bonus, commission, overtime and benefits. Convert base salary first, then add variable pay separately so two job offers are compared on the same footing.</p>
+<h4>Salary bands, converted</h4>
+<p>A salary band converts end by end. A band of $50,000 to $60,000 at 40 hours a week for 52 weeks is $24.04 to $28.85 an hour before tax, so an offer near the bottom of the band can be compared with hourly roles straight away.</p>
 <h3>How does salary work when hours change?</h3>
 <p>The salary stays fixed while the true hourly rate moves. A $52,000 salary is $25.00 an hour at 40 hours a week, but $22.73 an hour if the real week is 44 hours for 52 weeks, because $52,000 divided by 2,288 hours equals $22.73.</p>
+<h4>40/hr salary, worked out</h4>
+<p>At $40 an hour for 40 hours a week, weekly pay is $1,600 and yearly pay is $40 times 2,080 hours, which equals $83,200 a year before tax. Fewer paid weeks lower the yearly total even though the hourly rate stays the same.</p>
 </div>
 <img class="side" src="../assets/hr-team-2.jpg" alt="HR team discussing pay" loading="lazy">
 </div>
@@ -381,7 +369,7 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 </div></div>
 </section>
 
-<section class="section">
+<section class="section" id="common-mistakes">
 <div class="section-head"><div><span class="eyebrow"><i></i>Watch out</span>
 <h2 style="margin-top:14px">Common mistakes</h2></div></div>
 <div class="grid g3">
@@ -391,7 +379,7 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 </div>
 </section>
 
-<section class="section">
+<section class="section" id="problems">
 <div class="section-head"><div><span class="eyebrow"><i></i>Real problems</span>
 <h2 style="margin-top:14px">Salary to hourly problems people run into</h2>
 <p>Three comparisons catch people out even when the basic division is right. Run each one at real hours before you accept an offer.</p></div></div>
@@ -402,10 +390,10 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 </div>
 </section>
 
-<section class="section" id="related-searches">
-<div class="section-head"><div><span class="eyebrow"><i></i>Related searches</span>
-<h2 style="margin-top:14px">Searches related to this calculator</h2>
-<p>Questions from related searches for this calculator, answered from the same formula. Each one is also covered in the questions below.</p></div></div>
+<section class="section" id="more-pay-questions">
+<div class="section-head"><div><span class="eyebrow"><i></i>More questions</span>
+<h2 style="margin-top:14px">More pay conversion questions</h2>
+<p>Pay conversion questions answered from the same formula, from after tax pay to a $25 hourly rate as a yearly salary.</p></div></div>
 <img class="banner" src="../assets/hr-team-2.jpg" alt="HR team at work" loading="lazy">
 <div class="bento">
 <div class="card featured"><img class="card-img" src="../assets/hr-team-2.jpg" alt="How much is a salary per hour after tax?" loading="lazy"><span class="tag">After tax</span><h3>How much is a salary per hour after tax?</h3><p>This calculator converts gross salary, before tax. After tax hourly pay depends on federal and state tax, Social Security, Medicare and deductions, so use a paycheck calculator for take home pay.</p></div>
@@ -413,21 +401,12 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 <div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="How does overtime change salary to hourly?" loading="lazy"><span class="tag">Overtime</span><h3>How does overtime change salary to hourly?</h3><p>If a salary covers regular hours and overtime is paid on top, total yearly pay rises. Enter overtime hours in the calculator to see the higher effective rate instead of dividing salary alone.</p></div>
 <div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="What if I work 37.5 hours a week?" loading="lazy"><span class="tag">37.5 hours</span><h3>What if I work 37.5 hours a week?</h3><p>Use 1,950 hours a year instead of 2,080: 37.5 times 52. A 52,000 dollar salary at 37.5 hours a week equals about 26.67 dollars an hour before tax.</p></div>
 <div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Does paid time off change the hourly rate?" loading="lazy"><span class="tag">Paid time off</span><h3>Does paid time off change the hourly rate?</h3><p>Paid time off is already inside annual salary, so the standard conversion still divides by scheduled hours. Unpaid weeks are different: fewer paid weeks raise the rate per hour actually paid.</p></div>
-<div class="card featured"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Is the result gross or net pay?" loading="lazy"><span class="tag">Gross or net</span><h3>Is the result gross or net pay?</h3><p>The result is gross pay, before taxes and benefit deductions. Net, or take home, hourly pay is lower and depends on your tax situation and state.</p></div>
-<div class="card wide"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Does the state change the hourly conversion?" loading="lazy"><span class="tag">By state</span><h3>Does the state change the hourly conversion?</h3><p>The gross conversion is the same in every state, including California: salary divided by hours. State tax changes take home pay, not the gross hourly rate, which is why state paycheck tools give different net figures. Some states also set a higher salary level for exempt status than the federal level, so overtime eligibility can change by state even when the gross conversion does not.</p></div>
-<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="What is $25 an hour as a yearly salary?" loading="lazy"><span class="tag">Hourly to salary</span><h3>What is $25 an hour as a yearly salary?</h3><p>At 40 hours a week for 52 weeks, $25 an hour equals $52,000 a year before tax: 25 times 2,080 hours. Fewer hours or unpaid weeks lower the yearly total.</p></div>
+<div class="card featured"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Does the state change the hourly conversion?" loading="lazy"><span class="tag">By state</span><h3>Does the state change the hourly conversion?</h3><p>The gross conversion is the same in every state, including California: salary divided by hours. State tax changes take home pay, not the gross hourly rate, which is why state paycheck tools give different net figures. Some states also set a higher salary level for exempt status than the federal level, so overtime eligibility can change by state even when the gross conversion does not.</p></div>
+<div class="card wide"><img class="card-img" src="../assets/hr-team-4.jpg" alt="What is $25 an hour as a yearly salary?" loading="lazy"><span class="tag">Hourly to salary</span><h3>What is $25 an hour as a yearly salary?</h3><p>At 40 hours a week for 52 weeks, $25 an hour equals $52,000 a year before tax: 25 times 2,080 hours. Fewer hours or unpaid weeks lower the yearly total.</p></div>
 </div>
-<div class="player">
-<img src="../assets/hr-team-3.jpg" alt="Payroll paperwork" loading="lazy">
-<div><strong>Listen: how salary becomes hourly pay</strong><span>Video walkthrough space, with the direct answer read aloud now.</span></div>
-<div class="player-controls">
-<button type="button" onclick="document.getElementById('calculator').scrollIntoView({behavior:'smooth'})" aria-label="Back to calculator"><svg class="icon" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-<button class="main" type="button" onclick="listenPage()" aria-label="Play the direct answer"><svg class="icon" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg></button>
-<button type="button" onclick="document.getElementById('faq').scrollIntoView({behavior:'smooth'})" aria-label="Go to questions"><svg class="icon" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
-</div></div>
 </section>
 
-<section class="section">
+<section class="section" id="related-pages">
 <div class="section-head"><div><span class="eyebrow"><i></i>Keep exploring</span>
 <h2 style="margin-top:14px">Related pages</h2></div></div>
 <div class="grid g3">
@@ -437,7 +416,7 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 </div>
 </section>
 
-<section class="section" style="padding-top:0"><div class="wrap"><div class="section-head reveal"><div><h2>Three conversions worked step by step</h2></div></div><div class="related reveal"><article class="guide-card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="From $75,000 a year to hourly" loading="lazy"><span class="chip">Yearly</span><h3>From $75,000 a year to hourly</h3><p>Step 1: hours a year are 40 x 52 = 2,080. Step 2: $75,000 / 2,080 = $36.06 an hour. Step 3: weekly pay is $36.06 x 40 = $1,442.40, and biweekly pay is $2,884.62 before tax and deductions.</p></article><article class="guide-card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="From $4,000 a month to hourly" loading="lazy"><span class="chip">Monthly</span><h3>From $4,000 a month to hourly</h3><p>Multiply by 12 first: $4,000 x 12 = $48,000 a year. Then divide by 2,080 hours: $48,000 / 2,080 = $23.08 an hour. Dividing the monthly figure by four weeks understates the rate, because most months hold more than four weeks.</p></article><article class="guide-card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Salary plus regular overtime" loading="lazy"><span class="chip">Overtime</span><h3>Salary plus regular overtime</h3><p>At $25 an hour with 5 overtime hours a week, pay is 40 x $25 plus 5 x $37.50, which is $1,187.50 a week. A flat $52,000 salary pays $1,000 a week, so the hourly job pays more when overtime is steady.</p></article></div></div></section>
+<section class="section" id="worked-examples" style="padding-top:0"><div class="wrap"><div class="section-head reveal"><div><h2>Three conversions worked step by step</h2></div></div><div class="related reveal"><article class="guide-card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="From $75,000 a year to hourly" loading="lazy"><span class="chip">Yearly</span><h3>From $75,000 a year to hourly</h3><p>Step 1: hours a year are 40 x 52 = 2,080. Step 2: $75,000 / 2,080 = $36.06 an hour. Step 3: weekly pay is $75,000 / 52 = $1,442.31, and biweekly pay is $2,884.62 before tax and deductions.</p></article><article class="guide-card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="From $4,000 a month to hourly" loading="lazy"><span class="chip">Monthly</span><h3>From $4,000 a month to hourly</h3><p>Multiply by 12 first: $4,000 x 12 = $48,000 a year. Then divide by 2,080 hours: $48,000 / 2,080 = $23.08 an hour. Dividing the monthly figure by four weeks understates the rate, because most months hold more than four weeks.</p></article><article class="guide-card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Salary plus regular overtime" loading="lazy"><span class="chip">Overtime</span><h3>Salary plus regular overtime</h3><p>At $25 an hour with 5 overtime hours a week, pay is 40 x $25 plus 5 x $37.50, which is $1,187.50 a week. A flat $52,000 salary pays $1,000 a week, so the hourly job pays more when overtime is steady.</p></article></div></div></section>
 <section class="section" id="faq" style="padding-bottom:8px">
 <div class="section-head"><div><span class="eyebrow"><i></i>Questions</span>
 <h2 style="margin-top:14px">Frequently asked questions</h2></div></div>
@@ -451,12 +430,12 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 </div></main>
 
 <footer><div class="wrap"><div class="footer-grid">
-<div><p class="logo">HRToolsHub</p><p style="margin-top:10px;font-size:14px">Plain HR answers, pay calculators and software guides for employers and employees in the United States.</p></div>
-<div><h3>Categories</h3><a href="../pay-and-salary/">Pay &amp; Salary</a><a href="../how-many-hours-is-part-time/">Time Off &amp; Working Hours</a><a href="../pay-and-salary/">Benefits &amp; Retirement</a><a href="../event-workforce-management-software/">Hiring &amp; Recruitment</a></div>
-<div><h3>Popular pages</h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a><a href="../how-many-hours-is-part-time/">How Many Hours Is Part Time</a><a href="../event-workforce-management-software/">Event Workforce Software</a></div>
-<div><h3>Trust</h3><p style="font-size:14px;margin:0">About, Contact, Privacy, Terms and Disclosure. Figures carry a source or a shown calculation.</p></div>
+<div><p class="logo"><a href="/" style="display:inline;padding:0;color:#fff">HRToolsHub</a></p><p style="margin-top:10px;font-size:14px">Plain HR answers, pay calculators and software guides for employers and employees in the United States.</p></div>
+<div><h3>Categories</h3><a href="/pay-and-salary/">Pay &amp; Salary</a><a href="/how-many-hours-is-part-time/">Time Off &amp; Working Hours</a><a href="/event-workforce-management-software/">Hiring &amp; Recruitment</a></div>
+<div><h3>Popular pages</h3><a href="/salary-to-hourly-calculator/">Salary to Hourly Calculator</a><a href="/how-many-hours-is-part-time/">How Many Hours Is Part Time</a><a href="/event-workforce-management-software/">Event Workforce Software</a></div>
+<div><h3>Trust</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
 </div>
-<div class="footer-bottom"><span>HRToolsHub gives general information, not legal or tax advice. Check your handbook, contract or a qualified adviser for decisions about your own job.</span><span>Figures checked December 2026</span></div>
+<div class="footer-bottom"><span>HRToolsHub gives general information, not legal or tax advice. Check your handbook, contract or a qualified adviser for decisions about your own job.</span><span>By the HRToolsHub team &middot; Figures checked 30 December 2026</span></div>
 </div></footer>
 
 <nav class="mobile-nav" aria-label="Site">
@@ -488,19 +467,41 @@ function askMascot(q){const box=document.getElementById('mascot-ans');const stop
 document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
 document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
 document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
-const PAGES=[['Salary to Hourly Calculator','#calculator','This page'],['Salary chart','#chart','Table'],['Related searches','#related-searches','Questions'],['Frequently asked questions','#faq','Questions'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['How Many Hours Is Part Time','../how-many-hours-is-part-time/','Guide'],['Event Workforce Management Software','../event-workforce-management-software/','Software'],['HRToolsHub Home','../','Home']];
+const PAGES=[['Salary to Hourly Calculator','#calculator','This page'],['Salary chart','#chart','Table'],['More pay conversion questions','#more-pay-questions','Questions'],['Monthly salary to hourly','#monthly','Guide'],['Common mistakes','#common-mistakes','Guide'],['Frequently asked questions','#faq','Questions'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['How Many Hours Is Part Time','../how-many-hours-is-part-time/','Guide'],['Event Workforce Management Software','../event-workforce-management-software/','Software'],['HRToolsHub Home','../','Home']];
 const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
 function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
 sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
 document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
 document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try salary, chart or questions.')});
 const fmt=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-function toolCalc(){const s=+document.getElementById('t-salary').value||0,h=+document.getElementById('t-hours').value||0,w=+document.getElementById('t-weeks').value||0,ot=+document.getElementById('t-ot').value||0;
-const hrs=h*w;const hourly=hrs>0?s/hrs:0;const otWeek=ot*hourly*1.5;const weekly=(w>0?s/w:0)+otWeek;const annual=s+otWeek*w;
-document.getElementById('t-hourly').textContent=fmt(hourly);
+let calcMode='annual';
+const MODE_LABEL={annual:'Annual salary (USD)',monthly:'Monthly salary (USD)',weekly:'Weekly pay (USD)',hourly:'Hourly rate (USD)'};
+const MODE_NAME={annual:'Annual salary',monthly:'Monthly salary',weekly:'Weekly pay',hourly:'Hourly rate'};
+function annualFrom(amount,mode,h,w){if(mode==='monthly')return amount*12;if(mode==='weekly')return amount*w;if(mode==='hourly')return amount*h*w;return amount}
+function amountFromAnnual(annual,mode,h,w){if(mode==='monthly')return annual/12;if(mode==='weekly')return w>0?annual/w:annual;if(mode==='hourly')return h*w>0?annual/(h*w):annual;return annual}
+function clearResults(msg){const err=document.getElementById('t-error');err.textContent=msg;err.hidden=false;
+['t-hourly','t-weekly','t-biweekly','t-semimonthly','t-monthly','t-annual','t-hours-year','hero-hourly','hero-weekly'].forEach(id=>document.getElementById(id).textContent='n/a');
+document.getElementById('t-summary').textContent='Fix the inputs above to see your result.';
+document.getElementById('t-chart').innerHTML=''}
+function toolCalc(){const amountRaw=document.getElementById('t-salary').value,hoursRaw=document.getElementById('t-hours').value,weeksRaw=document.getElementById('t-weeks').value,otRaw=document.getElementById('t-ot').value;
+const amount=parseFloat(amountRaw),h=parseFloat(hoursRaw),w=parseFloat(weeksRaw),ot=otRaw.trim()===''?0:parseFloat(otRaw);
+const errors=[];
+const badAmount=!(amount>=0),badHours=!(h>=1&&h<=168),badWeeks=!(w>=1&&w<=52),badOt=!(ot>=0);
+if(badAmount)errors.push(MODE_NAME[calcMode]+' must be $0 or more.');
+if(badHours)errors.push('Hours per week must be between 1 and 168.');
+if(badWeeks)errors.push('Paid weeks per year must be between 1 and 52.');
+if(badOt)errors.push('Overtime hours per week cannot be negative.');
+[['t-salary',badAmount],['t-hours',badHours],['t-weeks',badWeeks],['t-ot',badOt]].forEach(([id,bad])=>{const el=document.getElementById(id);if(bad)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')});
+if(errors.length){clearResults(errors.join(' '));return}
+const err=document.getElementById('t-error');err.textContent='';err.hidden=true;
+const annualBase=annualFrom(amount,calcMode,h,w);
+const hrs=h*w;const hourly=annualBase/hrs;const otWeek=ot*hourly*1.5;const weekly=annualBase/w+otWeek;const annual=annualBase+otWeek*w;
+document.getElementById('t-result-label').textContent=calcMode==='hourly'?'Yearly salary before tax':'Hourly pay before tax';
+document.getElementById('t-hourly').textContent=fmt(calcMode==='hourly'?annual:hourly);
 document.getElementById('hero-hourly').textContent=fmt(hourly);
 document.getElementById('hero-weekly').textContent=fmt(weekly);
-document.getElementById('t-summary').textContent='on '+fmt(s)+' a year at '+h+' hours a week'+(ot>0?', plus '+ot+' overtime hours a week':'');
+const basis=calcMode==='monthly'?'on '+fmt(amount)+' a month ('+fmt(annualBase)+' a year) at '+h+' hours a week':calcMode==='weekly'?'on '+fmt(amount)+' a week for '+w+' paid weeks at '+h+' hours a week':calcMode==='hourly'?'on '+fmt(amount)+' an hour at '+h+' hours a week for '+w+' weeks':'on '+fmt(amount)+' a year at '+h+' hours a week';
+document.getElementById('t-summary').textContent=basis+(ot>0?', plus '+ot+' overtime hours a week':'');
 document.getElementById('t-weekly').textContent=fmt(weekly);
 document.getElementById('t-biweekly').textContent=fmt(weekly*2);
 document.getElementById('t-semimonthly').textContent=fmt(annual/24);
@@ -508,9 +509,16 @@ document.getElementById('t-monthly').textContent=fmt(annual/12);
 document.getElementById('t-annual').textContent=fmt(annual);
 document.getElementById('t-hours-year').textContent=hrs.toLocaleString('en-US');
 const data=[['Weekly',weekly],['Biweekly',weekly*2],['Monthly',annual/12]];const mx=Math.max(...data.map(d=>d[1]),1);
-document.getElementById('t-chart').innerHTML=data.map(d=>'<div class="bar-row"><span>'+d[0]+'</span><span class="bar"><i style="width:'+Math.round(d[1]/mx*100)+'%"></i></span><strong>'+fmt(d[1])+'</strong></div>').join('')}
+document.getElementById('t-chart').innerHTML=data.map(d=>'<div class="bar-row"><span>'+d[0]+'</span><span class="bar"><i style="width:'+Math.round(d[1]/mx*100)+'%\"></i></span><strong>'+fmt(d[1])+'</strong></div>').join('')}
+function setMode(mode){if(mode===calcMode)return;
+const amount=parseFloat(document.getElementById('t-salary').value),h=parseFloat(document.getElementById('t-hours').value),w=parseFloat(document.getElementById('t-weeks').value);
+if(amount>=0&&h>=1&&h<=168&&w>=1&&w<=52){const annual=annualFrom(amount,calcMode,h,w);document.getElementById('t-salary').value=Math.round(amountFromAnnual(annual,mode,h,w)*100)/100}
+calcMode=mode;document.getElementById('t-amount-label').textContent=MODE_LABEL[mode];
+document.querySelectorAll('[data-mode]').forEach(b=>{const on=b.dataset.mode===mode;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')});
+toolCalc()}
+document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
 ['t-salary','t-hours','t-weeks','t-ot'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(b=>b.classList.remove('active'));toolCalc()}));
-document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.preset.split(',');document.getElementById('t-salary').value=v[0];document.getElementById('t-hours').value=v[1];document.getElementById('t-weeks').value=v[2];document.getElementById('t-ot').value=v[3];document.querySelectorAll('[data-preset]').forEach(x=>x.classList.remove('active'));b.classList.add('active');toolCalc()}));
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.preset.split(',');if(calcMode!=='annual')setMode('annual');document.getElementById('t-salary').value=v[0];document.getElementById('t-hours').value=v[1];document.getElementById('t-weeks').value=v[2];document.getElementById('t-ot').value=v[3];document.querySelectorAll('[data-preset]').forEach(x=>x.classList.remove('active'));b.classList.add('active');toolCalc()}));
 toolCalc();
 </script>
 </body></html>

@@ -272,3 +272,59 @@ Method: Google hl=en gl=us, SBMM Free plan; Keywords tab volume/CPC/trend and lo
 - Fitted on page 27 Dec: workforce management system, volunteer management, event planning/registration/ticketing distinction added to related-categories paragraph. Already present: free plans, event staff management, scheduling, for events.
 - Excluded as headings: best event management (broader attendee intent, covered by distinction paragraph, no ranking claim invented).
 - Status: SBMM OBTAINED 27 Dec, top-bar volume/CPC not shown for this keyword, free-plan locks noted.
+
+---
+
+# Service Page Fix Pass — 30 Dec 2026 (supersedes conflicting notes above)
+
+Scope: index.html + this pack + event-workforce-one-example-guide.pdf in same folder. Design unchanged (existing Santorini classes/layout; table min-width widened only so the added columns scroll inside the existing wrapper). Leak zero in visitor copy. FAQ visible = FAQ schema = faq-data synced on every change in this pass.
+
+## Fixes applied
+- Direct answer: "six named tools" corrected to "Below, nine named tools are compared by fit and published pricing, with no ratings." Direct answer verified 58 words (50-70).
+- Ubeya quote only: published per-active-worker figures removed from the table and from the cost FAQ in all 3 copies (visible, schema, faq-data). No standalone $4 price remains on the page ($45/$49 flat roster figures are different prices and remain). Cost FAQ now states some vendors are quote only and Ubeya is quote only.
+- When I Work: time clock noted as a paid add-on in the new Time clock included column and in Watch out for, with "confirm its price / confirm price with vendor". No add-on price invented.
+- Invented scores chart removed: the 5/4/4/4/3/2 bars and the broken sentence "by HRToolsHub for this" are gone. Replaced with a qualitative paragraph naming the central jobs, no scores.
+- "Four names recur in 2027 comparisons" changed to "Four names recur in recent comparisons for this category."
+- Comparison columns added: Free plan | Trial | Time clock included | Offline check in. Filled only from data already verified on the page/in this pack; every other cell is "Confirm with vendor". Source mapping per row:
+  - Sling: free up to 30 users (page); trial not verified = Confirm; time clock not on free plan, Premium adds time tracking (page/pack); offline not verified = Confirm.
+  - When I Work: no free plan, 14 day trial no card (page); time clock paid add-on, confirm price (fix instruction, no price claimed); offline = Confirm.
+  - Connecteam: free Small Business plan for teams with less than 10 employees (page); 14-day trial (pack vendor verification); time clock plan inclusion not verified for Operations Basic = Confirm; offline = Confirm.
+  - Homebase: free Basic 1 location up to 10 employees (page); trial/time clock/offline not verified = Confirm.
+  - Deputy: no free plan (page, competitor-sourced pricing labelled); trial/time clock/offline = Confirm.
+  - Rosterfy: quote only (page); free/trial/time clock/offline = Confirm (check in at scale is in Best fit, offline behaviour not verified).
+  - Event Staff App: free plan not verified = Confirm; 21 day trial no card (page); clock ins listed on platform card, included features to confirm (page price depends on additional features); offline = Confirm.
+  - Ubeya: quote only; free/trial = Confirm; GPS time and attendance listed on platform card, plan inclusion to confirm; offline = Confirm.
+  - Quickstaff: free plan not verified = Confirm; 14 day trial (page); time clock/offline not enumerated in verified data = Confirm (every feature included is stated, feature list is not).
+- Ask matcher: Tool page logic copied (salary-to-hourly-calculator askMascot): stopword set, word length > 2, question match +2 / answer match +1, threshold score >= 4, otherwise refuses with "I do not know that from this page..."
+- Video blocks removed: player block, video message, video click handler, player/video CSS and play icon removed. No video wording remains on the page.
+- Shared footer real links only: / , /pay-and-salary/ , /salary-to-hourly-calculator/ , /event-workforce-management-software/ , /how-many-hours-is-part-time/ , /about/ , /contact/ , /privacy/ , /terms/ . No anchor or dead category links in footer.
+- Free PDF: event-workforce-one-example-guide.pdf created in this folder (one-event test example, vendor confirm checklist, Ubeya quote only, no invented prices) and linked from hero and TOC with download attribute.
+- TOC anchors added (#does #compare #choose #questions #platforms #paa #related #faq + PDF) reusing existing card class. Byline added: "By the HRToolsHub team" in hero and footer.
+
+## GigFlex mention and analysis
+- Page mention (comparison intro only, not a table row, nine-tool count unchanged): "GigFlex is another name buyers may see for this category; its features and pricing were not verified in this check, so it is mentioned here only and is not in the table. Confirm GigFlex features, pricing, free plan or trial, time clock and offline check in with the vendor before comparing it."
+- Exact keyword / title / rank analysis: GigFlex does not appear in the 26 Dec 2026 live Google SERP capture recorded in this pack (top organic: Event Staff App, Connecteam, Accruent, workforce.com, Ubeya blog, publicnow press release, Cvent, Quickstaff, People Managing People), and no GigFlex page with the exact keyword "event workforce management software" as its title, and no Google rank for GigFlex on that query, is verified in this pack. A 30 Dec 2026 search-tool check for GigFlex + the exact keyword returned directory/vendor pages (Capterra GigFlex profile; gigflex.com event scheduling pages), which is search-tool order only, not a Google rank, and their titles are not the exact keyword. No rank is claimed on the page.
+- Features: no GigFlex feature is stated on the page, because no GigFlex feature was verified in the page/pack evidence set for this check. Nothing invented. Unverified confirm note is on the page (features, pricing, free plan/trial, time clock, offline check in). Before GigFlex can enter the table: fetch vendor pricing/features pages, record source + date, then add as a tenth row only with Sayyed approval (hero/stats/direct answer counts would change).
+
+## Expanded PAA session note and mapping
+- Session: live Google SERP capture 26 Dec 2026, hl=en, gl=us, Virginia location (recorded above). People Also Ask was expanded in that session to 15 questions. Screenshot files from that session were not attached to this pack, so no screenshot evidence is claimed; the question list below is the session record.
+- Expanded PAA (15) and where each is mapped on the page:
+  1. best app for event staff -> inline PAA card + FAQ "What is the best app for event staff?"
+  2. software event planners use -> inline PAA card + FAQ "What software do event planners use?"
+  3. what is workforce management software -> inline PAA card
+  4. how much does it cost -> FAQ cost question (quote-only wording synced 30 Dec) + More questions cost card
+  5. best workforce management software -> More questions card
+  6. 4 types of workforce management software -> FAQ
+  7. best app for scheduling staff -> covered by best app FAQ/inline card, no separate heading (same intent)
+  8. HRIS vs workforce management -> FAQ
+  9. best event management software -> distinction paragraph (event planning/registration/ticketing vs crew tools), no ranking claim
+  10. free workforce management software -> FAQ free question + More questions free card + Free plan/Trial columns
+  11. top 5 workforce management software -> not used as a heading or ranking (no ratings policy); comparison table covers named tools by fit
+  12. what does workforce management software do -> What this software does section + FAQ definition
+  13. what event management software is called -> synonym "event staff management software" in comparison intro
+  14. how to manage event staff -> FAQ + More questions card
+  15. app event planners use -> same intent as item 2, mapped there
+- SBMM PAA showed 0 (27 Dec, recorded above); page PAA remains from the live Google capture, labelled as such. People Also Search (8) and autocomplete captures remain as recorded above; PAS terms were not forced as headings.
+
+## Verification 30 Dec 2026 (static)
+See fix-pass static check output in the delivery summary: direct answer word count, FAQ/schema/faq-data exact sync, standalone $4 count, video count, footer href set, TOC anchors resolve, PDF exists and is linked, table rows/columns, leak scan, one H1, title/meta lengths. Not checked: rendered desktop/mobile, real phone, Safari, live hosting, CWV, push.

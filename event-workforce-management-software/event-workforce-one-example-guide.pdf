@@ -1,0 +1,64 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1393 >>
+stream
+BT /F1 20 Tf 56 760 Td 26 TL
+(Event Workforce Management Software) Tj T*
+(One Example Guide - HRToolsHub team) Tj T*
+/F1 12 Tf 18 TL
+() Tj T*
+(Use one real event to compare vendors fairly.) Tj T*
+() Tj T*
+(1. Load a real roster) Tj T*
+(Import your actual crew list with roles, phone numbers and any permits.) Tj T*
+() Tj T*
+(2. Break the schedule on purpose) Tj T*
+(Send shift offers, then simulate two dropouts an hour before call time.) Tj T*
+(Watch how fast replacements are offered the shift and whether) Tj T*
+(confirmations are recorded.) Tj T*
+() Tj T*
+(3. Check crew in at the door) Tj T*
+(Test check in with poor venue signal and ask how offline check in syncs.) Tj T*
+() Tj T*
+(4. Close the event and pay crew) Tj T*
+(Record a late arrival and an early finish, approve hours, and export) Tj T*
+(to payroll. Role rates and overtime should carry cleanly.) Tj T*
+() Tj T*
+(Before you buy, confirm in writing:) Tj T*
+(- Peak roster price and what counts as a paid user) Tj T*
+(- Free plan or trial limits) Tj T*
+(- Whether the time clock is included or a paid add-on) Tj T*
+(- Offline check in, payroll connection and tax form responsibility) Tj T*
+(- Support hours on event day) Tj T*
+() Tj T*
+(Prices checked 26 December 2026 on the guide page.) Tj T*
+(Ubeya is quote only. Confirm current pricing with every vendor.) Tj T*
+(General information only. Not legal or tax advice.) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001686 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1756
+%%EOF

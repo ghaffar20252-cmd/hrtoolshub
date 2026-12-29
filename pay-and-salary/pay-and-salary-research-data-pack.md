@@ -320,3 +320,35 @@ Method: Google hl=en gl=us, SBMM Free plan; Keywords tab volume/CPC/trend and lo
 - Fitted on page 27 Dec: pay slip and salary slip, salary grade and pay structure, salary administration in HRM cards in existing style. Already present: difference, meaning, calculator topics, pay structures.
 - Excluded: reddit (platform intent), in Nigeria (non-US intent for this USA hub). Good salary PAA kept without invented figure, as before.
 - Status: SBMM OBTAINED 27 Dec. Free-plan locks noted above.
+
+---
+
+# Fix pass note, 30 December 2026 (supersedes public-page claims above where they conflict)
+
+Public page only; the locked keyword plan in this pack stays pack-only and is no longer shown to visitors.
+
+- Directory: the 67-topic public list is removed. The hub now lists only the 4 published pages (this hub, Salary to Hourly Calculator, How Many Hours Is Part Time, Event Workforce Management Software), each linked. Unpublished topics, near-duplicates and the "Senior bonus deduction 2025 calculator" row no longer appear on the page. Search/filter kept and works on the short list (all 4; tool 1, guides 2, software 1; search "salary" = 2), count text now reads "published pages".
+- Tool promises rewritten around published pages: hero, lead, meta, shortcuts, category cards and the choose-the-right-page table no longer promise overtime/raise/severance/pay stub tools. Overtime, raises and pay stubs remain only as explained terms/rules on this page.
+- Video block removed completely (panel, player controls, JS, CSS, play icon). Its grid slot is now the Free PDF panel in the same design.
+- Free PDF created and linked 3 times on the page (shortcut, category card, PDF panel): pay-and-salary-one-example-guide.pdf beside index.html, 1 page, $52,000 worked example plus the quick conversions below, byline HRToolsHub team, figures checked December 2026.
+- Shared footer now carries only real links: /, /pay-and-salary/, /salary-to-hourly-calculator/, /event-workforce-management-software/, /how-many-hours-is-part-time/, /about/, /contact/, /privacy/, /terms/. Unpublished category names and the unlinked Trust text removed.
+- Ask matcher copied exactly from the Salary to Hourly Calculator tool page (stopword set, score threshold 4). Simulated: related questions answer; unrelated questions (pizza, leaking tap, weather) refuse with the page-only message.
+- TOC anchors added under the shortcuts (difference, published pages, choose, structures, People Also Ask, related, FAQ); mistakes section given id="mistakes" for the choose table link.
+- Byline added under the lead and in the footer: By the HRToolsHub team, figures checked December 2026.
+- Easy wins added as Quick pay conversions cards, all at 2,080 hours and recomputed: $15/hr x 2,080 = $31,200/yr; $20/hr x 2,080 = $41,600/yr; $70,000 / 2,080 = $33.65/hr. Same three figures in the PDF.
+- Wording fixed: "at 45 hours a week when the extra 5 are unpaid" ($60,000 / (45 x 52) = $25.64/hr, unchanged).
+- Mobile overflow: .quote-panel and .inspiration children now min-width:0, max-width:100%; quote copy capped at min(520px,100%) with smaller mobile padding/heading. Headless Chromium 390px check: document scrollWidth 375 < 390 viewport, quote panel right edge 361, no horizontal overflow.
+- FAQ wording "Overtime pages use..." changed to "The overtime rule used here is..." in all three copies. Verified exact sync: visible FAQ 15 = schema 15 = faq-data 15. Title 42/60, meta 137/154, one H1 "Pay and Salary", direct answer 60 words, em/en dashes 0, dead local links 0 (about/contact/privacy/terms are parent-confirmed real links, not present in this local folder), leak scan 0 for video/67/senior bonus/coming soon/keyword/SERP/volume/locked/planned and unpublished tool names.
+- Expanded PAA: the expanded PAA set (15 questions) was captured in a separate session and is recorded in the SERP capture section above; it was NOT re-run in this fix pass. Inline PAA stays 7 on the page. Inline mapping table:
+
+| Inline # | Question | Page placement | Also in FAQ |
+|---|---|---|---|
+| 1 | What is the difference between pay and salary? | People Also Ask, card 1 | FAQ 1 |
+| 2 | Is salary the same as pay? | People Also Ask, card 2 | FAQ 2 |
+| 3 | What does pay and salary mean? | People Also Ask, card 3 | FAQ 3 |
+| 4 | What is the difference between salary and wages? | More Questions People Ask, card 4 | FAQ 4 |
+| 5 | How is salary calculated? | More Questions People Ask, card 5 | FAQ 5 |
+| 6 | What is the difference between gross pay and net pay? | More Questions People Ask, card 6 | FAQ 6 |
+| 7 | What is a base salary? | More Questions People Ask, card 7 | FAQ 7 |
+
+Remaining expanded-PAA questions (good salary, average salary, $50,000 good salary, etc.) stay pack-only until a sourced page answers them; none were added to the page in this pass.
