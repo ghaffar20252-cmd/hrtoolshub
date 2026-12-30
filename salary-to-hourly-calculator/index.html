@@ -410,7 +410,7 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 <div class="section-head"><div><span class="eyebrow"><i></i>Keep exploring</span>
 <h2 style="margin-top:14px">Related pages</h2></div></div>
 <div class="grid g3">
-<div class="card"><img src="../assets/hr-team-4.jpg" alt="People reviewing pay figures" loading="lazy"><h3><a href="../pay-and-salary/">Pay and Salary Hub</a></h3><p>Calculators and guides for salary, overtime, raises and paychecks.</p></div>
+<div class="card"><img src="../assets/hr-team-4.jpg" alt="People reviewing pay figures" loading="lazy"><h3><a href="../pay-and-salary/">Pay and Salary Hub</a></h3><p>Pay terms, quick conversions and links to published guides.</p></div>
 <div class="card"><img src="../assets/hr-team-1.jpg" alt="People at work" loading="lazy"><h3><a href="../how-many-hours-is-part-time/">How Many Hours Is Part Time</a></h3><p>Check which hours line applies to your schedule.</p></div>
 <div class="card"><img src="../assets/hr-team-5.jpg" alt="Event team at work" loading="lazy"><h3><a href="../event-workforce-management-software/">Event Workforce Management Software</a></h3><p>Plan, confirm and pay temporary event crews.</p></div>
 </div>
@@ -429,14 +429,7 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 </section>
 </div></main>
 
-<footer><div class="wrap"><div class="footer-grid">
-<div><p class="logo"><a href="/" style="display:inline;padding:0;color:#fff">HRToolsHub</a></p><p style="margin-top:10px;font-size:14px">Plain HR answers, pay calculators and software guides for employers and employees in the United States.</p></div>
-<div><h3>Categories</h3><a href="/pay-and-salary/">Pay &amp; Salary</a><a href="/how-many-hours-is-part-time/">Time Off &amp; Working Hours</a><a href="/event-workforce-management-software/">Hiring &amp; Recruitment</a></div>
-<div><h3>Popular pages</h3><a href="/salary-to-hourly-calculator/">Salary to Hourly Calculator</a><a href="/how-many-hours-is-part-time/">How Many Hours Is Part Time</a><a href="/event-workforce-management-software/">Event Workforce Software</a></div>
-<div><h3>Trust</h3><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
-</div>
-<div class="footer-bottom"><span>HRToolsHub gives general information, not legal or tax advice. Check your handbook, contract or a qualified adviser for decisions about your own job.</span><span>By the HRToolsHub team &middot; Figures checked 30 December 2026</span></div>
-</div></footer>
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
 
 <nav class="mobile-nav" aria-label="Site">
 <a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
@@ -520,5 +513,22 @@ document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',(
 ['t-salary','t-hours','t-weeks','t-ot'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(b=>b.classList.remove('active'));toolCalc()}));
 document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.preset.split(',');if(calcMode!=='annual')setMode('annual');document.getElementById('t-salary').value=v[0];document.getElementById('t-hours').value=v[1];document.getElementById('t-weeks').value=v[2];document.getElementById('t-ot').value=v[3];document.querySelectorAll('[data-preset]').forEach(x=>x.classList.remove('active'));b.classList.add('active');toolCalc()}));
 toolCalc();
+</script>
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
 </script>
 </body></html>

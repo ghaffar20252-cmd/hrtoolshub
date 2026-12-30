@@ -435,15 +435,7 @@ article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
 </div></section>
 </main>
 
-<footer><div class="wrap">
-<div class="footer-grid">
-<div><a class="logo" href="../"><span class="logo-mark"><svg class="icon"><use href="#i-users"/></svg></span>HRTools<span>Hub</span></a><p style="margin-top:14px;max-width:340px">Plain HR answers, pay calculators and software guides for employers and employees in the United States.</p></div>
-<div><h3>Categories</h3><a href="../">Home</a><a href="./">Pay and Salary</a></div>
-<div><h3>Popular pages</h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a><a href="../how-many-hours-is-part-time/">How Many Hours Is Part Time</a><a href="../event-workforce-management-software/">Event Workforce Software</a></div>
-<div><h3>Trust</h3><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></div>
-</div>
-<div class="footer-bottom"><span>HRToolsHub gives general information, not legal or tax advice. Check your handbook, contract or a qualified adviser for decisions about your own job.</span><span>By the HRToolsHub team. Figures checked December 2026.</span></div>
-</div></footer>
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
 
 <nav class="mobile-nav" aria-label="Mobile navigation">
 <a href="../"><svg class="icon"><use href="#i-home"/></svg>Home</a>
@@ -471,5 +463,22 @@ document.querySelectorAll('[data-filter-type]').forEach(b=>b.addEventListener('c
 document.getElementById('hub-clear').addEventListener('click',()=>{document.getElementById('hub-q').value='';document.getElementById('hub-type').value='';document.getElementById('top-q').value='';hubFilter()});
 document.getElementById('topSearch').addEventListener('submit',e=>{e.preventDefault();document.getElementById('hub-q').value=document.getElementById('top-q').value;hubFilter();document.getElementById('all-pages').scrollIntoView({behavior:'smooth'})});
 hubFilter();
+</script>
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
 </script>
 </body></html>
