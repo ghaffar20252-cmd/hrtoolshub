@@ -328,3 +328,15 @@ Scope: index.html + this pack + event-workforce-one-example-guide.pdf in same fo
 
 ## Verification 30 Dec 2026 (static)
 See fix-pass static check output in the delivery summary: direct answer word count, FAQ/schema/faq-data exact sync, standalone $4 count, video count, footer href set, TOC anchors resolve, PDF exists and is linked, table rows/columns, leak scan, one H1, title/meta lengths. Not checked: rendered desktop/mobile, real phone, Safari, live hosting, CWV, push.
+
+
+## Table cell verification 30 December 2026 (clone YES conditions)
+- Ubeya trial: Demo on request; no trial shown on pricing page (Claude check of ubeya.com/pricing-ubeya).
+- When I Work time clock: Vendor FAQ says included; plan cards show an add-on switch. Confirm.
+- Quickstaff time clock: Not confirmed; ask the vendor.
+- Sling: free up to 30, 15-day trial, Premium time tracking. Source: https://intercom.help/toast-central/en/articles/14173250-sling-pricing-non-toast-accounts checked 30 Dec 2026.
+- Connecteam: Small Business free less than/up to 10, 14-day trial, Operations time clock, single time clock free. Sources checked 30 Dec 2026 via search summaries of connecteam.com/pricing (thetoolingdesk, conversiongems).
+- Homebase: Basic free 1 location up to 10, basic time tracking, 14-day All-in-One trial. Source: https://www.joinhomebase.com/pricing checked 30 Dec 2026.
+- Deputy: no free plan, up to 31-day trial, Lite basic time clocking; pricing competitor-sourced labelled on page. Search summaries of deputy.com/pricing checked 30 Dec 2026.
+- Rosterfy: no free plan/trial, demo; app check in/out, package inclusion not confirmed. Search summaries of rosterfy.com checked 30 Dec 2026.
+- Event Staff App: no free plan, 21-day trial, time tracking/payroll paid higher version from $75. Vendor site + search summaries checked 30 Dec 2026.
