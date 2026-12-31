@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1784 >>
+stream
+BT /F1 20 Tf 56 760 Td (HRToolsHub) Tj ET
+BT /F1 15 Tf 56 724 Td (Wage Garnishment Calculator: One Worked Example) Tj ET
+BT /F1 12 Tf 56 702 Td () Tj ET
+BT /F1 12 Tf 56 684 Td (Example: ordinary creditor, $1,600 disposable pay every two weeks.) Tj ET
+BT /F1 12 Tf 56 666 Td (Disposable pay is pay after deductions required by law.) Tj ET
+BT /F1 12 Tf 56 648 Td () Tj ET
+BT /F1 12 Tf 56 630 Td (Step 1: Percentage test. 25 percent of $1,600 is $400.) Tj ET
+BT /F1 12 Tf 56 612 Td (Step 2: Protected floor test. The floor every two weeks is) Tj ET
+BT /F1 12 Tf 56 594 Td (60 times the $7.25 federal minimum wage, which is $435.) Tj ET
+BT /F1 12 Tf 56 576 Td ($1,600 minus $435 is $1,165 above the floor.) Tj ET
+BT /F1 12 Tf 56 558 Td (Step 3: Use the smaller figure. $400 is smaller than $1,165,) Tj ET
+BT /F1 12 Tf 56 540 Td (so the federal maximum withheld is $400 for this period.) Tj ET
+BT /F1 12 Tf 56 522 Td (Step 4: You keep $1,600 minus $400, which is $1,200 of) Tj ET
+BT /F1 12 Tf 56 504 Td (disposable pay.) Tj ET
+BT /F1 12 Tf 56 486 Td () Tj ET
+BT /F1 12 Tf 56 468 Td (Low pay check: $250 a week. 25 percent is $62.50, but only) Tj ET
+BT /F1 12 Tf 56 450 Td ($32.50 sits above the $217.50 weekly floor, so at most) Tj ET
+BT /F1 12 Tf 56 432 Td ($32.50 can be withheld for an ordinary creditor.) Tj ET
+BT /F1 12 Tf 56 414 Td () Tj ET
+BT /F1 12 Tf 56 396 Td (Source: U.S. Department of Labor Fact Sheet 30, December 2024,) Tj ET
+BT /F1 12 Tf 56 378 Td (checked 31 December 2026. State law can protect more pay.) Tj ET
+BT /F1 12 Tf 56 360 Td (In Texas, ordinary creditor garnishment of current wages is) Tj ET
+BT /F1 12 Tf 56 342 Td (generally barred. General information only, not legal advice.) Tj ET
+BT /F1 12 Tf 56 324 Td (hrtoolshub.com/wage-garnishment-calculator/) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002076 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+2146
+%%EOF

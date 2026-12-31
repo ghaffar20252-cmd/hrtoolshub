@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1496 >>
+stream
+BT 56 760 Td 22 TL /F1 18 Tf (Texas Wage Calculator - One Example Guide) Tj T* /F1 11 Tf (HRToolsHub - Figures checked 31 December 2026) Tj T* /F1 11 Tf () Tj T* /F1 11 Tf (Example: $75,000 salary, single filer, paid every two weeks,) Tj T* /F1 11 Tf (no pre-tax deductions.) Tj T* /F1 11 Tf () Tj T* /F1 11 Tf (Gross pay per year: $75,000.00) Tj T* /F1 11 Tf (Gross pay per paycheck: $2,884.62) Tj T* /F1 11 Tf () Tj T* /F1 11 Tf (Federal income tax per year: $7,389.50) Tj T* /F1 11 Tf (Social Security 6.2 percent per year: $4,650.00) Tj T* /F1 11 Tf (Medicare 1.45 percent per year: $1,087.50) Tj T* /F1 11 Tf (Texas state income tax per year: $0.00) Tj T* /F1 11 Tf (Total taken out per year: $13,127.00 \(17.50 percent\)) Tj T* /F1 11 Tf () Tj T* /F1 11 Tf (Take-home pay per year: $61,873.00) Tj T* /F1 11 Tf (Take-home pay per paycheck: $2,379.73) Tj T* /F1 11 Tf () Tj T* /F1 11 Tf (How it is worked out: taxable income is $75,000 minus the) Tj T* /F1 11 Tf ($16,600 single standard deduction for 2027, which is $58,400.) Tj T* /F1 11 Tf (Federal tax is 10 percent to $12,800, 12 percent to $52,025) Tj T* /F1 11 Tf (and 22 percent on the rest. Social Security is 6.2 percent up) Tj T* /F1 11 Tf (to the 2027 wage base of $192,300. Medicare is 1.45 percent.) Tj T* /F1 11 Tf (Texas has no state or local income tax on wages.) Tj T* /F1 11 Tf () Tj T* /F1 11 Tf (Estimate only, before credits, benefits and Form W-4) Tj T* /F1 11 Tf (elections. Not tax, legal or payroll advice.) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001789 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1859
+%%EOF

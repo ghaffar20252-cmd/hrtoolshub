@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2335 >>
+stream
+BT /F1 20 Tf 56 760 Td (Employee Communication App: One Worked Example) Tj ET
+BT /F1 11 Tf 56 730 Td (HRToolsHub guide, prices checked 31 December 2026) Tj ET
+BT /F1 11 Tf 56 712 Td () Tj ET
+BT /F1 11 Tf 56 702 Td (Worked example: 40 employees on Blink Core) Tj ET
+BT /F1 11 Tf 56 684 Td (Blink Core published price: $3.75 per user per month, billed annually.) Tj ET
+BT /F1 11 Tf 56 666 Td (40 x $3.75 = $150 a month.) Tj ET
+BT /F1 11 Tf 56 648 Td ($150 x 12 = $1,800 a year.) Tj ET
+BT /F1 11 Tf 56 630 Td (With $0 setup, the first year is also $1,800.) Tj ET
+BT /F1 11 Tf 56 612 Td () Tj ET
+BT /F1 11 Tf 56 602 Td (Same 40 staff on other published entry plans:) Tj ET
+BT /F1 11 Tf 56 584 Td (Pumble Pro: 40 x $2.49 = $99.60 a month, $1,195.20 a year.) Tj ET
+BT /F1 11 Tf 56 566 Td (Microsoft Teams Essentials: 40 x $4.00 = $160 a month, $1,920 a year.) Tj ET
+BT /F1 11 Tf 56 548 Td (Slack Pro: 40 x $7.25 = $290 a month, $3,480 a year.) Tj ET
+BT /F1 11 Tf 56 530 Td (Connecteam Communications Basic: $29 for the first 30 users plus 10 x $0.50 = $34 a month.) Tj ET
+BT /F1 11 Tf 56 512 Td (Staffbase and SnapComms: quote only. TeamSense: price not confirmed.) Tj ET
+BT /F1 11 Tf 56 494 Td () Tj ET
+BT /F1 13 Tf 56 484 Td (Formula) Tj ET
+BT /F1 11 Tf 56 466 Td (Monthly cost = flat fee + employees x price per employee per month.) Tj ET
+BT /F1 11 Tf 56 448 Td (Yearly cost = monthly cost x 12. First year = yearly cost + setup.) Tj ET
+BT /F1 11 Tf 56 430 Td () Tj ET
+BT /F1 13 Tf 56 420 Td (Questions to ask every vendor) Tj ET
+BT /F1 11 Tf 56 402 Td (1. Who counts as a billable user, including admins, guests and archived staff?) Tj ET
+BT /F1 11 Tf 56 384 Td (2. Can staff join without company email, and reset a password on a night shift?) Tj ET
+BT /F1 11 Tf 56 366 Td (3. What costs extra: text messages, translation, surveys, signage, single sign-on?) Tj ET
+BT /F1 11 Tf 56 348 Td (4. Can messages target one site, shift, role or language, with read confirmation?) Tj ET
+BT /F1 11 Tf 56 330 Td (5. What can admins export, how long is data kept, and can you leave with it?) Tj ET
+BT /F1 11 Tf 56 312 Td (6. What is the renewal price, minimum term and price rise cap, in writing?) Tj ET
+BT /F1 11 Tf 56 294 Td () Tj ET
+BT /F1 11 Tf 56 284 Td (Planning estimate only, not a vendor quote. Confirm current pricing before buying.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002627 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2697
+%%EOF

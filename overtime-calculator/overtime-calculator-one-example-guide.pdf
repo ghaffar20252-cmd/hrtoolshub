@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1455 >>
+stream
+BT
+/F1 20 Tf
+56 756 Td
+(Overtime Calculator - One Worked Example) Tj
+/F1 11 Tf
+0 -28 Td
+(HRToolsHub - Figures checked 31 December 2026) Tj
+0 -18 Td
+0 -18 Td
+(Example: $25 an hour, 40 regular hours and 8 overtime hours) Tj
+0 -18 Td
+(in one week, paid at time and a half.) Tj
+0 -18 Td
+0 -18 Td
+(Step 1: Regular pay. 40 hours x $25 = $1,000.) Tj
+0 -18 Td
+(Step 2: Overtime rate. $25 x 1.5 = $37.50 an hour.) Tj
+0 -18 Td
+(Step 3: Overtime pay. 8 hours x $37.50 = $300.) Tj
+0 -18 Td
+(Step 4: Total gross pay. $1,000 + $300 = $1,300 for the week.) Tj
+0 -18 Td
+0 -18 Td
+(Formulas:) Tj
+0 -18 Td
+(Regular pay = hourly rate x regular hours.) Tj
+0 -18 Td
+(Overtime rate = hourly rate x multiplier \(1.5 or 2\).) Tj
+0 -18 Td
+(Overtime pay = overtime rate x overtime hours.) Tj
+0 -18 Td
+(Total gross pay = regular pay + overtime pay.) Tj
+0 -18 Td
+0 -18 Td
+(Federal note: for covered, nonexempt employees, the Fair) Tj
+0 -18 Td
+(Labor Standards Act requires overtime pay of at least one) Tj
+0 -18 Td
+(and one-half times the regular rate after 40 hours of work) Tj
+0 -18 Td
+(in a workweek \(U.S. Department of Labor\). State law, a) Tj
+0 -18 Td
+(contract or employer policy can require more. Overtime is) Tj
+0 -18 Td
+(worked out week by week, so do not average a long week) Tj
+0 -18 Td
+(with a short week in a biweekly paycheck.) Tj
+0 -18 Td
+0 -18 Td
+(Gross pay before tax withholding and deductions.) Tj
+0 -18 Td
+(Estimate only, not legal, tax or payroll advice.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001748 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1818
+%%EOF

@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Texas Wage Calculator 2027: Take-Home Pay</title><meta name="description" content="Use this Texas wage calculator to estimate take-home pay from salary or hourly wages after federal tax and FICA. Texas state income tax is $0.">
+<link rel="canonical" href="https://hrtoolshub.com/texas-wage-calculator/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--ice:#f4f8ff;--green:#10b981;--amber:#f59e0b;--coral:#f97316;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(32px,4vw,46px)}
+h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:20px;font-weight:700}
+p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.25)}
+.btn-glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-soft{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+/* sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:70;background:rgba(255,253,249,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:'Plus Jakarta Sans';font-weight:800;font-size:12px;text-align:center;line-height:1.15;margin-bottom:10px}
+.side-logo svg{width:36px;height:26px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a,.side-nav button{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700;border:0;background:transparent;width:100%}
+.side-nav a:hover,.side-nav button:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted)}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.greet em{font-style:italic;color:var(--blue)}
+.greeting-sub{margin:8px 0 0;color:#68758a;font-size:17px}
+.top-tools{display:flex;align-items:center;gap:14px;flex:0 1 560px;justify-content:flex-end}
+.top-search{position:relative;flex:1 1 auto;min-width:0;max-width:440px}
+.search{display:flex;width:100%;min-width:0;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 18px 45px rgba(11,42,91,.14);padding:8px;display:none;z-index:20}
+.suggestions.open{display:block}
+.suggestions a{display:flex;justify-content:space-between;gap:16px;padding:11px 13px;border-radius:12px;color:var(--navy);font-weight:600}
+.suggestions a:hover{background:var(--ice);text-decoration:none}.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+/* hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:600px;overflow:hidden;border-radius:34% 66% 30% 70% / 13% 18% 15% 17%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.9) 0%,rgba(11,42,91,.62) 46%,rgba(11,42,91,.06) 80%)}
+.featured-copy{position:relative;z-index:2;max-width:640px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy .eyebrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(50px,5.6vw,80px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px;letter-spacing:-.02em}
+.answer{font-size:18px;line-height:1.6;color:#eaf2ff;max-width:560px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:38px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.hero-side{display:grid;gap:24px;align-content:stretch}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 24% 28% 22% 26%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.2);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(11,42,91,.75))}
+.sun{position:absolute;z-index:2;right:72px;top:44px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:36px;right:36px;bottom:34px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.04em;color:#dbeafe;text-transform:uppercase;font-size:12px}
+.pay-widget-copy strong{display:block;font-family:'Plus Jakarta Sans';font-size:52px;line-height:1.05;letter-spacing:-.04em;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.pay-widget-copy .per{font-size:17px;color:#dbeafe}
+.pay-widget-copy .chip{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}
+.next-head h3{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover;flex:0 0 auto}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.next-card .btn{margin-top:18px;width:100%}
+/* stats + shortcuts */
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #efe7d8}.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:'Plus Jakarta Sans';font-size:30px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:12px 12px 28px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.9);transition:transform .18s}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin:0 auto 12px}
+/* sections */
+.section{padding:72px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:30px}
+.section-head p{max-width:640px;margin-top:12px;font-size:17px}
+.banner{width:100%;height:230px;object-fit:cover;border-radius:30px;box-shadow:0 0 0 8px rgba(255,255,255,.6),16px 18px 40px rgba(112,91,65,.18);margin-bottom:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:12px 12px 30px rgba(174,156,128,.15),-8px -8px 22px rgba(255,255,255,.88);min-width:0}
+.card>img{width:100%;height:168px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.card h3{margin-bottom:8px}.card p{font-size:15px;margin:0}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .card{padding:20px;grid-column:span 2}.bento .featured,.bento .wide{grid-column:span 3;background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.tag{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+/* calculator */
+.calc-shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.calc-card{background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.calc-form{padding:34px}.calc-form h3{font-size:26px;margin-bottom:8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.presets button{border:1px solid #dbeafe;background:var(--ice);color:var(--navy);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px}
+.presets button:hover,.presets button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.field{margin-top:20px}.field label{display:block;color:var(--navy);font-weight:700;font-size:14px;margin-bottom:8px}
+.input-wrap{display:flex;align-items:center;border:1px solid #d8cfbd;border-radius:14px;background:#fff;overflow:hidden}
+.input-wrap span{padding-left:16px;color:var(--muted);font-weight:700}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+.fineprint{font-size:13px;color:var(--muted);margin-top:16px}
+.results{background:linear-gradient(155deg,var(--navy),var(--blue) 62%,#0284c7);color:#dbeafe;padding:34px;display:flex;flex-direction:column}
+.results .label{font-size:14px;font-weight:700;color:#bfdbfe}
+.net{font-family:'Plus Jakarta Sans';font-size:clamp(44px,5vw,60px);line-height:1;color:#fff;font-weight:800;letter-spacing:-.04em;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.breakdown{margin-top:20px}
+.breakdown div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.breakdown strong{color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.bar-row{display:grid;grid-template-columns:92px 1fr 84px;gap:12px;align-items:center;margin:10px 0;font-size:13px}
+.bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
+.bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #f0e9db;font-size:15px;font-variant-numeric:tabular-nums}
+th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:14px}
+tr.hl td{background:#eff6ff;color:var(--navy)}
+td strong{color:var(--blue)}
+.note{font-size:14px;color:var(--muted)}
+/* two col prose */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
+/* quote + panel */
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.95),rgba(255,253,249,.6) 58%,rgba(255,253,249,.05))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy .big{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;color:var(--navy);margin:18px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.map-panel h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:24px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+.mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
+.mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
+.faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 22px;box-shadow:8px 8px 22px rgba(174,156,128,.12)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"-"}
+.faq details p{padding:0 0 20px;margin:0}
+/* footer */
+footer{background:var(--navy);color:#bfdbfe;padding:44px 0 0;margin-top:72px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px}
+footer .logo{color:#fff;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:800}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#dbeafe}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* ask guide */
+.mascot-btn{position:fixed;right:20px;bottom:20px;z-index:65;height:58px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;border:3px solid #fff;box-shadow:0 14px 32px rgba(11,42,91,.3);font-weight:800}
+.mascot-panel{position:fixed;right:20px;bottom:90px;z-index:65;width:min(370px,calc(100vw - 40px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:26px;box-shadow:0 24px 55px rgba(11,42,91,.25);padding:22px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+.mascot-panel .ans{background:var(--ice);border-radius:14px;padding:13px 15px;margin:14px 0;min-height:54px;font-size:15px}
+.mascot-panel input{width:100%;padding:12px 14px;border:1px solid #d8cfbd;border-radius:12px;color:var(--navy);background:#fff}
+.chip-btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border:1px solid #dbeafe;border-radius:999px;background:#fff;cursor:pointer;font-size:13px;color:var(--navy);font-weight:600}
+.mobile-nav{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+ body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
+ .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
+ .featured-blob{min-height:560px;border-radius:34px}.featured-copy{padding:42px 28px 118px}.featured-copy h1{font-size:50px}.answer{font-size:17px}.thumb-row{left:28px;bottom:26px}
+ .hero-side{grid-template-columns:1fr}.pay-widget{min-height:310px;border-radius:38px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid #efe7d8}
+ .shortcuts{grid-template-columns:repeat(2,1fr)}.section{padding:52px 0 4px}.section-head{display:block}
+ .calc-card{grid-template-columns:1fr}.calc-form,.results{padding:26px}
+ .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
+ .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
+ .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+ .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+}
+@media print{.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.toolbar,.top-tools,.shortcuts{display:none}body{padding:0;background:#fff}}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+
+.select-wrap select{width:100%;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Texas Wage Calculator 2027: Take-Home Pay", "description": "Use this Texas wage calculator to estimate take-home pay from salary or hourly wages after federal tax and FICA. Texas state income tax is $0.", "url": "https://hrtoolshub.com/texas-wage-calculator/", "inLanguage": "en-US", "dateModified": "2026-12-31", "applicationCategory": "FinanceApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "Texas Wage Calculator", "item": "https://hrtoolshub.com/texas-wage-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much tax is taken out of a paycheck in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "In this estimate, a single filer on a $75,000 salary has $13,127 a year taken out for federal income tax, Social Security and Medicare combined, and $0 for Texas state income tax. That is about 17.50 percent of gross pay, leaving $61,873 a year or $2,379.73 every two weeks, before benefits and credits."}}, {"@type": "Question", "name": "How do I calculate Texas take-home pay?", "acceptedAnswer": {"@type": "Answer", "text": "Start with gross pay, subtract pre-tax 401(k) and health deductions and the standard deduction, then apply the federal bracket rates to what is left. Subtract Social Security at 6.2 percent up to the wage cap and Medicare at 1.45 percent. Texas state income tax is $0. Divide the yearly result by 52, 26, 24 or 12 paychecks for your pay frequency."}}, {"@type": "Question", "name": "How much is a $75,000 salary after tax in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "For a single filer with no pre-tax deductions, this estimate gives $61,873 a year after federal tax and FICA, with $0 Texas state income tax. Paid every two weeks that is $2,379.73 per paycheck from $2,884.62 gross. Paid monthly it is about $5,156.08. Benefits, credits and withholding forms change the real figure."}}, {"@type": "Question", "name": "Does Texas have a state income tax?", "acceptedAnswer": {"@type": "Answer", "text": "No. Texas has no state income tax on wages and no local income tax, so there is no Texas withholding line on a paycheck. Federal income tax, Social Security and Medicare still come out. Sales tax and property tax are separate taxes and do not come out of a paycheck."}}, {"@type": "Question", "name": "How much is FICA tax in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "FICA is the same in Texas as in every state. Social Security is 6.2 percent of wages up to the 2027 wage base of $192,300, so the most an employee pays is $11,922.60. Medicare is 1.45 percent of all wages, plus an extra 0.9 percent on wages over $200,000 for single filers or $250,000 for married couples filing jointly."}}, {"@type": "Question", "name": "What is the minimum wage in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "The Texas minimum wage is $7.25 an hour, the same as the federal rate, because Texas law adopts the federal figure. At 40 hours a week that is $290 a week or $15,080 a year gross. In this estimate a single filer keeps $13,926.38 a year after FICA, with no federal income tax because the standard deduction covers the income."}}, {"@type": "Question", "name": "What is the tipped wage in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "A tipped employee in Texas can be paid a cash wage of $2.13 an hour if tips bring total pay to at least $7.25 an hour. The employer can count up to $5.12 an hour of tips toward the minimum wage. If cash wage plus tips fall below $7.25 an hour, the employer must pay the difference."}}, {"@type": "Question", "name": "How does overtime pay work in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "For most nonexempt workers, overtime is 1.5 times the regular rate for hours over 40 in a workweek. Texas has no separate daily overtime rule in this estimate, so a long day inside a 40 hour week does not by itself create overtime. At $20 an hour, a 45 hour week pays $800 straight time plus $150 overtime, which is $950 gross."}}, {"@type": "Question", "name": "How do I convert a Texas salary to an hourly wage?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the yearly salary by the hours you work in a year. A full-time year is 40 hours times 52 weeks, which is 2,080 hours. A $75,000 salary divided by 2,080 is about $36.06 an hour gross. The estimated take-home pay of $61,873 divided by 2,080 is about $29.75 an hour kept."}}, {"@type": "Question", "name": "What is the difference between biweekly and semi-monthly pay in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "Biweekly means every two weeks, which is 26 paychecks a year. Semi-monthly means twice a month, which is 24 paychecks. The same $61,873 yearly take-home pay is $2,379.73 biweekly but $2,578.04 semi-monthly. The yearly total is the same, only the check size and timing change."}}, {"@type": "Question", "name": "Does a 401(k) reduce Social Security and Medicare tax?", "acceptedAnswer": {"@type": "Answer", "text": "No. A traditional 401(k) contribution lowers federal income tax, but Social Security and Medicare still apply to those wages in this estimate. Pre-tax health premiums through a cafeteria plan usually lower federal income tax and FICA. Putting $6,000 a year into a 401(k) on a $75,000 salary saves about $1,320 of federal tax here, while take-home pay falls by about $4,680 because the $6,000 itself leaves the paycheck."}}, {"@type": "Question", "name": "Does filing status change Texas take-home pay?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A married couple filing jointly gets wider federal brackets and a larger standard deduction, while Texas tax stays $0 either way. On a $75,000 salary with no pre-tax deductions, this estimate leaves $64,758.50 a year for a married filer, compared with $61,873 for a single filer. That is $2,490.71 every two weeks instead of $2,379.73."}}, {"@type": "Question", "name": "How much is $25 an hour after taxes in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "At 40 hours a week, $25 an hour is $52,000 a year gross. For a single filer with no pre-tax deductions, this estimate leaves $44,030 a year, which is $1,693.46 every two weeks. That is after $3,992 federal income tax, $3,224 Social Security and $754 Medicare, with $0 Texas state income tax."}}, {"@type": "Question", "name": "How is a bonus taxed in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "Texas takes $0 state income tax from a bonus, the same as from regular wages. Federal income tax and FICA still apply under federal rules for supplemental wages. This calculator treats a bonus as ordinary wages if you add it to salary, so a real bonus paycheck can differ because of federal withholding choices."}}, {"@type": "Question", "name": "Why is my Texas paycheck different from this estimate?", "acceptedAnswer": {"@type": "Answer", "text": "This is an estimate, not a pay stub. Your employer withholds federal tax from your Form W-4 elections, and credits, other income, garnishments, union dues, Roth contributions and benefit elections change the result. Social Security also stops once your wages pass the yearly cap, so later paychecks in the year can be larger than the yearly average shown here."}}]}]}</script>
+<script type="application/json" id="faq-data">[{"q": "How much tax is taken out of a paycheck in Texas?", "a": "In this estimate, a single filer on a $75,000 salary has $13,127 a year taken out for federal income tax, Social Security and Medicare combined, and $0 for Texas state income tax. That is about 17.50 percent of gross pay, leaving $61,873 a year or $2,379.73 every two weeks, before benefits and credits."}, {"q": "How do I calculate Texas take-home pay?", "a": "Start with gross pay, subtract pre-tax 401(k) and health deductions and the standard deduction, then apply the federal bracket rates to what is left. Subtract Social Security at 6.2 percent up to the wage cap and Medicare at 1.45 percent. Texas state income tax is $0. Divide the yearly result by 52, 26, 24 or 12 paychecks for your pay frequency."}, {"q": "How much is a $75,000 salary after tax in Texas?", "a": "For a single filer with no pre-tax deductions, this estimate gives $61,873 a year after federal tax and FICA, with $0 Texas state income tax. Paid every two weeks that is $2,379.73 per paycheck from $2,884.62 gross. Paid monthly it is about $5,156.08. Benefits, credits and withholding forms change the real figure."}, {"q": "Does Texas have a state income tax?", "a": "No. Texas has no state income tax on wages and no local income tax, so there is no Texas withholding line on a paycheck. Federal income tax, Social Security and Medicare still come out. Sales tax and property tax are separate taxes and do not come out of a paycheck."}, {"q": "How much is FICA tax in Texas?", "a": "FICA is the same in Texas as in every state. Social Security is 6.2 percent of wages up to the 2027 wage base of $192,300, so the most an employee pays is $11,922.60. Medicare is 1.45 percent of all wages, plus an extra 0.9 percent on wages over $200,000 for single filers or $250,000 for married couples filing jointly."}, {"q": "What is the minimum wage in Texas?", "a": "The Texas minimum wage is $7.25 an hour, the same as the federal rate, because Texas law adopts the federal figure. At 40 hours a week that is $290 a week or $15,080 a year gross. In this estimate a single filer keeps $13,926.38 a year after FICA, with no federal income tax because the standard deduction covers the income."}, {"q": "What is the tipped wage in Texas?", "a": "A tipped employee in Texas can be paid a cash wage of $2.13 an hour if tips bring total pay to at least $7.25 an hour. The employer can count up to $5.12 an hour of tips toward the minimum wage. If cash wage plus tips fall below $7.25 an hour, the employer must pay the difference."}, {"q": "How does overtime pay work in Texas?", "a": "For most nonexempt workers, overtime is 1.5 times the regular rate for hours over 40 in a workweek. Texas has no separate daily overtime rule in this estimate, so a long day inside a 40 hour week does not by itself create overtime. At $20 an hour, a 45 hour week pays $800 straight time plus $150 overtime, which is $950 gross."}, {"q": "How do I convert a Texas salary to an hourly wage?", "a": "Divide the yearly salary by the hours you work in a year. A full-time year is 40 hours times 52 weeks, which is 2,080 hours. A $75,000 salary divided by 2,080 is about $36.06 an hour gross. The estimated take-home pay of $61,873 divided by 2,080 is about $29.75 an hour kept."}, {"q": "What is the difference between biweekly and semi-monthly pay in Texas?", "a": "Biweekly means every two weeks, which is 26 paychecks a year. Semi-monthly means twice a month, which is 24 paychecks. The same $61,873 yearly take-home pay is $2,379.73 biweekly but $2,578.04 semi-monthly. The yearly total is the same, only the check size and timing change."}, {"q": "Does a 401(k) reduce Social Security and Medicare tax?", "a": "No. A traditional 401(k) contribution lowers federal income tax, but Social Security and Medicare still apply to those wages in this estimate. Pre-tax health premiums through a cafeteria plan usually lower federal income tax and FICA. Putting $6,000 a year into a 401(k) on a $75,000 salary saves about $1,320 of federal tax here, while take-home pay falls by about $4,680 because the $6,000 itself leaves the paycheck."}, {"q": "Does filing status change Texas take-home pay?", "a": "Yes. A married couple filing jointly gets wider federal brackets and a larger standard deduction, while Texas tax stays $0 either way. On a $75,000 salary with no pre-tax deductions, this estimate leaves $64,758.50 a year for a married filer, compared with $61,873 for a single filer. That is $2,490.71 every two weeks instead of $2,379.73."}, {"q": "How much is $25 an hour after taxes in Texas?", "a": "At 40 hours a week, $25 an hour is $52,000 a year gross. For a single filer with no pre-tax deductions, this estimate leaves $44,030 a year, which is $1,693.46 every two weeks. That is after $3,992 federal income tax, $3,224 Social Security and $754 Medicare, with $0 Texas state income tax."}, {"q": "How is a bonus taxed in Texas?", "a": "Texas takes $0 state income tax from a bonus, the same as from regular wages. Federal income tax and FICA still apply under federal rules for supplemental wages. This calculator treats a bonus as ordinary wages if you add it to salary, so a real bonus paycheck can differ because of federal withholding choices."}, {"q": "Why is my Texas paycheck different from this estimate?", "a": "This is an estimate, not a pay stub. Your employer withholds federal tax from your Form W-4 elections, and credits, other income, garnishments, union dues, Roth contributions and benefit elections change the result. Social Security also stops once your wages pass the yearly cap, so later paychecks in the year can be larger than the yearly average shown here."}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HRToolsHub","url":"https://hrtoolshub.com/"}</script></head><body>
+<aside class="sidebar" aria-label="Site">
+<a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub<br>Hub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator" aria-current="page"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/></svg>Hours</a>
+</nav>
+<nav class="side-nav side-bottom"><button type="button" data-ask><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>Ask</button></nav>
+</aside>
+
+<main id="main"><div class="wrap">
+<div class="dashboard-top"><div class="greeting">
+<p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../pay-and-salary/">Pay &amp; Salary</a> &rsaquo; Texas Wage Calculator</p>
+<p class="greet">Hello, <em>Texas paycheck checker</em></p>
+<p class="greeting-sub">Turn a salary or hourly wage into clear take-home pay, with Texas tax at $0.</p></div>
+<div class="top-tools"><div class="top-search"><form class="search" id="site-search" role="search">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="search-input" type="search" placeholder="Search pay tools and guides" aria-label="Search pay tools and guides" autocomplete="off">
+<button type="submit">Search</button></form><div class="suggestions" id="suggestions" aria-label="Search suggestions"></div></div>
+<img class="avatar" src="../assets/hr-team-2.jpg" alt="HR team member" width="56" height="56"></div></div>
+
+<div class="hero-bento"><div class="featured-blob">
+<img src="../assets/hr-team-3.jpg" alt="Payroll paperwork and calculator on a desk" width="1200" height="800">
+<div class="featured-copy"><span class="eyebrow"><i></i>Pay calculator 2027</span>
+<h1>Texas Wage Calculator</h1><p class="answer">A Texas wage calculator estimates take-home pay by subtracting federal income tax, Social Security and Medicare from gross pay, because Texas has no state or local income tax. On a $75,000 salary, a single filer paid every two weeks keeps about $2,379.73 per paycheck in this 2027 estimate, before benefits, credits and other deductions you elected.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Figures checked 31 December 2026</p>
+<p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
+<div class="hero-actions"><a class="btn btn-primary" href="#calculator">Use the calculator</a><a class="btn btn-glass" href="texas-wage-calculator-one-example-guide.pdf" download>Free PDF example</a></div></div>
+<div class="thumb-row"><img src="../assets/hr-team-1.jpg" alt="People at work" width="58" height="58"><img src="../assets/hr-team-2.jpg" alt="HR team at work" width="58" height="58"><img src="../assets/hr-team-4.jpg" alt="People reviewing pay figures" width="58" height="58"><span>$75,000 salary = $2,379.73 biweekly est.</span></div></div>
+<div class="hero-side"><div class="pay-widget"><img src="../assets/hr-team-4.jpg" alt="" width="800" height="600"><div class="sun" aria-hidden="true"></div>
+<div class="pay-widget-copy"><small>Your take-home pay</small><strong id="hero-net">$2,379.73</strong>
+<span class="per">per paycheck, <span id="hero-annual">$61,873.00</span> a year</span><br><span class="chip">Estimate, updates as you type</span></div></div>
+<div class="next-card"><div class="next-head"><h3>Take it with you</h3><span class="tag" style="margin:0">Free PDF</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="People checking a pay example" width="76" height="76"><div><strong>One worked example, one page</strong><span>The $75,000 Texas salary, worked line by line.</span></div></div>
+<a class="btn btn-primary" href="texas-wage-calculator-one-example-guide.pdf" download>Download the free PDF</a></div></div></div>
+
+<div class="stats" aria-label="Key Texas pay figures">
+<div class="stat"><strong>$2,379.73</strong><span>estimated biweekly take-home on a $75,000 salary, single filer</span></div>
+<div class="stat"><strong>$0</strong><span>Texas state and local income tax on wages</span></div>
+<div class="stat"><strong>17.50%</strong><span>of gross pay taken out in that estimate, all lines combined</span></div>
+<div class="stat"><strong>$7.25</strong><span>Texas minimum wage an hour, tipped cash wage $2.13</span></div></div>
+
+<nav class="shortcuts" aria-label="Contents">
+<a class="shortcut" href="#calculator"><img src="../assets/hr-team-1.jpg" alt="Calculator" loading="lazy">Calculator</a>
+<a class="shortcut" href="#take-home-table"><img src="../assets/hr-team-2.jpg" alt="Take-home pay table" loading="lazy">Take-home table</a>
+<a class="shortcut" href="#more-texas-questions"><img src="../assets/hr-team-3.jpg" alt="More Texas pay questions" loading="lazy">More pay questions</a>
+<a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Questions" loading="lazy">Questions</a></nav>
+
+<section class="section" id="calculator"><div class="section-head"><div><span class="eyebrow"><i></i>Free tool</span>
+<h2 style="margin-top:14px">Texas paycheck calculator with taxes: salary or hourly</h2>
+<p>Use this Texas paycheck calculator as a Texas wage calculator hourly or for a yearly salary. Enter gross pay, filing status, pay frequency and any pre-tax 401(k) or health deductions to estimate how much tax will be taken out of your paycheck. Texas state income tax is shown as $0, so the lines left are federal income tax, Social Security and Medicare.</p></div>
+<a class="btn btn-soft" href="texas-wage-calculator-one-example-guide.pdf" download>Free PDF example</a></div>
+<div class="calc-shell" style="grid-template-columns:1fr"><div class="calc-card">
+<div class="calc-form"><h3>Your Texas pay</h3>
+<p class="note">Formula: take-home pay = gross pay - federal income tax - Social Security - Medicare - Texas state income tax ($0) - pre-tax deductions. Yearly figures are divided by your number of paychecks.</p>
+<div class="presets" aria-label="Pay type"><button type="button" data-pmode="salary" class="active" aria-pressed="true">Salary</button><button type="button" data-pmode="hourly" aria-pressed="false">Hourly wage</button></div>
+<div class="presets" aria-label="Examples">
+<button type="button" data-preset="salary,75000,25,40,single,26,0,0">$75,000 salary, single</button>
+<button type="button" data-preset="hourly,75000,25,40,single,26,0,0">$25 an hour, 40 hours</button>
+<button type="button" data-preset="salary,100000,25,40,married,26,0,0">$100,000 salary, married</button>
+<button type="button" data-preset="salary,75000,25,40,single,26,4500,1800">$75,000 plus 401(k) and health</button></div>
+<div class="field" id="field-salary"><label for="t-salary">Gross salary per year (USD)</label><div class="input-wrap"><span>$</span><input id="t-salary" type="number" value="75000" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field" id="field-rate" hidden><label for="t-rate">Hourly wage (USD)</label><div class="input-wrap"><span>$</span><input id="t-rate" type="number" value="25" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field" id="field-hours" hidden><label for="t-hours">Hours worked per week</label><div class="input-wrap"><span>hrs</span><input id="t-hours" type="number" value="40" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-status">Filing status</label><div class="input-wrap select-wrap"><select id="t-status"><option value="single" selected>Single</option><option value="married">Married filing jointly</option><option value="hoh">Head of household</option></select></div></div>
+<div class="field"><label for="t-freq">Pay frequency</label><div class="input-wrap select-wrap"><select id="t-freq"><option value="52">Weekly, 52 paychecks</option><option value="26" selected>Every two weeks, 26 paychecks</option><option value="24">Twice a month, 24 paychecks</option><option value="12">Monthly, 12 paychecks</option></select></div></div>
+<div class="field"><label for="t-401k">Pre-tax 401(k) per year (USD, optional)</label><div class="input-wrap"><span>$</span><input id="t-401k" type="number" value="0" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-health">Pre-tax health or FSA per year (USD, optional)</label><div class="input-wrap"><span>$</span><input id="t-health" type="number" value="0" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<p class="fineprint" id="t-error" role="alert" hidden style="color:#b91c1c;font-weight:700"></p>
+<p class="fineprint">Estimate basis, checked 31 December 2026: 2027 federal brackets and standard deduction from the Internal Revenue Service, Social Security 6.2 percent up to the 2027 wage base of $192,300, Medicare 1.45 percent plus 0.9 percent over the threshold, and Texas state and local income tax at $0. A 401(k) lowers federal income tax only in this estimate. Pre-tax health or FSA lowers federal income tax and FICA. Credits, other income, benefits and Form W-4 elections are not included, so this is an estimate and not tax advice.</p></div>
+<div class="results" aria-live="polite"><span class="label">Estimated take-home pay per paycheck</span>
+<div class="net" id="t-net">$2,379.73</div><span class="label" id="t-summary">from $2,884.62 gross every two weeks</span>
+<div class="breakdown">
+<div><span>Gross pay per paycheck</span><strong id="t-gross">$2,884.62</strong></div>
+<div><span>Federal income tax</span><strong id="t-fed">$284.21</strong></div>
+<div><span>Social Security 6.2%</span><strong id="t-ss">$178.85</strong></div>
+<div><span>Medicare 1.45%</span><strong id="t-med">$41.83</strong></div>
+<div><span>Texas state income tax</span><strong id="t-tx">$0.00</strong></div>
+<div><span>Pre-tax deductions</span><strong id="t-pre">$0.00</strong></div>
+<div><span>Take-home pay per year</span><strong id="t-annual">$61,873.00</strong></div>
+<div><span>Total taken out</span><strong id="t-effective">17.50% of gross</strong></div></div>
+<div id="t-chart" style="margin-top:18px" aria-label="Pay breakdown chart"></div>
+<p class="fineprint" style="color:#bfdbfe">Chart compares take-home pay with each deduction line from your inputs, per paycheck.</p>
+</div></div></div></section>
+
+<section class="section" id="take-home-table"><div class="section-head"><div><span class="eyebrow"><i></i>Quick reference 2027</span>
+<h2 style="margin-top:14px">Texas take-home pay table: common salaries worked out</h2>
+<p>Single filer, paid every two weeks, no pre-tax deductions. Texas state income tax is $0 in every row, so only federal tax and FICA come out.</p></div></div>
+<img class="banner" src="../assets/hr-team-4.jpg" alt="People reviewing pay figures together" loading="lazy">
+<div class="table-scroll"><table><thead><tr><th>Salary per year</th><th>Gross biweekly</th><th>Federal tax</th><th>FICA</th><th>Texas tax</th><th>Take-home biweekly</th><th>Take-home per year</th></tr></thead><tbody>
+<tr><td>$40,000</td><td>$1,538.46</td><td>$98.15</td><td>$117.69</td><td>$0.00</td><td><strong>$1,322.62</strong></td><td>$34,388</td></tr>
+<tr><td>$60,000</td><td>$2,307.69</td><td>$190.46</td><td>$176.54</td><td>$0.00</td><td><strong>$1,940.69</strong></td><td>$50,458</td></tr>
+<tr class="hl"><td>$75,000</td><td>$2,884.62</td><td>$284.21</td><td>$220.67</td><td>$0.00</td><td><strong>$2,379.73</strong></td><td>$61,873</td></tr>
+<tr><td>$100,000</td><td>$3,846.15</td><td>$495.75</td><td>$294.23</td><td>$0.00</td><td><strong>$3,056.17</strong></td><td>$79,461</td></tr>
+<tr><td>$150,000</td><td>$5,769.23</td><td>$937.50</td><td>$441.35</td><td>$0.00</td><td><strong>$4,390.38</strong></td><td>$114,150</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Computed 31 December 2026 with the same estimate basis as the calculator: 2027 federal brackets and standard deduction, FICA, and Texas state income tax at $0, before credits and benefits. Your pay stub can differ because federal withholding uses your Form W-4 elections.</p></section>
+
+<section class="section" id="how-tax-works"><div class="section-head"><div><span class="eyebrow"><i></i>How the lines work</span>
+<h2 style="margin-top:14px">How much tax is taken out of a Texas paycheck?</h2></div></div>
+<div class="split"><div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People comparing paycheck lines" loading="lazy">
+<p>Three tax lines do the work in Texas. Federal income tax is progressive, so higher slices of income are taxed at higher rates. Social Security stops at a yearly wage cap and Medicare does not stop. Texas adds no state or local income tax line. On the $75,000 example the three lines add to $13,127 a year, which is $504.88 in each biweekly paycheck.</p>
+<h3>Texas income tax: $0 state and local</h3>
+<p>Texas is a zero income tax state for wages. There is no Texas withholding form for state income tax and no city income tax in Houston, Dallas, Austin or San Antonio in this estimate. That is why the Texas line in the calculator stays at $0.00 at every salary. Property tax and sales tax still exist in Texas, but they are not deducted from a paycheck.</p>
+<h3>Federal brackets and the standard deduction in 2027</h3>
+<p>For a single filer in 2027, the standard deduction is $16,600. Taxable income is then taxed at 10 percent up to $12,800, 12 percent up to $52,025 and 22 percent up to $109,125, with higher rates above that. A married couple filing jointly gets a $33,200 standard deduction and wider brackets. Head of household gets $24,925. Only the slice inside each bracket pays that bracket rate.</p>
+<h4>FICA: Social Security cap and Medicare threshold</h4>
+<p>Social Security takes 6.2 percent until wages reach the 2027 wage base of $192,300, a maximum of $11,922.60 for the year. Medicare takes 1.45 percent of all wages, plus 0.9 percent on wages over $200,000 for single filers or $250,000 for married couples filing jointly. Together they are 7.65 percent for most workers below those thresholds. Employers must start withholding the extra 0.9 percent once wages pass $200,000 in a year, whatever the filing status, so a real stub can differ from this yearly estimate at high pay.</p>
+<h3>Texas hourly paycheck calculator: from wage to paycheck</h3>
+<p>Hourly pay is annualized first: wage times hours a week times 52 weeks. At $25 an hour and 40 hours a week that is $52,000 gross, and the estimate leaves $44,030 a year or $1,693.46 every two weeks for a single filer. If your hours change week to week, enter your usual week and treat the result as an average. Add expected overtime pay to the wage or hours you enter, because the calculator has no separate overtime line.</p>
+<h4>Salary to hourly in Texas: divide by 2,080</h4>
+<p>A full-time year holds 2,080 hours, so a $75,000 salary is about $36.06 an hour before tax and about $29.75 an hour kept in this estimate. Part-time work uses fewer hours: divide the salary by your weekly hours times 52 to get your own hourly figure.</p>
+</div><div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Team checking payroll figures" loading="lazy">
+<h3>Texas minimum wage and tipped pay</h3>
+<p>The Texas minimum wage is $7.25 an hour, matching the federal rate. Full time at that wage is $290 a week and $15,080 a year gross. A tipped employee can be paid $2.13 an hour in cash wages if tips bring the total to at least $7.25, with a tip credit of up to $5.12 an hour. If tips fall short, the employer must make up the difference. Tips are still taxable wages for federal tax and FICA.</p>
+<h3>Pre-tax 401(k) and health deductions</h3>
+<p>The two pre-tax boxes work differently. A traditional 401(k) lowers the income taxed by federal income tax, but Social Security and Medicare still apply. Pre-tax health premiums and FSA contributions through a cafeteria plan usually lower federal income tax and FICA. On a $75,000 salary, a $4,500 401(k) plus $1,800 of pre-tax health deductions cuts federal tax to $6,003.50 in this estimate and leaves $57,096.70 a year, or $2,196.03 every two weeks.</p>
+<h3>Weekly, biweekly and monthly paychecks</h3>
+<p>Pay frequency changes check size, not yearly take-home pay. The $61,873 yearly estimate is $1,189.87 a week over 52 paychecks, $2,379.73 every two weeks over 26, $2,578.04 twice a month over 24, or $5,156.08 a month over 12. Compare job offers on yearly take-home pay first, then check the frequency.</p>
+</div></div></section>
+
+<section class="section" id="overtime"><div class="inspiration">
+<div class="quote-card"><img src="../assets/hr-team-2.jpg" alt="Worker checking hours" loading="lazy"><div class="quote-copy"><span class="eyebrow"><i></i>Weekly overtime</span>
+<p>&ldquo;In Texas, the week matters for overtime.&rdquo;</p><span>Hours over 40 in a workweek earn time and a half for most nonexempt workers. Check the weekly total before you query a stub.</span></div></div>
+<div class="card prose" style="padding:34px"><h3>Texas overtime: 1.5 times after 40 hours</h3>
+<p>For most nonexempt workers, the general rule is 1.5 times the regular rate for hours over 40 in a workweek. There is no separate Texas daily overtime rule in this estimate, so four 10 hour days make a 40 hour week with no overtime, while five 9 hour days make 45 hours with 5 overtime hours. Exemptions and special workweek rules can apply, so check your classification if a stub looks short.</p>
+<div class="breakdown" style="background:var(--ice);color:var(--slate)">
+<div><span>$20 an hour, 45 hour week: 40 straight + 5 at 1.5 times</span><strong>$950.00</strong></div>
+<div><span>Same week at straight time only</span><strong>$900.00</strong></div>
+<div><span>$25 an hour, 45 hour week: 40 straight + 5 at 1.5 times</span><strong>$1,187.50</strong></div>
+<div><span>Overtime premium in that $25 week</span><strong>$93.75</strong></div></div>
+<p>Overtime wages are taxed like regular wages in this estimate. Add expected overtime to the salary or hours you enter, because the calculator has no separate overtime line.</p>
+</div></div></section>
+
+<section class="section" id="common-mistakes"><div class="section-head"><div><span class="eyebrow"><i></i>Watch out</span>
+<h2 style="margin-top:14px">Common mistakes</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Checking a pay stub" loading="lazy"><span class="tag">Zero tax myth</span><h3>Expecting no tax because Texas has no income tax</h3><p>Texas state income tax is $0, but federal income tax and FICA still take $13,127 a year from a $75,000 salary in this estimate. A Texas paycheck is bigger than the same salary in a state with income tax, not tax free.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Comparing paycheck dates" loading="lazy"><span class="tag">Pay frequency</span><h3>Mixing up biweekly and twice a month</h3><p>Every two weeks means 26 paychecks and twice a month means 24. The same $61,873 yearly take-home pay is $2,379.73 biweekly but $2,578.04 semi-monthly. Comparing the two check sizes without the count makes one job look better than it is.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Reading tax brackets" loading="lazy"><span class="tag">Top bracket</span><h3>Reading the top bracket as your tax rate</h3><p>A single filer on $75,000 reaches the 22 percent federal bracket, but federal income tax in this estimate is $7,389.50, about 9.85 percent of gross pay. Only the slice inside each bracket pays that bracket rate, so the average rate stays well below the top rate.</p></div>
+</div></section>
+
+<section class="section" id="problems"><div class="section-head"><div><span class="eyebrow"><i></i>Real problems</span>
+<h2 style="margin-top:14px">Texas paycheck problems people run into</h2>
+<p>Three stub surprises come up again and again. Run each one in the calculator before you query payroll.</p></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Employee reviewing a job offer" loading="lazy"><span class="tag">Offer shock</span><h3>The raise that shrinks on the stub</h3><p>Moving from $60,000 to $75,000 adds $15,000 gross, but in this estimate take-home pay rises from $50,458 to $61,873, because each extra dollar is taxed at your top federal bracket rate plus FICA. Compare offers on take-home pay, not salary alone.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Filling in a withholding form" loading="lazy"><span class="tag">W-4</span><h3>A W-4 that no longer fits</h3><p>Federal withholding follows your Form W-4. A second job, a spouse starting work, or a new dependent can make an old W-4 withhold too little or too much. Texas has no state form to fix, so the federal form is the one to update.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Reviewing overtime hours" loading="lazy"><span class="tag">Long days</span><h3>Expecting daily overtime in a 40 hour week</h3><p>Four 10 hour days feel like overtime, but in Texas the general rule counts hours over 40 in the workweek. That schedule is 40 hours, so no overtime premium is due under that rule for most nonexempt workers. A fifth day changes the week and the pay.</p></div>
+</div></section>
+
+<section class="section" id="more-texas-questions"><div class="section-head"><div><span class="eyebrow"><i></i>More questions</span>
+<h2 style="margin-top:14px">More Texas wage questions</h2>
+<p>Texas pay questions answered from the same estimate, from hourly wages to weekly paychecks.</p></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Hourly worker checking pay" loading="lazy"><span class="tag">Hourly</span><h3>How much is $20 an hour after taxes in Texas?</h3><p>At 40 hours a week, $20 an hour is $41,600 a year gross. For a single filer with no pre-tax deductions, this estimate leaves $35,673.60 a year, which is $1,372.06 every two weeks, before benefits and credits.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Working a salary example" loading="lazy"><span class="tag">Salary</span><h3>How much tax is taken out of a $100,000 salary in Texas?</h3><p>For a single filer, this estimate takes out $20,539.50 a year in federal tax and FICA combined, about 20.54 percent of gross pay, with $0 Texas tax. Take-home pay is $79,460.50 a year or $3,056.17 every two weeks.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Checking 2027 figures" loading="lazy"><span class="tag">2027 figures</span><h3>What figures does this Texas paycheck calculator 2027 use?</h3><p>Federal lines use 2027 brackets, the $16,600 single standard deduction and the $192,300 Social Security wage base. Texas state and local income tax is $0. Figures were checked 31 December 2026 against the official sources below.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Converting salary to hourly pay" loading="lazy"><span class="tag">Conversion</span><h3>How do I turn a Texas salary into an hourly wage?</h3><p>Divide by the hours in your working year. Full time is 2,080 hours, so $75,000 is about $36.06 an hour gross and about $29.75 an hour kept in this estimate. For 30 hours a week, divide by 1,560 hours instead.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Reading deduction lines" loading="lazy"><span class="tag">Deductions</span><h3>What deductions come out of a Texas paycheck?</h3><p>The tax lines are federal income tax, Social Security and Medicare, plus any benefit deductions you elected, such as a 401(k) or health premiums. There is no Texas income tax line. On the $75,000 example the tax lines add to $504.88 in each biweekly paycheck.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Weekly paycheck planning" loading="lazy"><span class="tag">Weekly pay</span><h3>What is a $75,000 salary on a weekly paycheck in Texas?</h3><p>Gross pay is $1,442.31 a week over 52 paychecks. For a single filer with no pre-tax deductions, this estimate leaves $1,189.87 a week after federal tax and FICA, with $0 Texas state income tax.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="City skyline and paycheck" loading="lazy"><span class="tag">City tax</span><h3>Is there a city income tax in Houston, Dallas or Austin?</h3><p>Not in this estimate. Texas has no state or local income tax on wages, so the same federal and FICA lines apply in Houston, Dallas, Austin and San Antonio. A different wage changes the gross pay, not the tax lines.</p></div>
+</div></section>
+
+<section class="section" id="worked-examples" style="padding-top:0"><div class="section-head"><div><span class="eyebrow"><i></i>Worked examples</span>
+<h2 style="margin-top:14px">Three Texas paychecks worked step by step</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Working a salary example" loading="lazy"><span class="tag">Salary, single</span><h3>$75,000 salary paid every two weeks</h3><p>Step 1: gross per paycheck is $75,000 divided by 26, which is $2,884.62. Step 2: yearly deductions are federal tax $7,389.50, Social Security $4,650, Medicare $1,087.50 and Texas tax $0, a total of $13,127. Step 3: take-home pay is $61,873 a year, which is $2,379.73 every two weeks.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Working an hourly example" loading="lazy"><span class="tag">Hourly, single</span><h3>$25 an hour at 40 hours a week</h3><p>Step 1: yearly gross is $25 times 40 times 52, which is $52,000. Step 2: yearly deductions are federal tax $3,992, Social Security $3,224, Medicare $754 and Texas tax $0, a total of $7,970. Step 3: take-home pay is $44,030 a year, which is $1,693.46 every two weeks.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Working a married filer example" loading="lazy"><span class="tag">Salary, married</span><h3>$75,000 salary, married filing jointly</h3><p>Step 1: wider brackets and a larger standard deduction cut federal tax to $4,504. Step 2: Social Security $4,650, Medicare $1,087.50 and Texas tax $0 stay the same, so total deductions are $10,241.50. Step 3: take-home pay is $64,758.50 a year, which is $2,490.71 every two weeks.</p></div>
+</div></section>
+
+<section class="section" id="related-pages"><div class="section-head"><div><span class="eyebrow"><i></i>Keep exploring</span>
+<h2 style="margin-top:14px">Related pages</h2></div></div>
+<div class="grid g2">
+<div class="card"><img src="../assets/hr-team-4.jpg" alt="People reviewing pay figures" loading="lazy"><h3><a href="../california-wage-calculator/">California Wage Calculator</a></h3><p>Compare the same salary with California income tax and SDI taken out.</p></div>
+<div class="card"><img src="../assets/hr-team-1.jpg" alt="People at work" loading="lazy"><h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a></h3><p>Convert salary to hourly, weekly, biweekly and monthly pay.</p></div>
+<div class="card"><img src="../assets/hr-team-5.jpg" alt="People checking payroll records" loading="lazy"><h3><a href="../payroll-register/">Payroll Register</a></h3><p>See how gross pay, deductions and net pay are recorded for a pay run.</p></div>
+<div class="card"><img src="../assets/hr-team-2.jpg" alt="HR team reviewing wage rules" loading="lazy"><h3><a href="../north-dakota-minimum-wage/">North Dakota Minimum Wage</a></h3><p>Minimum wage, tipped pay and overtime rules in another state.</p></div>
+</div></section>
+
+<section class="section" id="faq" style="padding-bottom:8px"><div class="section-head"><div><span class="eyebrow"><i></i>Questions</span>
+<h2 style="margin-top:14px">Frequently asked questions</h2></div></div>
+<div class="faq-grid"><div class="faq-side"><img src="../assets/hr-team-2.jpg" alt="HR team answering questions" loading="lazy">
+<div class="card"><h3>Sources</h3><p>Formulas and tables computed on this page, 31 December 2026. Federal brackets and standard deduction: Internal Revenue Service, <a href="https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts">tax year 2027 inflation adjustments, Revenue Procedure 2026-35</a>, checked 31 December 2026. Social Security wage base $192,300 for 2027: Social Security Administration, <a href="https://www.ssa.gov/cola/factsheets/2027.html">2027 cost of living fact sheet</a>, checked 31 December 2026. Texas minimum wage and overtime: Texas Workforce Commission, <a href="https://www.twc.texas.gov/programs/wage-and-hour/texas-minimum-wage-law">Texas Minimum Wage Law</a> and <a href="https://efte.twc.texas.gov/flsa_does_and_doesnt_do.html">Fair Labor Standards Act guidance</a>, checked 31 December 2026. Tipped cash wage $2.13: United States Department of Labor Wage and Hour guidance for Texas, checked 31 December 2026. Estimate only, before credits and Form W-4 elections.</p>
+<p style="margin-top:14px"><a class="btn btn-primary" href="texas-wage-calculator-one-example-guide.pdf" download>Download the free one example PDF</a></p></div></div>
+<div class="faq"><details><summary>How much tax is taken out of a paycheck in Texas?</summary><p>In this estimate, a single filer on a $75,000 salary has $13,127 a year taken out for federal income tax, Social Security and Medicare combined, and $0 for Texas state income tax. That is about 17.50 percent of gross pay, leaving $61,873 a year or $2,379.73 every two weeks, before benefits and credits.</p></details><details><summary>How do I calculate Texas take-home pay?</summary><p>Start with gross pay, subtract pre-tax 401(k) and health deductions and the standard deduction, then apply the federal bracket rates to what is left. Subtract Social Security at 6.2 percent up to the wage cap and Medicare at 1.45 percent. Texas state income tax is $0. Divide the yearly result by 52, 26, 24 or 12 paychecks for your pay frequency.</p></details><details><summary>How much is a $75,000 salary after tax in Texas?</summary><p>For a single filer with no pre-tax deductions, this estimate gives $61,873 a year after federal tax and FICA, with $0 Texas state income tax. Paid every two weeks that is $2,379.73 per paycheck from $2,884.62 gross. Paid monthly it is about $5,156.08. Benefits, credits and withholding forms change the real figure.</p></details><details><summary>Does Texas have a state income tax?</summary><p>No. Texas has no state income tax on wages and no local income tax, so there is no Texas withholding line on a paycheck. Federal income tax, Social Security and Medicare still come out. Sales tax and property tax are separate taxes and do not come out of a paycheck.</p></details><details><summary>How much is FICA tax in Texas?</summary><p>FICA is the same in Texas as in every state. Social Security is 6.2 percent of wages up to the 2027 wage base of $192,300, so the most an employee pays is $11,922.60. Medicare is 1.45 percent of all wages, plus an extra 0.9 percent on wages over $200,000 for single filers or $250,000 for married couples filing jointly.</p></details><details><summary>What is the minimum wage in Texas?</summary><p>The Texas minimum wage is $7.25 an hour, the same as the federal rate, because Texas law adopts the federal figure. At 40 hours a week that is $290 a week or $15,080 a year gross. In this estimate a single filer keeps $13,926.38 a year after FICA, with no federal income tax because the standard deduction covers the income.</p></details><details><summary>What is the tipped wage in Texas?</summary><p>A tipped employee in Texas can be paid a cash wage of $2.13 an hour if tips bring total pay to at least $7.25 an hour. The employer can count up to $5.12 an hour of tips toward the minimum wage. If cash wage plus tips fall below $7.25 an hour, the employer must pay the difference.</p></details><details><summary>How does overtime pay work in Texas?</summary><p>For most nonexempt workers, overtime is 1.5 times the regular rate for hours over 40 in a workweek. Texas has no separate daily overtime rule in this estimate, so a long day inside a 40 hour week does not by itself create overtime. At $20 an hour, a 45 hour week pays $800 straight time plus $150 overtime, which is $950 gross.</p></details><details><summary>How do I convert a Texas salary to an hourly wage?</summary><p>Divide the yearly salary by the hours you work in a year. A full-time year is 40 hours times 52 weeks, which is 2,080 hours. A $75,000 salary divided by 2,080 is about $36.06 an hour gross. The estimated take-home pay of $61,873 divided by 2,080 is about $29.75 an hour kept.</p></details><details><summary>What is the difference between biweekly and semi-monthly pay in Texas?</summary><p>Biweekly means every two weeks, which is 26 paychecks a year. Semi-monthly means twice a month, which is 24 paychecks. The same $61,873 yearly take-home pay is $2,379.73 biweekly but $2,578.04 semi-monthly. The yearly total is the same, only the check size and timing change.</p></details><details><summary>Does a 401(k) reduce Social Security and Medicare tax?</summary><p>No. A traditional 401(k) contribution lowers federal income tax, but Social Security and Medicare still apply to those wages in this estimate. Pre-tax health premiums through a cafeteria plan usually lower federal income tax and FICA. Putting $6,000 a year into a 401(k) on a $75,000 salary saves about $1,320 of federal tax here, while take-home pay falls by about $4,680 because the $6,000 itself leaves the paycheck.</p></details><details><summary>Does filing status change Texas take-home pay?</summary><p>Yes. A married couple filing jointly gets wider federal brackets and a larger standard deduction, while Texas tax stays $0 either way. On a $75,000 salary with no pre-tax deductions, this estimate leaves $64,758.50 a year for a married filer, compared with $61,873 for a single filer. That is $2,490.71 every two weeks instead of $2,379.73.</p></details><details><summary>How much is $25 an hour after taxes in Texas?</summary><p>At 40 hours a week, $25 an hour is $52,000 a year gross. For a single filer with no pre-tax deductions, this estimate leaves $44,030 a year, which is $1,693.46 every two weeks. That is after $3,992 federal income tax, $3,224 Social Security and $754 Medicare, with $0 Texas state income tax.</p></details><details><summary>How is a bonus taxed in Texas?</summary><p>Texas takes $0 state income tax from a bonus, the same as from regular wages. Federal income tax and FICA still apply under federal rules for supplemental wages. This calculator treats a bonus as ordinary wages if you add it to salary, so a real bonus paycheck can differ because of federal withholding choices.</p></details><details><summary>Why is my Texas paycheck different from this estimate?</summary><p>This is an estimate, not a pay stub. Your employer withholds federal tax from your Form W-4 elections, and credits, other income, garnishments, union dues, Roth contributions and benefit elections change the result. Social Security also stops once your wages pass the yearly cap, so later paychecks in the year can be larger than the yearly average shown here.</p></details></div></div></section>
+</div></main>
+
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/raise-calculator/" style="color:#dbeafe">Raise Calculator</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+<nav class="mobile-nav" aria-label="Site">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="#faq"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>FAQ</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a></nav>
+
+<button class="mascot-btn" type="button" data-ask aria-label="Ask the HRToolsHub guide">Ask guide</button>
+<div class="mascot-panel" role="dialog" aria-label="HRToolsHub page guide"><h3>Page guide</h3>
+<p class="note">Answers come only from this page. If the answer is not here, the guide will say so.</p>
+<div class="ans" id="mascot-ans">Ask a question about this page, or tap a suggestion.</div>
+<input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question">
+<p style="margin-top:14px"><button class="btn btn-primary" type="button" id="mascot-go" style="min-height:44px">Ask</button></p>
+<div><button class="chip-btn" type="button">How much tax is taken out of a paycheck in Texas?</button><button class="chip-btn" type="button">Does Texas have a state income tax?</button><button class="chip-btn" type="button">How does overtime pay work in Texas?</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+
+<script>
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.'))}else{prompt('Copy this link:',location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the direct answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel');
+document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>panel.classList.toggle('open')));
+function askMascot(q){const box=document.getElementById('mascot-ans');const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many']);const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2&&!stop.has(w));let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(f.q.toLowerCase().replace(/,/g,'').includes(w))s+=2;if(f.a.toLowerCase().replace(/,/g,'').includes(w))s+=1});if(s>score){score=s;best=f}});box.textContent=(best&&score>=4)?best.a:"I do not know that from this page. Please check the FAQ section on this page."}
+document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+const PAGES=[['Texas Wage Calculator','#calculator','This page'],['Take-home pay table','#take-home-table','Table'],['More Texas wage questions','#more-texas-questions','Questions'],['How much tax is taken out','#how-tax-works','Guide'],['Texas overtime','#overtime','Guide'],['Common mistakes','#common-mistakes','Guide'],['Frequently asked questions','#faq','Questions'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['California Wage Calculator','../california-wage-calculator/','Tool'],['Salary to Hourly Calculator','../salary-to-hourly-calculator/','Tool'],['Payroll Register','../payroll-register/','Guide'],['North Dakota Minimum Wage','../north-dakota-minimum-wage/','Guide']];
+const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
+function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
+sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
+document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try Texas, hourly or questions.')});
+const fmt=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+let pmode='salary';
+const FED={single:[16600,[12800,52025,109125,208325,264550,661375]],married:[33200,[25600,104050,218250,416650,529100,793650]],hoh:[24925,[18250,69650,109100,208300,264550,661350]]};
+const FR=[.10,.12,.22,.24,.32,.35,.37];
+function bracketTax(taxable,thr,rates){let t=0,prev=0;for(let i=0;i<rates.length;i++){const cap=i<thr.length?thr[i]:Infinity;if(taxable>prev)t+=(Math.min(taxable,cap)-prev)*rates[i];prev=cap}return t}
+function clearResults(msg){const err=document.getElementById('t-error');err.textContent=msg;err.hidden=false;
+['t-net','t-gross','t-fed','t-ss','t-med','t-tx','t-pre','t-annual','t-effective','hero-net','hero-annual'].forEach(id=>document.getElementById(id).textContent='n/a');
+document.getElementById('t-summary').textContent='Fix the inputs above to see your result.';document.getElementById('t-chart').innerHTML=''}
+function num(id){const v=document.getElementById(id).value.trim();return v===''?null:parseFloat(v)}
+function toolCalc(){
+const salary=num('t-salary'),rate=num('t-rate'),hours=num('t-hours'),kRaw=num('t-401k'),hRaw=num('t-health');
+const status=document.getElementById('t-status').value,freq=parseFloat(document.getElementById('t-freq').value);
+const k401=kRaw===null?0:kRaw,health=hRaw===null?0:hRaw,pretax=k401+health;
+const gross=pmode==='salary'?salary:(rate!==null&&hours!==null?rate*hours*52:null);
+const errors=[];
+const badSalary=pmode==='salary'&&!(salary>0),badRate=pmode==='hourly'&&!(rate>0),badHours=pmode==='hourly'&&!(hours>0&&hours<=168);
+const badPre=!(k401>=0)||!(health>=0)||(gross!==null&&gross>0&&pretax>=gross);
+if(badSalary)errors.push('Gross salary must be more than $0.');
+if(badRate)errors.push('Hourly wage must be more than $0.');
+if(badHours)errors.push('Hours per week must be more than 0 and no more than 168.');
+if(badPre)errors.push('Pre-tax deductions must be $0 or more and together less than gross pay. Leave a box blank if there are none.');
+[['t-salary',badSalary],['t-rate',badRate],['t-hours',badHours],['t-401k',badPre],['t-health',badPre]].forEach(([id,bad])=>{const el=document.getElementById(id);if(bad)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')});
+if(errors.length){clearResults(errors.join(' '));return}
+const err=document.getElementById('t-error');err.textContent='';err.hidden=true;
+const fedTaxable=Math.max(0,gross-pretax-FED[status][0]);
+const fed=bracketTax(fedTaxable,FED[status][1],FR);
+const ficaWages=Math.max(0,gross-health);
+const ss=Math.min(ficaWages,192300)*.062;
+const med=ficaWages*.0145+Math.max(0,ficaWages-(status==='married'?250000:200000))*.009;
+const tx=0;
+const total=fed+ss+med+tx+pretax;
+const net=gross-total;
+document.getElementById('t-net').textContent=fmt(net/freq);
+document.getElementById('hero-net').textContent=fmt(net/freq);
+document.getElementById('hero-annual').textContent=fmt(net);
+document.getElementById('t-gross').textContent=fmt(gross/freq);
+document.getElementById('t-fed').textContent=fmt(fed/freq);
+document.getElementById('t-ss').textContent=fmt(ss/freq);
+document.getElementById('t-med').textContent=fmt(med/freq);
+document.getElementById('t-tx').textContent=fmt(tx/freq);
+document.getElementById('t-pre').textContent=fmt(pretax/freq);
+document.getElementById('t-annual').textContent=fmt(net);
+document.getElementById('t-effective').textContent=(total/gross*100).toFixed(2)+'% of gross';
+const freqName={52:'every week',26:'every two weeks',24:'twice a month',12:'every month'}[freq];
+document.getElementById('t-summary').textContent='from '+fmt(gross/freq)+' gross '+freqName+', '+fmt(net)+' a year';
+const data=[['Take-home',net/freq],['Federal tax',fed/freq],['Social Security',ss/freq],['Medicare',med/freq],['Texas tax',tx/freq],['Pre-tax',pretax/freq]];const mx=Math.max(...data.map(d=>Math.abs(d[1])),1);
+document.getElementById('t-chart').innerHTML=data.map(d=>'<div class="bar-row"><span>'+d[0]+'</span><span class="bar"><i style="width:'+Math.round(Math.abs(d[1])/mx*100)+'%"></i></span><strong>'+fmt(d[1])+'</strong></div>').join('')}
+function syncMode(){
+document.getElementById('field-salary').hidden=pmode!=='salary';
+document.getElementById('field-rate').hidden=pmode!=='hourly';
+document.getElementById('field-hours').hidden=pmode!=='hourly';
+document.querySelectorAll('[data-pmode]').forEach(b=>{const on=b.dataset.pmode===pmode;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')})}
+document.querySelectorAll('[data-pmode]').forEach(b=>b.addEventListener('click',()=>{pmode=b.dataset.pmode;syncMode();toolCalc()}));
+['t-salary','t-rate','t-hours','t-401k','t-health'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(b=>b.classList.remove('active'));toolCalc()}));
+['t-status','t-freq'].forEach(id=>document.getElementById(id).addEventListener('change',toolCalc));
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.preset.split(',');pmode=v[0];document.getElementById('t-salary').value=v[1];document.getElementById('t-rate').value=v[2];document.getElementById('t-hours').value=v[3];document.getElementById('t-status').value=v[4];document.getElementById('t-freq').value=v[5];document.getElementById('t-401k').value=v[6];document.getElementById('t-health').value=v[7];document.querySelectorAll('[data-preset]').forEach(x=>x.classList.toggle('active',x===b));syncMode();toolCalc()}));
+syncMode();toolCalc();
+</script>
+
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
+</script>
+</body></html>

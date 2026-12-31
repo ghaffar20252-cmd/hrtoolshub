@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1803 >>
+stream
+BT /F2 18 Tf 56 760 Td (Employer Payroll Tax Calculator 2027) Tj ET
+BT /F2 13 Tf 56 733 Td (One worked example: $50,000 salary, new Texas employer) Tj ET
+BT /F1 11 Tf 56 691 Td (Social Security: $50,000 x 6.2 percent = $3,100.00) Tj ET
+BT /F1 11 Tf 56 671 Td (2027 wage base is $192,300, so the full salary is taxed.) Tj ET
+BT /F1 11 Tf 56 651 Td (Medicare: $50,000 x 1.45 percent = $725.00, no wage cap.) Tj ET
+BT /F1 11 Tf 56 631 Td (FUTA: $7,000 x 0.6 percent = $42.00, full state credit.) Tj ET
+BT /F1 11 Tf 56 611 Td (Texas unemployment tax: $9,000 x 2.7 percent = $243.00.) Tj ET
+BT /F2 12 Tf 56 571 Td (Total employer payroll tax: $4,110.00 a year.) Tj ET
+BT /F1 11 Tf 56 550 Td (That is 8.22 percent on top of wages.) Tj ET
+BT /F1 11 Tf 56 530 Td (Total cost with salary: $54,110.00 before benefits.) Tj ET
+BT /F1 11 Tf 56 490 Td (Formula: 6.2 percent of wages to the Social Security wage base,) Tj ET
+BT /F1 11 Tf 56 470 Td (plus 1.45 percent of all wages, plus 0.6 percent of the first) Tj ET
+BT /F1 11 Tf 56 450 Td ($7,000, plus your state rate on wages to your state wage base.) Tj ET
+BT /F1 11 Tf 56 430 Td (Caps apply per employee. Replace the Texas rate with the rate) Tj ET
+BT /F1 11 Tf 56 410 Td (on your own state tax rate notice.) Tj ET
+BT /F1 10 Tf 56 370 Td (Sources checked 31 December 2026: IRS Publication 15 \(2027\),) Tj ET
+BT /F1 10 Tf 56 351 Td (Social Security Administration 2027 taxable maximum $192,300) Tj ET
+BT /F1 10 Tf 56 332 Td (announced 14 October 2026, Texas Workforce Commission) Tj ET
+BT /F1 10 Tf 56 313 Td (unemployment tax rates, $9,000 wage base, 2.70 percent entry) Tj ET
+BT /F1 10 Tf 56 294 Td (level rate for 2026. Estimate only, not tax or payroll advice.) Tj ET
+BT /F1 10 Tf 56 275 Td (HRToolsHub, hrtoolshub.com/employer-payroll-tax-calculator/) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002106 00000 n 
+0000002176 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2251
+%%EOF

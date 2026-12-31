@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2073 >>
+stream
+BT /F1 20 Tf 56 760 Td (Accounting Interview Questions: One Worked Example) Tj ET
+BT /F1 11 Tf 56 725 Td (HRToolsHub - free practice example, 2027) Tj ET
+BT /F1 11 Tf 56 706 Td () Tj ET
+BT /F1 13 Tf 56 687 Td (Question: Walk me through how the three financial statements link together.) Tj ET
+BT /F1 11 Tf 56 668 Td () Tj ET
+BT /F1 13 Tf 56 649 Td (Model answer points:) Tj ET
+BT /F1 11 Tf 56 630 Td (1. Income statement: revenue less expenses over a period, ending in net income.) Tj ET
+BT /F1 11 Tf 56 611 Td (2. Balance sheet: assets, liabilities and equity at one date.) Tj ET
+BT /F1 11 Tf 56 592 Td (   Net income flows into retained earnings.) Tj ET
+BT /F1 11 Tf 56 573 Td (3. Cash flow statement: starts with net income in operating activities,) Tj ET
+BT /F1 11 Tf 56 554 Td (   adjusts for non cash items and working capital, then investing) Tj ET
+BT /F1 11 Tf 56 535 Td (   and financing. Ending cash ties back to the balance sheet.) Tj ET
+BT /F1 11 Tf 56 516 Td () Tj ET
+BT /F1 13 Tf 56 497 Td (Say it like this \(fictional example\):) Tj ET
+BT /F1 11 Tf 56 478 Td (Net income links all three. It closes into retained earnings on the) Tj ET
+BT /F1 11 Tf 56 459 Td (balance sheet, and it starts operating cash flow. If receivables rise,) Tj ET
+BT /F1 11 Tf 56 440 Td (profit is ahead of cash, so operating cash flow is lower than net) Tj ET
+BT /F1 11 Tf 56 421 Td (income. Ending cash then agrees to cash on the balance sheet.) Tj ET
+BT /F1 11 Tf 56 402 Td () Tj ET
+BT /F1 13 Tf 56 383 Td (Practice checklist:) Tj ET
+BT /F1 11 Tf 56 364 Td ([ ] Define each statement in one line) Tj ET
+BT /F1 11 Tf 56 345 Td ([ ] Trace net income to retained earnings and to cash flow) Tj ET
+BT /F1 11 Tf 56 326 Td ([ ] Give one working capital example, such as receivables rising) Tj ET
+BT /F1 11 Tf 56 307 Td ([ ] Finish with ending cash tying to the balance sheet) Tj ET
+BT /F1 11 Tf 56 288 Td ([ ] Rehearse out loud in under two minutes) Tj ET
+BT /F1 11 Tf 56 269 Td () Tj ET
+BT /F1 11 Tf 56 250 Td (General information only, not accounting advice for a specific case.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2435
+%%EOF

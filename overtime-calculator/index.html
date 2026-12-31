@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overtime Calculator 2027: Time and a Half Pay</title><meta name="description" content="Use this overtime calculator for time and a half or double time. Enter hourly rate, regular and overtime hours for weekly or biweekly gross pay.">
+<link rel="canonical" href="https://hrtoolshub.com/overtime-calculator/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--ice:#f4f8ff;--green:#10b981;--amber:#f59e0b;--coral:#f97316;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(32px,4vw,46px)}
+h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:20px;font-weight:700}
+p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.25)}
+.btn-glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-soft{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+/* sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:70;background:rgba(255,253,249,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:'Plus Jakarta Sans';font-weight:800;font-size:12px;text-align:center;line-height:1.15;margin-bottom:10px}
+.side-logo svg{width:36px;height:26px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a,.side-nav button{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700;border:0;background:transparent;width:100%}
+.side-nav a:hover,.side-nav button:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted)}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.greet em{font-style:italic;color:var(--blue)}
+.greeting-sub{margin:8px 0 0;color:#68758a;font-size:17px}
+.top-tools{display:flex;align-items:center;gap:14px;flex:0 1 560px;justify-content:flex-end}
+.top-search{position:relative;flex:1 1 auto;min-width:0;max-width:440px}
+.search{display:flex;width:100%;min-width:0;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 18px 45px rgba(11,42,91,.14);padding:8px;display:none;z-index:20}
+.suggestions.open{display:block}
+.suggestions a{display:flex;justify-content:space-between;gap:16px;padding:11px 13px;border-radius:12px;color:var(--navy);font-weight:600}
+.suggestions a:hover{background:var(--ice);text-decoration:none}.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+/* hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:600px;overflow:hidden;border-radius:34% 66% 30% 70% / 13% 18% 15% 17%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.9) 0%,rgba(11,42,91,.62) 46%,rgba(11,42,91,.06) 80%)}
+.featured-copy{position:relative;z-index:2;max-width:640px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy .eyebrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(50px,5.6vw,80px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px;letter-spacing:-.02em}
+.answer{font-size:18px;line-height:1.6;color:#eaf2ff;max-width:560px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:38px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.hero-side{display:grid;gap:24px;align-content:stretch}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 24% 28% 22% 26%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.2);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(11,42,91,.75))}
+.sun{position:absolute;z-index:2;right:72px;top:44px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:36px;right:36px;bottom:34px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.04em;color:#dbeafe;text-transform:uppercase;font-size:12px}
+.pay-widget-copy strong{display:block;font-family:'Plus Jakarta Sans';font-size:52px;line-height:1.05;letter-spacing:-.04em;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.pay-widget-copy .per{font-size:17px;color:#dbeafe}
+.pay-widget-copy .chip{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}
+.next-head h3{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover;flex:0 0 auto}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.next-card .btn{margin-top:18px;width:100%}
+/* stats + shortcuts */
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #efe7d8}.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:'Plus Jakarta Sans';font-size:30px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:12px 12px 28px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.9);transition:transform .18s}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin:0 auto 12px}
+/* sections */
+.section{padding:72px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:30px}
+.section-head p{max-width:640px;margin-top:12px;font-size:17px}
+.banner{width:100%;height:230px;object-fit:cover;border-radius:30px;box-shadow:0 0 0 8px rgba(255,255,255,.6),16px 18px 40px rgba(112,91,65,.18);margin-bottom:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:12px 12px 30px rgba(174,156,128,.15),-8px -8px 22px rgba(255,255,255,.88);min-width:0}
+.card>img{width:100%;height:168px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.card h3{margin-bottom:8px}.card p{font-size:15px;margin:0}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .card{padding:20px;grid-column:span 2}.bento .featured,.bento .wide{grid-column:span 3;background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.tag{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+/* calculator */
+.calc-shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.calc-card{background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.calc-form{padding:34px}.calc-form h3{font-size:26px;margin-bottom:8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.presets button{border:1px solid #dbeafe;background:var(--ice);color:var(--navy);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px}
+.presets button:hover,.presets button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.field{margin-top:20px}.field label{display:block;color:var(--navy);font-weight:700;font-size:14px;margin-bottom:8px}
+.input-wrap{display:flex;align-items:center;border:1px solid #d8cfbd;border-radius:14px;background:#fff;overflow:hidden}
+.input-wrap span{padding-left:16px;color:var(--muted);font-weight:700}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+.fineprint{font-size:13px;color:var(--muted);margin-top:16px}
+.results{background:linear-gradient(155deg,var(--navy),var(--blue) 62%,#0284c7);color:#dbeafe;padding:34px;display:flex;flex-direction:column}
+.results .label{font-size:14px;font-weight:700;color:#bfdbfe}
+.net{font-family:'Plus Jakarta Sans';font-size:clamp(44px,5vw,60px);line-height:1;color:#fff;font-weight:800;letter-spacing:-.04em;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.breakdown{margin-top:20px}
+.breakdown div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.breakdown strong{color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.bar-row{display:grid;grid-template-columns:92px 1fr 84px;gap:12px;align-items:center;margin:10px 0;font-size:13px}
+.bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
+.bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #f0e9db;font-size:15px;font-variant-numeric:tabular-nums}
+th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:14px}
+tr.hl td{background:#eff6ff;color:var(--navy)}
+td strong{color:var(--blue)}
+.note{font-size:14px;color:var(--muted)}
+/* two col prose */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
+/* quote + panel */
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.95),rgba(255,253,249,.6) 58%,rgba(255,253,249,.05))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy .big{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;color:var(--navy);margin:18px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.map-panel h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:24px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+.mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
+.mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
+.faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 22px;box-shadow:8px 8px 22px rgba(174,156,128,.12)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"-"}
+.faq details p{padding:0 0 20px;margin:0}
+/* footer */
+footer{background:var(--navy);color:#bfdbfe;padding:44px 0 0;margin-top:72px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px}
+footer .logo{color:#fff;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:800}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#dbeafe}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* ask guide */
+.mascot-btn{position:fixed;right:20px;bottom:20px;z-index:65;height:58px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;border:3px solid #fff;box-shadow:0 14px 32px rgba(11,42,91,.3);font-weight:800}
+.mascot-panel{position:fixed;right:20px;bottom:90px;z-index:65;width:min(370px,calc(100vw - 40px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:26px;box-shadow:0 24px 55px rgba(11,42,91,.25);padding:22px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+.mascot-panel .ans{background:var(--ice);border-radius:14px;padding:13px 15px;margin:14px 0;min-height:54px;font-size:15px}
+.mascot-panel input{width:100%;padding:12px 14px;border:1px solid #d8cfbd;border-radius:12px;color:var(--navy);background:#fff}
+.chip-btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border:1px solid #dbeafe;border-radius:999px;background:#fff;cursor:pointer;font-size:13px;color:var(--navy);font-weight:600}
+.mobile-nav{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+ body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
+ .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
+ .featured-blob{min-height:560px;border-radius:34px}.featured-copy{padding:42px 28px 118px}.featured-copy h1{font-size:50px}.answer{font-size:17px}.thumb-row{left:28px;bottom:26px}
+ .hero-side{grid-template-columns:1fr}.pay-widget{min-height:310px;border-radius:38px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid #efe7d8}
+ .shortcuts{grid-template-columns:repeat(2,1fr)}.section{padding:52px 0 4px}.section-head{display:block}
+ .calc-card{grid-template-columns:1fr}.calc-form,.results{padding:26px}
+ .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
+ .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
+ .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+ .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+}
+@media print{.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.toolbar,.top-tools,.shortcuts{display:none}body{padding:0;background:#fff}}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+
+.select-wrap select{width:100%;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Overtime Calculator 2027: Time and a Half Pay", "description": "Use this overtime calculator for time and a half or double time. Enter hourly rate, regular and overtime hours for weekly or biweekly gross pay.", "url": "https://hrtoolshub.com/overtime-calculator/", "inLanguage": "en-US", "dateModified": "2026-12-31", "applicationCategory": "FinanceApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "Overtime Calculator", "item": "https://hrtoolshub.com/overtime-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate my overtime pay?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply your hourly rate by the overtime multiplier to get the overtime rate, then multiply that rate by your overtime hours. At $25 an hour and time and a half, the overtime rate is $37.50. For 8 overtime hours that is $300, plus $1,000 for 40 regular hours, for $1,300 gross pay in the week."}}, {"@type": "Question", "name": "What is the overtime rule?", "acceptedAnswer": {"@type": "Answer", "text": "For covered, nonexempt employees, the United States Department of Labor says the Fair Labor Standards Act requires overtime pay of at least one and one-half times the regular rate after 40 hours of work in a workweek. State law, a contract or employer policy can require more, and the higher standard applies where both state and federal law cover the employee."}}, {"@type": "Question", "name": "What is the new overtime rule for 2026?", "acceptedAnswer": {"@type": "Answer", "text": "This page does not use a separate 2026 formula. For 2027 planning it uses the federal standard checked on 31 December 2026: at least one and one-half times the regular rate for hours over 40 in a workweek for covered, nonexempt employees. Check your state labor agency and your employer policy, because a state rule or policy can pay overtime sooner or at a higher rate."}}, {"@type": "Question", "name": "How to calculate overtime formula?", "acceptedAnswer": {"@type": "Answer", "text": "Use three steps. First, regular pay equals hourly rate times regular hours. Second, the overtime rate equals hourly rate times the multiplier, which is 1.5 for time and a half or 2 for double time. Third, total gross pay equals regular pay plus overtime rate times overtime hours."}}, {"@type": "Question", "name": "Is it worth doing overtime?", "acceptedAnswer": {"@type": "Answer", "text": "Compare the extra gross pay with the extra time and rest you give up. At $25 an hour, 8 overtime hours at time and a half add $300 of gross pay, which is $100 more than the $200 those hours would pay at the regular rate. Tax withholding and deductions come out later, so the extra amount in your bank account will be smaller than $300."}}, {"@type": "Question", "name": "What is overtime on $22 an hour?", "acceptedAnswer": {"@type": "Answer", "text": "At $22 an hour, time and a half is $33 an hour and double time is $44 an hour. With 40 regular hours and 4 overtime hours at time and a half, regular pay is $880, overtime pay is $132, and total gross pay is $1,012 for the week."}}, {"@type": "Question", "name": "How to calculate OT per hour?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the regular hourly rate by the overtime multiplier. At $25 an hour, time and a half is $25 times 1.5, which is $37.50 per overtime hour. Double time is $25 times 2, which is $50 per overtime hour."}}, {"@type": "Question", "name": "How to calculate overtime calculator?", "acceptedAnswer": {"@type": "Answer", "text": "Enter your hourly rate, your regular hours in one week, your overtime hours in that same week, and the multiplier your employer or state law uses. Choose weekly for one week or biweekly only when both weeks have the same hours. The result is gross pay before tax withholding and deductions."}}, {"@type": "Question", "name": "Does overtime start after 40 hours in a week?", "acceptedAnswer": {"@type": "Answer", "text": "Under the federal Fair Labor Standards Act standard for covered, nonexempt employees, overtime is due after 40 hours of work in a workweek. Some jobs have special federal exceptions, and some states require daily overtime as well. California generally requires time and a half after 8 hours in a workday, so daily hours can matter there even before 40 weekly hours."}}, {"@type": "Question", "name": "Is double time required by federal law?", "acceptedAnswer": {"@type": "Answer", "text": "The federal standard described by the Department of Labor is at least one and one-half times the regular rate after 40 hours in a workweek. Double time can still be required by state law, a union contract or employer policy. California generally requires double time after 12 hours in a workday, so choose the 2 times multiplier when that rule or your policy applies."}}, {"@type": "Question", "name": "How does California daily overtime work?", "acceptedAnswer": {"@type": "Answer", "text": "California generally requires one and one-half times the regular rate for hours over 8 and up to 12 in a workday, and for the first 8 hours on the seventh consecutive day of work in a workweek. Double time generally applies after 12 hours in a workday and after 8 hours on that seventh day. Alternative workweek schedules and exemptions can change the result, so check the California Labor Commissioner guidance for your job."}}, {"@type": "Question", "name": "How does biweekly overtime work?", "acceptedAnswer": {"@type": "Answer", "text": "Overtime is worked out workweek by workweek, so a two week pay period is not averaged into one 80 hour block. At $25 an hour, a 50 hour week pays $1,000 plus 10 overtime hours at $37.50, which is $1,375. A following 30 hour week pays $750. The biweekly total is $2,125, even though the two weeks add up to 80 hours."}}, {"@type": "Question", "name": "Is overtime pay taxed, and where is the no tax on overtime calculator?", "acceptedAnswer": {"@type": "Answer", "text": "This calculator shows gross pay before tax withholding and deductions. For the separate federal deduction estimate, use the No Tax on Overtime Calculator linked in the related pages below. Keep the two figures apart: this page works out what the overtime hours pay, and that page estimates the deduction side."}}, {"@type": "Question", "name": "What if I am salaried and nonexempt?", "acceptedAnswer": {"@type": "Answer", "text": "Find the regular hourly rate first, then apply the multiplier. If a $1,000 weekly salary covers 40 hours, the regular rate is $25 an hour and time and a half is $37.50. If the salary is meant to cover a different number of hours, or bonuses and other pay form part of the regular rate, the hourly rate can be different, so check how your employer defines the salary."}}, {"@type": "Question", "name": "What counts in the regular rate of pay?", "acceptedAnswer": {"@type": "Answer", "text": "The regular rate is not always the hourly rate on the offer letter. The Department of Labor says the regular rate generally includes all payments made by the employer to or on behalf of the employee, apart from certain statutory exclusions. If you receive nondiscretionary bonuses, shift differentials or pay at two rates in one week, ask payroll how the regular rate was worked out before you rely on a simple hourly calculation."}}]}]}</script>
+<script type="application/json" id="faq-data">[{"q": "How do I calculate my overtime pay?", "a": "Multiply your hourly rate by the overtime multiplier to get the overtime rate, then multiply that rate by your overtime hours. At $25 an hour and time and a half, the overtime rate is $37.50. For 8 overtime hours that is $300, plus $1,000 for 40 regular hours, for $1,300 gross pay in the week."}, {"q": "What is the overtime rule?", "a": "For covered, nonexempt employees, the United States Department of Labor says the Fair Labor Standards Act requires overtime pay of at least one and one-half times the regular rate after 40 hours of work in a workweek. State law, a contract or employer policy can require more, and the higher standard applies where both state and federal law cover the employee."}, {"q": "What is the new overtime rule for 2026?", "a": "This page does not use a separate 2026 formula. For 2027 planning it uses the federal standard checked on 31 December 2026: at least one and one-half times the regular rate for hours over 40 in a workweek for covered, nonexempt employees. Check your state labor agency and your employer policy, because a state rule or policy can pay overtime sooner or at a higher rate."}, {"q": "How to calculate overtime formula?", "a": "Use three steps. First, regular pay equals hourly rate times regular hours. Second, the overtime rate equals hourly rate times the multiplier, which is 1.5 for time and a half or 2 for double time. Third, total gross pay equals regular pay plus overtime rate times overtime hours."}, {"q": "Is it worth doing overtime?", "a": "Compare the extra gross pay with the extra time and rest you give up. At $25 an hour, 8 overtime hours at time and a half add $300 of gross pay, which is $100 more than the $200 those hours would pay at the regular rate. Tax withholding and deductions come out later, so the extra amount in your bank account will be smaller than $300."}, {"q": "What is overtime on $22 an hour?", "a": "At $22 an hour, time and a half is $33 an hour and double time is $44 an hour. With 40 regular hours and 4 overtime hours at time and a half, regular pay is $880, overtime pay is $132, and total gross pay is $1,012 for the week."}, {"q": "How to calculate OT per hour?", "a": "Multiply the regular hourly rate by the overtime multiplier. At $25 an hour, time and a half is $25 times 1.5, which is $37.50 per overtime hour. Double time is $25 times 2, which is $50 per overtime hour."}, {"q": "How to calculate overtime calculator?", "a": "Enter your hourly rate, your regular hours in one week, your overtime hours in that same week, and the multiplier your employer or state law uses. Choose weekly for one week or biweekly only when both weeks have the same hours. The result is gross pay before tax withholding and deductions."}, {"q": "Does overtime start after 40 hours in a week?", "a": "Under the federal Fair Labor Standards Act standard for covered, nonexempt employees, overtime is due after 40 hours of work in a workweek. Some jobs have special federal exceptions, and some states require daily overtime as well. California generally requires time and a half after 8 hours in a workday, so daily hours can matter there even before 40 weekly hours."}, {"q": "Is double time required by federal law?", "a": "The federal standard described by the Department of Labor is at least one and one-half times the regular rate after 40 hours in a workweek. Double time can still be required by state law, a union contract or employer policy. California generally requires double time after 12 hours in a workday, so choose the 2 times multiplier when that rule or your policy applies."}, {"q": "How does California daily overtime work?", "a": "California generally requires one and one-half times the regular rate for hours over 8 and up to 12 in a workday, and for the first 8 hours on the seventh consecutive day of work in a workweek. Double time generally applies after 12 hours in a workday and after 8 hours on that seventh day. Alternative workweek schedules and exemptions can change the result, so check the California Labor Commissioner guidance for your job."}, {"q": "How does biweekly overtime work?", "a": "Overtime is worked out workweek by workweek, so a two week pay period is not averaged into one 80 hour block. At $25 an hour, a 50 hour week pays $1,000 plus 10 overtime hours at $37.50, which is $1,375. A following 30 hour week pays $750. The biweekly total is $2,125, even though the two weeks add up to 80 hours."}, {"q": "Is overtime pay taxed, and where is the no tax on overtime calculator?", "a": "This calculator shows gross pay before tax withholding and deductions. For the separate federal deduction estimate, use the No Tax on Overtime Calculator linked in the related pages below. Keep the two figures apart: this page works out what the overtime hours pay, and that page estimates the deduction side."}, {"q": "What if I am salaried and nonexempt?", "a": "Find the regular hourly rate first, then apply the multiplier. If a $1,000 weekly salary covers 40 hours, the regular rate is $25 an hour and time and a half is $37.50. If the salary is meant to cover a different number of hours, or bonuses and other pay form part of the regular rate, the hourly rate can be different, so check how your employer defines the salary."}, {"q": "What counts in the regular rate of pay?", "a": "The regular rate is not always the hourly rate on the offer letter. The Department of Labor says the regular rate generally includes all payments made by the employer to or on behalf of the employee, apart from certain statutory exclusions. If you receive nondiscretionary bonuses, shift differentials or pay at two rates in one week, ask payroll how the regular rate was worked out before you rely on a simple hourly calculation."}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HRToolsHub","url":"https://hrtoolshub.com/"}</script></head><body>
+<aside class="sidebar" aria-label="Site">
+<a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub<br>Hub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator" aria-current="page"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/></svg>Hours</a>
+</nav>
+<nav class="side-nav side-bottom"><button type="button" data-ask><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>Ask</button></nav>
+</aside>
+
+<main id="main"><div class="wrap">
+<div class="dashboard-top">
+<div class="greeting">
+<p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../pay-and-salary/">Pay &amp; Salary</a> &rsaquo; Overtime Calculator</p>
+<p class="greet">Hello, <em>overtime checker</em></p>
+<p class="greeting-sub">Turn extra hours into clear gross pay, week by week.</p>
+</div>
+<div class="top-tools">
+<div class="top-search"><form class="search" id="site-search" role="search">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="search-input" type="search" placeholder="Search pay tools and guides" aria-label="Search pay tools and guides" autocomplete="off">
+<button type="submit">Search</button></form>
+<div class="suggestions" id="suggestions" aria-label="Search suggestions"></div></div>
+<img class="avatar" src="../assets/hr-team-2.jpg" alt="HR team member" width="56" height="56">
+</div></div>
+
+<div class="hero-bento">
+<div class="featured-blob">
+<img src="../assets/hr-team-4.jpg" alt="People working at desks during a long week" width="1200" height="800">
+<div class="featured-copy">
+<span class="eyebrow"><i></i>Pay calculator 2027</span>
+<h1>Overtime Calculator</h1>
+<p class="answer">An overtime calculator multiplies your overtime hours by your hourly rate times the overtime multiplier, then adds regular pay. At $25 an hour for 40 regular hours and 8 overtime hours at time and a half, regular pay is $1,000, the overtime rate is $37.50, overtime pay is $300, and total gross pay is $1,300 for the week.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Figures checked 31 December 2026</p>
+<p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
+<div class="hero-actions"><a class="btn btn-primary" href="#calculator">Use the calculator</a><a class="btn btn-glass" href="overtime-calculator-one-example-guide.pdf" download>Free PDF example</a></div>
+</div>
+<div class="thumb-row"><img src="../assets/hr-team-1.jpg" alt="People at work" width="58" height="58"><img src="../assets/hr-team-2.jpg" alt="HR team at work" width="58" height="58"><img src="../assets/hr-team-3.jpg" alt="Payroll paperwork" width="58" height="58"><span>$25 x 40 + 8 at $37.50 = $1,300</span></div>
+</div>
+<div class="hero-side">
+<div class="pay-widget">
+<img src="../assets/hr-team-3.jpg" alt="" width="800" height="600">
+<div class="sun" aria-hidden="true"></div>
+<div class="pay-widget-copy"><small>Your total gross pay</small>
+<strong id="hero-total">$1,300.00</strong>
+<span class="per">overtime pay <span id="hero-overtime">$300.00</span> included</span><br>
+<span class="chip">Before tax, updates as you type</span></div>
+</div>
+<div class="next-card">
+<div class="next-head"><h3>Take it with you</h3><span class="tag" style="margin:0">Free PDF</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="People checking a pay example" width="76" height="76">
+<div><strong>One worked example, one page</strong><span>The $25 an hour, 48 hour week, worked step by step.</span></div></div>
+<a class="btn btn-primary" href="overtime-calculator-one-example-guide.pdf" download>Download the free PDF</a>
+</div>
+</div>
+</div>
+
+<div class="stats" aria-label="Key overtime figures">
+<div class="stat"><strong>40 hours</strong><span>federal overtime point in a workweek for covered, nonexempt staff</span></div>
+<div class="stat"><strong>1.5 times</strong><span>minimum federal overtime rate, time and a half</span></div>
+<div class="stat"><strong>$37.50</strong><span>overtime rate on $25 an hour at time and a half</span></div>
+<div class="stat"><strong>$1,300</strong><span>gross pay for 40 regular plus 8 overtime hours at $25</span></div>
+</div>
+
+<nav class="shortcuts" aria-label="Contents">
+<a class="shortcut" href="#calculator"><img src="../assets/hr-team-1.jpg" alt="Calculator" loading="lazy">Calculator</a>
+<a class="shortcut" href="#overtime-table"><img src="../assets/hr-team-2.jpg" alt="Overtime pay table" loading="lazy">Overtime table</a>
+<a class="shortcut" href="#more-overtime-questions"><img src="../assets/hr-team-3.jpg" alt="More overtime questions" loading="lazy">More overtime questions</a>
+<a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Questions" loading="lazy">Questions</a>
+</nav>
+
+<section class="section" id="calculator">
+<div class="section-head"><div><span class="eyebrow"><i></i>Free tool</span>
+<h2 style="margin-top:14px">Overtime pay calculator: weekly or biweekly</h2>
+<p>Use this overtime pay calculator to calculate overtime pay from your hourly rate and the hours in one workweek. Enter regular hours and overtime hours separately, choose time and a half or double time, and pick weekly or biweekly. The overtime hours calculator result is gross pay, before tax withholding and deductions. Biweekly doubles one week, so use it only when both weeks have the same hours.</p></div>
+<a class="btn btn-soft" href="overtime-calculator-one-example-guide.pdf" download>Free PDF example</a></div>
+<div class="calc-shell" style="grid-template-columns:1fr">
+<div class="calc-card">
+<div class="calc-form"><h3>Your rate and hours</h3>
+<p class="note">Formulas: regular pay = hourly rate x regular hours. Overtime rate = hourly rate x multiplier. Overtime pay = overtime rate x overtime hours. Total gross pay = regular pay + overtime pay, doubled for a biweekly period with two identical weeks.</p>
+<div class="presets" aria-label="Examples">
+<button type="button" data-preset="25,40,8,1.5,1" class="active">$25, 40 + 8 hours</button>
+<button type="button" data-preset="20,40,5,1.5,1">$20, 40 + 5 hours</button>
+<button type="button" data-preset="25,40,8,2,1">Double time, $25</button>
+<button type="button" data-preset="25,40,8,1.5,2">Biweekly, same week twice</button>
+</div>
+<div class="field"><label for="t-rate">Hourly rate (USD)</label><div class="input-wrap"><span>$</span><input id="t-rate" type="number" value="25" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-regular">Regular hours in one week</label><div class="input-wrap"><span>hrs</span><input id="t-regular" type="number" value="40" min="0" max="168" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-overtime">Overtime hours in one week</label><div class="input-wrap"><span>hrs</span><input id="t-overtime" type="number" value="8" min="0" max="168" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-multiplier">Overtime multiplier</label><div class="input-wrap select-wrap"><select id="t-multiplier" aria-describedby="t-error"><option value="1.5" selected>1.5 times, time and a half</option><option value="2">2 times, double time</option></select></div></div>
+<div class="field"><label for="t-period">Pay period</label><div class="input-wrap select-wrap"><select id="t-period" aria-describedby="t-error"><option value="1" selected>Weekly, one workweek</option><option value="2">Biweekly, two identical workweeks</option></select></div></div>
+<p class="fineprint" id="t-error" role="alert" hidden style="color:#b91c1c;font-weight:700"></p>
+<p class="fineprint">Overtime is worked out per workweek. If your two weeks differ, run the calculator once for each week and add the totals. Do not average a long week with a short week. If bonuses, shift differentials or two pay rates form part of your regular rate, the simple hourly rate here may understate the overtime rate.</p>
+</div>
+<div class="results" aria-live="polite"><span class="label">Total gross pay before tax</span>
+<div class="net" id="t-total">$1,300.00</div>
+<span class="label" id="t-summary">for one week at $25.00 an hour</span>
+<div class="breakdown">
+<div><span>Regular pay</span><strong id="t-regular-pay">$1,000.00</strong></div>
+<div><span>Overtime rate per hour</span><strong id="t-ot-rate">$37.50</strong></div>
+<div><span>Overtime pay</span><strong id="t-ot-pay">$300.00</strong></div>
+<div><span>Total hours in period</span><strong id="t-hours">48</strong></div>
+<div><span>Effective hourly rate</span><strong id="t-effective">$27.08</strong></div>
+</div>
+<div id="t-chart" style="margin-top:18px" aria-label="Regular and overtime pay chart"></div>
+<p class="fineprint" style="color:#bfdbfe">Chart compares regular pay and overtime pay from your inputs.</p>
+</div></div>
+</div>
+</section>
+
+<section class="section" id="overtime-table">
+<div class="section-head"><div><span class="eyebrow"><i></i>Quick reference 2027</span>
+<h2 style="margin-top:14px">Overtime pay table: common hourly rates worked out</h2>
+<p>Each row is one 48 hour week: 40 regular hours plus 8 overtime hours at time and a half. The overtime rate is the hourly rate times 1.5.</p></div></div>
+<img class="banner" src="../assets/hr-team-2.jpg" alt="People reviewing weekly pay figures together" loading="lazy">
+<div class="table-scroll"><table><thead><tr><th>Hourly rate</th><th>Regular pay, 40 hours</th><th>Overtime rate at 1.5 times</th><th>Overtime pay, 8 hours</th><th>Total gross pay</th></tr></thead><tbody>
+<tr><td>$20</td><td>$800</td><td>$30.00</td><td>$240</td><td><strong>$1,040</strong></td></tr>
+<tr><td>$22</td><td>$880</td><td>$33.00</td><td>$264</td><td><strong>$1,144</strong></td></tr>
+<tr class="hl"><td>$25</td><td>$1,000</td><td>$37.50</td><td>$300</td><td><strong>$1,300</strong></td></tr>
+<tr><td>$27</td><td>$1,080</td><td>$40.50</td><td>$324</td><td><strong>$1,404</strong></td></tr>
+<tr><td>$30</td><td>$1,200</td><td>$45.00</td><td>$360</td><td><strong>$1,560</strong></td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Computed 31 December 2026 from the formulas above. Figures are gross pay before tax withholding and deductions. For double time, the overtime rate is the hourly rate times 2, so 8 double time hours at $25 pay $400 and the week totals $1,400.</p>
+</section>
+
+<section class="section" id="overtime-formula">
+<div class="section-head"><div><span class="eyebrow"><i></i>Formula and pay periods</span>
+<h2 style="margin-top:14px">How to calculate overtime pay formula</h2></div></div>
+<div class="split">
+<div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People comparing weekly hours and pay" loading="lazy">
+<p>Every overtime calculation has the same three parts: regular pay, the overtime rate, and overtime pay. At $25 an hour for 40 regular hours, regular pay is $1,000. Time and a half makes the overtime rate $37.50, so 8 overtime hours pay $300. Add the parts and gross pay is $1,300. Only the overtime hours earn the higher rate, never the whole week.</p>
+<h3>Overtime rate calculator: time and a half and double time</h3>
+<p>Time and a half is 1.5 times the regular rate and double time is 2 times the regular rate. The extra premium over straight time is half the regular rate at time and a half, which is $12.50 an hour on a $25 rate, and the full regular rate at double time, which is $25 an hour on the same job. Choose the multiplier your state law, contract or employer policy actually uses.</p>
+<h3>Calculate overtime hours from total hours worked</h3>
+<p>Under the federal weekly standard, overtime hours are total hours in the workweek minus 40, when that answer is positive. A 48 hour week has 8 overtime hours and 40 regular hours. A 38 hour week has no federal weekly overtime hours, although a state daily rule or an employer policy can still pay a premium for long days in that week.</p>
+<h4>Overtime calculator from salary: find the hourly rate first</h4>
+<p>A salaried nonexempt employee still needs a regular hourly rate before the multiplier can be applied. If a $1,000 weekly salary covers 40 hours, the regular rate is $25 and time and a half is $37.50. If the salary covers a longer regular week, or bonuses count in the regular rate, dividing by 40 gives the wrong rate, so confirm the basis with payroll.</p>
+<h3>Biweekly overtime calculator: why weeks cannot be averaged</h3>
+<p>A biweekly paycheck covers two workweeks, and overtime is decided in each workweek on its own. A 50 hour week followed by a 30 hour week still contains 10 overtime hours, even though the period totals 80 hours. At $25 an hour that period pays $1,375 plus $750, which is $2,125. The biweekly option above is only for two identical weeks.</p>
+</div>
+<img class="side" src="../assets/hr-team-5.jpg" alt="Employee reviewing a weekly schedule" loading="lazy">
+</div>
+</section>
+
+<section class="section" id="daily-overtime">
+<div class="inspiration">
+<div class="quote-panel"><img src="../assets/hr-team-4.jpg" alt="People working a long day at desks" loading="lazy">
+<div class="quote-copy"><span class="eyebrow"><i></i>Daily overtime note</span>
+<p class="big">&ldquo;A long day can earn overtime before a long week.&rdquo;</p>
+<p>In California, daily hours matter as well as weekly hours. Check the day, not only the week.</p></div></div>
+<div class="map-panel"><h3>Daily overtime calculator rules: California</h3>
+<p>California generally requires one and one-half times the regular rate for hours over 8 and up to 12 in a workday, and double time after 12 hours in a workday. The first 8 hours on the seventh consecutive day of work in a workweek are generally at time and a half, and hours after 8 on that day are generally at double time. Alternative workweek schedules and exemptions can change this, so use the calculator for the arithmetic and the California Labor Commissioner guidance for whether the rule covers your job.</p>
+<div class="map-dots" aria-hidden="true"><i class="ready"></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i></i></div>
+<div class="mini-row"><span>Over 8 and up to 12 hours in a workday</span><strong>1.5 times</strong></div>
+<div class="mini-row"><span>Over 12 hours in a workday</span><strong>Double time</strong></div>
+<div class="mini-row"><span>First 8 hours, seventh consecutive day</span><strong>1.5 times</strong></div>
+<div class="mini-row"><span>After 8 hours, seventh consecutive day</span><strong>Double time</strong></div>
+<p class="note" style="margin-top:14px">Example: four 10 hour days at $25 an hour in California generally means 32 regular hours and 8 daily overtime hours. That pays $800 plus $300, which is $1,100, even though the week totals 40 hours. See the <a href="../california-wage-calculator/">California Wage Calculator</a> for California take home pay.</p>
+</div></div>
+</section>
+
+<section class="section" id="common-mistakes">
+<div class="section-head"><div><span class="eyebrow"><i></i>Watch out</span>
+<h2 style="margin-top:14px">Common mistakes</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Calculator and timesheet on a desk" loading="lazy"><span class="tag">Whole week</span><h3>Paying time and a half on every hour</h3><p>Only overtime hours earn the higher rate. A 48 hour week at $25 an hour pays 40 hours at $25 and 8 hours at $37.50, which is $1,300. Paying all 48 hours at $37.50 gives $1,800, which overstates the week by $500.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People reviewing a two week paycheck" loading="lazy"><span class="tag">Biweekly average</span><h3>Averaging a long week with a short week</h3><p>A 50 hour week and a 30 hour week total 80 hours, but the first week still has 10 overtime hours. At $25 an hour the period pays $2,125, not 80 hours at $25, which is $2,000. The missing $125 is the half time premium on those 10 hours.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="HR team checking a regular rate" loading="lazy"><span class="tag">Regular rate</span><h3>Using the offer rate when pay includes more</h3><p>Bonuses, shift differentials and two rates in one week can change the regular rate that overtime is based on. A calculator that only sees the hourly rate cannot see those payments. If your pay includes them, ask payroll to show the regular rate used for the week.</p></div>
+</div>
+</section>
+
+<section class="section" id="problems">
+<div class="section-head"><div><span class="eyebrow"><i></i>Real problems</span>
+<h2 style="margin-top:14px">Overtime problems people run into</h2>
+<p>Three situations cause most overtime disputes. Run each one in the calculator before you query a payslip.</p></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Employee reviewing extra hours on a schedule" loading="lazy"><span class="tag">Flat paycheck</span><h3>Extra hours, same paycheck</h3><p>If you worked 48 hours at $25 an hour and the gross pay shows $1,200, the week was paid as 48 straight time hours. At time and a half the gross figure is $1,300. The $100 gap is the half time premium, $12.50 for each of the 8 overtime hours.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Worker finishing a long shift" loading="lazy"><span class="tag">Long days</span><h3>Long days in a short week</h3><p>Four 10 hour days total 40 hours, so there is no federal weekly overtime. In California those days generally include 8 daily overtime hours, which at $25 an hour pay $1,100 for the week instead of $1,000. State rules decide whether that premium is owed.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Payroll paperwork and a tax form" loading="lazy"><span class="tag">Tax side</span><h3>Gross overtime is not take home pay</h3><p>The $300 of overtime pay in the main example is gross pay. Withholding and deductions come out before the money reaches your account. For the separate deduction estimate, use the <a href='../no-tax-on-overtime-calculator/'>No Tax on Overtime Calculator</a> and keep it apart from the gross figure here.</p></div>
+</div>
+</section>
+
+<section class="section" id="more-overtime-questions">
+<div class="section-head"><div><span class="eyebrow"><i></i>More questions</span>
+<h2 style="margin-top:14px">More overtime questions</h2>
+<p>Overtime questions answered from the same formulas, from the OT rate to pay from salary.</p></div></div>
+<img class="banner" src="../assets/hr-team-2.jpg" alt="HR team at work" loading="lazy">
+<div class="bento"><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Checking overtime hours on a timesheet" loading="lazy"><span class="tag">Formula</span><h3>How do I calculate my overtime?</h3><p>Split the week into regular hours and overtime hours first. Pay regular hours at the hourly rate, pay overtime hours at the hourly rate times the multiplier, then add the two parts. At $25 an hour for 40 regular hours and 8 overtime hours at time and a half, that is $1,000 plus $300, which is $1,300.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Working out an overtime rate with a coworker" loading="lazy"><span class="tag">OT rate</span><h3>How do I calculate my OT rate?</h3><p>Multiply the regular hourly rate by the multiplier. Time and a half means 1.5 times the rate, so $25 an hour becomes $37.50 an overtime hour. Double time means 2 times the rate, so the same job pays $50 an overtime hour when double time applies.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Payroll paperwork for an hourly worker" loading="lazy"><span class="tag">$20 an hour</span><h3>What is OT for $20 an hour?</h3><p>Time and a half on $20 an hour is $30 an hour, and double time is $40 an hour. With 40 regular hours and 5 overtime hours at time and a half, regular pay is $800, overtime pay is $150, and total gross pay is $950 for the week.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Team reviewing weekly hours together" loading="lazy"><span class="tag">OT formula</span><h3>What is the OT formula?</h3><p>Total gross pay equals regular hours times hourly rate, plus overtime hours times hourly rate times multiplier. The extra premium alone is overtime hours times hourly rate times 0.5 at time and a half, because the first 1.0 of the 1.5 rate is the regular rate part.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Employee checking a weekly paycheck" loading="lazy"><span class="tag">$25 an hour</span><h3>What is overtime at $25 an hour?</h3><p>Time and a half on $25 an hour is $37.50 an hour, and double time is $50 an hour. Eight overtime hours at time and a half pay $300. Added to $1,000 for 40 regular hours, total gross pay is $1,300 for a 48 hour week.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Salaried employee reviewing pay and hours" loading="lazy"><span class="tag">From salary</span><h3>How to calculate OT from salary?</h3><p>Divide the weekly salary by the hours that salary is meant to cover to get the regular rate, then multiply by 1.5 or 2. A $1,000 weekly salary covering 40 hours gives a $25 regular rate and a $37.50 overtime rate. If the salary covers more hours, or bonuses count in the regular rate, ask payroll which hours and payments were used.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="HR team answering an overtime pay question" loading="lazy"><span class="tag">$27 an hour</span><h3>What is overtime pay for $27 an hour?</h3><p>Time and a half on $27 an hour is $40.50 an hour, and double time is $54 an hour. With 40 regular hours and 4 overtime hours at time and a half, regular pay is $1,080, overtime pay is $162, and total gross pay is $1,242 for the week.</p></div></div>
+</section>
+
+<section class="section" id="worked-examples" style="padding-top:0">
+<div class="section-head"><div><span class="eyebrow"><i></i>Worked examples</span>
+<h2 style="margin-top:14px">Three overtime examples worked step by step</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Working a weekly overtime example" loading="lazy"><span class="tag">Weekly</span><h3>$25 an hour, 40 plus 8 hours</h3><p>Step 1: regular pay is 40 times $25, which is $1,000. Step 2: the overtime rate is $25 times 1.5, which is $37.50. Step 3: overtime pay is 8 times $37.50, which is $300. Step 4: total gross pay is $1,000 plus $300, which is $1,300.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Working a smaller overtime example" loading="lazy"><span class="tag">Time and a half</span><h3>$20 an hour, 40 plus 5 hours</h3><p>Step 1: regular pay is 40 times $20, which is $800. Step 2: the overtime rate is $20 times 1.5, which is $30. Step 3: overtime pay is 5 times $30, which is $150. Step 4: total gross pay is $800 plus $150, which is $950.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Working a biweekly overtime example" loading="lazy"><span class="tag">Biweekly</span><h3>Two different weeks at $25 an hour</h3><p>Step 1: a 48 hour week pays $1,000 plus 8 overtime hours at $37.50, which is $1,300. Step 2: a 40 hour week pays $1,000 with no overtime. Step 3: add the weeks for a biweekly total of $2,300. Run different weeks separately, because overtime is decided week by week.</p></div>
+</div>
+</section>
+
+<section class="section" id="related-pages">
+<div class="section-head"><div><span class="eyebrow"><i></i>Keep exploring</span>
+<h2 style="margin-top:14px">Related pages</h2></div></div>
+<div class="grid g2">
+<div class="card"><img src="../assets/hr-team-4.jpg" alt="People reviewing overtime and tax figures" loading="lazy"><h3><a href="../no-tax-on-overtime-calculator/">No Tax on Overtime Calculator</a></h3><p>Estimate the federal deduction on the qualified overtime premium.</p></div>
+<div class="card"><img src="../assets/hr-team-1.jpg" alt="People checking hours and salary" loading="lazy"><h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a></h3><p>Convert salary to hourly, weekly, biweekly and monthly pay.</p></div>
+<div class="card"><img src="../assets/hr-team-5.jpg" alt="People reviewing California pay" loading="lazy"><h3><a href="../california-wage-calculator/">California Wage Calculator</a></h3><p>Estimate California take home pay from wages and withholding.</p></div>
+<div class="card"><img src="../assets/hr-team-2.jpg" alt="HR team reviewing pay guides" loading="lazy"><h3><a href="../pay-and-salary/">Pay and Salary Hub</a></h3><p>Pay terms, quick conversions and links to published guides.</p></div>
+</div>
+</section>
+
+<section class="section" id="faq" style="padding-bottom:8px">
+<div class="section-head"><div><span class="eyebrow"><i></i>Questions</span>
+<h2 style="margin-top:14px">Frequently asked questions</h2></div></div>
+<div class="faq-grid">
+<div class="faq-side"><img src="../assets/hr-team-2.jpg" alt="HR team answering questions" loading="lazy">
+<div class="card"><h3>Sources</h3><p>Formulas and tables computed on this page, 31 December 2026. Federal overtime: United States Department of Labor, <a href="https://www.dol.gov/general/topic/workhours/overtime">Overtime</a>, checked 31 December 2026: for covered, nonexempt employees the Fair Labor Standards Act requires overtime pay of at least one and one-half times the regular rate after 40 hours of work in a workweek, with some exceptions for police, firefighters, hospitals and nursing homes. California daily overtime: California Department of Industrial Relations, <a href="https://dir.ca.gov/dlse/faq_overtime.htm">Overtime</a>, checked 31 December 2026. This page is an estimate tool, not legal, tax or payroll advice.</p>
+<p style="margin-top:14px"><a class="btn btn-primary" href="overtime-calculator-one-example-guide.pdf" download>Download the free one example PDF</a></p></div></div>
+<div class="faq"><details><summary>How do I calculate my overtime pay?</summary><p>Multiply your hourly rate by the overtime multiplier to get the overtime rate, then multiply that rate by your overtime hours. At $25 an hour and time and a half, the overtime rate is $37.50. For 8 overtime hours that is $300, plus $1,000 for 40 regular hours, for $1,300 gross pay in the week.</p></details><details><summary>What is the overtime rule?</summary><p>For covered, nonexempt employees, the United States Department of Labor says the Fair Labor Standards Act requires overtime pay of at least one and one-half times the regular rate after 40 hours of work in a workweek. State law, a contract or employer policy can require more, and the higher standard applies where both state and federal law cover the employee.</p></details><details><summary>What is the new overtime rule for 2026?</summary><p>This page does not use a separate 2026 formula. For 2027 planning it uses the federal standard checked on 31 December 2026: at least one and one-half times the regular rate for hours over 40 in a workweek for covered, nonexempt employees. Check your state labor agency and your employer policy, because a state rule or policy can pay overtime sooner or at a higher rate.</p></details><details><summary>How to calculate overtime formula?</summary><p>Use three steps. First, regular pay equals hourly rate times regular hours. Second, the overtime rate equals hourly rate times the multiplier, which is 1.5 for time and a half or 2 for double time. Third, total gross pay equals regular pay plus overtime rate times overtime hours.</p></details><details><summary>Is it worth doing overtime?</summary><p>Compare the extra gross pay with the extra time and rest you give up. At $25 an hour, 8 overtime hours at time and a half add $300 of gross pay, which is $100 more than the $200 those hours would pay at the regular rate. Tax withholding and deductions come out later, so the extra amount in your bank account will be smaller than $300.</p></details><details><summary>What is overtime on $22 an hour?</summary><p>At $22 an hour, time and a half is $33 an hour and double time is $44 an hour. With 40 regular hours and 4 overtime hours at time and a half, regular pay is $880, overtime pay is $132, and total gross pay is $1,012 for the week.</p></details><details><summary>How to calculate OT per hour?</summary><p>Multiply the regular hourly rate by the overtime multiplier. At $25 an hour, time and a half is $25 times 1.5, which is $37.50 per overtime hour. Double time is $25 times 2, which is $50 per overtime hour.</p></details><details><summary>How to calculate overtime calculator?</summary><p>Enter your hourly rate, your regular hours in one week, your overtime hours in that same week, and the multiplier your employer or state law uses. Choose weekly for one week or biweekly only when both weeks have the same hours. The result is gross pay before tax withholding and deductions.</p></details><details><summary>Does overtime start after 40 hours in a week?</summary><p>Under the federal Fair Labor Standards Act standard for covered, nonexempt employees, overtime is due after 40 hours of work in a workweek. Some jobs have special federal exceptions, and some states require daily overtime as well. California generally requires time and a half after 8 hours in a workday, so daily hours can matter there even before 40 weekly hours.</p></details><details><summary>Is double time required by federal law?</summary><p>The federal standard described by the Department of Labor is at least one and one-half times the regular rate after 40 hours in a workweek. Double time can still be required by state law, a union contract or employer policy. California generally requires double time after 12 hours in a workday, so choose the 2 times multiplier when that rule or your policy applies.</p></details><details><summary>How does California daily overtime work?</summary><p>California generally requires one and one-half times the regular rate for hours over 8 and up to 12 in a workday, and for the first 8 hours on the seventh consecutive day of work in a workweek. Double time generally applies after 12 hours in a workday and after 8 hours on that seventh day. Alternative workweek schedules and exemptions can change the result, so check the California Labor Commissioner guidance for your job.</p></details><details><summary>How does biweekly overtime work?</summary><p>Overtime is worked out workweek by workweek, so a two week pay period is not averaged into one 80 hour block. At $25 an hour, a 50 hour week pays $1,000 plus 10 overtime hours at $37.50, which is $1,375. A following 30 hour week pays $750. The biweekly total is $2,125, even though the two weeks add up to 80 hours.</p></details><details><summary>Is overtime pay taxed, and where is the no tax on overtime calculator?</summary><p>This calculator shows gross pay before tax withholding and deductions. For the separate federal deduction estimate, use the No Tax on Overtime Calculator linked in the related pages below. Keep the two figures apart: this page works out what the overtime hours pay, and that page estimates the deduction side.</p></details><details><summary>What if I am salaried and nonexempt?</summary><p>Find the regular hourly rate first, then apply the multiplier. If a $1,000 weekly salary covers 40 hours, the regular rate is $25 an hour and time and a half is $37.50. If the salary is meant to cover a different number of hours, or bonuses and other pay form part of the regular rate, the hourly rate can be different, so check how your employer defines the salary.</p></details><details><summary>What counts in the regular rate of pay?</summary><p>The regular rate is not always the hourly rate on the offer letter. The Department of Labor says the regular rate generally includes all payments made by the employer to or on behalf of the employee, apart from certain statutory exclusions. If you receive nondiscretionary bonuses, shift differentials or pay at two rates in one week, ask payroll how the regular rate was worked out before you rely on a simple hourly calculation.</p></details></div>
+</div>
+</section>
+</div></main>
+
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/raise-calculator/" style="color:#dbeafe">Raise Calculator</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+
+<nav class="mobile-nav" aria-label="Site">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="#faq"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>FAQ</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+</nav>
+
+<button class="mascot-btn" type="button" data-ask aria-label="Ask the HRToolsHub guide">Ask guide</button>
+<div class="mascot-panel" role="dialog" aria-label="HRToolsHub page guide"><h3>Page guide</h3>
+<p class="note">Answers come only from this page. If the answer is not here, the guide will say so.</p>
+<div class="ans" id="mascot-ans">Ask a question about this page, or tap a suggestion.</div>
+<input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question">
+<p style="margin-top:14px"><button class="btn btn-primary" type="button" id="mascot-go" style="min-height:44px">Ask</button></p>
+<div><button class="chip-btn" type="button">How do I calculate my overtime pay?</button><button class="chip-btn" type="button">What is the overtime rule?</button><button class="chip-btn" type="button">How does biweekly overtime work?</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.'))}else{prompt('Copy this link:',location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the direct answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel');
+document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>panel.classList.toggle('open')));
+function askMascot(q){const box=document.getElementById('mascot-ans');const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many']);const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2&&!stop.has(w));let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(f.q.toLowerCase().replace(/,/g,'').includes(w))s+=2;if(f.a.toLowerCase().replace(/,/g,'').includes(w))s+=1});if(s>score){score=s;best=f}});box.textContent=(best&&score>=4)?best.a:"I do not know that from this page. Please check the FAQ section below."}
+document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+const PAGES=[['Overtime Calculator','#calculator','This page'],['Overtime pay table','#overtime-table','Table'],['More overtime questions','#more-overtime-questions','Questions'],['Overtime formula','#overtime-formula','Guide'],['California daily overtime','#daily-overtime','Guide'],['Common mistakes','#common-mistakes','Guide'],['Frequently asked questions','#faq','Questions'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['No Tax on Overtime Calculator','../no-tax-on-overtime-calculator/','Tool'],['Salary to Hourly Calculator','../salary-to-hourly-calculator/','Tool'],['California Wage Calculator','../california-wage-calculator/','Tool'],['HRToolsHub Home','../','Home']];
+const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
+function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
+sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
+document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try overtime, biweekly or questions.')});
+</script>
+
+<script>
+const fmt=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function clearResults(msg){const err=document.getElementById('t-error');err.textContent=msg;err.hidden=false;
+['t-total','t-regular-pay','t-ot-rate','t-ot-pay','t-hours','t-effective','hero-total','hero-overtime'].forEach(id=>document.getElementById(id).textContent='n/a');
+document.getElementById('t-summary').textContent='Fix the inputs above to see your result.';
+document.getElementById('t-chart').innerHTML=''}
+function num(id){const v=document.getElementById(id).value.trim();return v===''?null:parseFloat(v)}
+function toolCalc(){
+const rate=num('t-rate'),regular=num('t-regular'),overtime=num('t-overtime');
+const mult=parseFloat(document.getElementById('t-multiplier').value);
+const period=parseFloat(document.getElementById('t-period').value);
+const errors=[];
+const badRate=!(rate>0&&rate<=10000),badRegular=!(regular>=0&&regular<=168),badOvertime=!(overtime>=0&&overtime<=168);
+const badTotal=!badRegular&&!badOvertime&&!(regular+overtime>0&&regular+overtime<=168);
+const badMult=!(mult===1.5||mult===2),badPeriod=!(period===1||period===2);
+if(badRate)errors.push('Hourly rate must be more than $0 and no more than $10,000.');
+if(badRegular)errors.push('Regular hours in one week must be between 0 and 168.');
+if(badOvertime)errors.push('Overtime hours in one week must be between 0 and 168.');
+if(badTotal)errors.push('Regular plus overtime hours in one week must be more than 0 and no more than 168, the hours in a week.');
+if(badMult)errors.push('Choose time and a half or double time.');
+if(badPeriod)errors.push('Choose weekly or biweekly.');
+[['t-rate',badRate],['t-regular',badRegular||badTotal],['t-overtime',badOvertime||badTotal],['t-multiplier',badMult],['t-period',badPeriod]].forEach(([id,bad])=>{const el=document.getElementById(id);if(bad)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')});
+if(errors.length){clearResults(errors.join(' '));return}
+const err=document.getElementById('t-error');err.textContent='';err.hidden=true;
+const regularPay=rate*regular*period,otRate=rate*mult,otPay=otRate*overtime*period;
+const total=regularPay+otPay,hours=(regular+overtime)*period,effective=total/hours;
+document.getElementById('t-total').textContent=fmt(total);
+document.getElementById('hero-total').textContent=fmt(total);
+document.getElementById('hero-overtime').textContent=fmt(otPay);
+document.getElementById('t-regular-pay').textContent=fmt(regularPay);
+document.getElementById('t-ot-rate').textContent=fmt(otRate);
+document.getElementById('t-ot-pay').textContent=fmt(otPay);
+document.getElementById('t-hours').textContent=(Math.round(hours*100)/100).toString();
+document.getElementById('t-effective').textContent=fmt(effective);
+document.getElementById('t-summary').textContent='for '+(period===2?'two identical weeks':'one week')+' at '+fmt(rate)+' an hour, '+regular+' regular and '+overtime+' overtime hours per week at '+mult+' times';
+const data=[['Regular pay',regularPay],['Overtime pay',otPay]];const mx=Math.max(...data.map(d=>Math.abs(d[1])),1);
+document.getElementById('t-chart').innerHTML=data.map(d=>'<div class="bar-row"><span>'+d[0]+'</span><span class="bar"><i style="width:'+Math.round(Math.abs(d[1])/mx*100)+'%"></i></span><strong>'+fmt(d[1])+'</strong></div>').join('')}
+['t-rate','t-regular','t-overtime','t-multiplier','t-period'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(b=>b.classList.remove('active'));toolCalc()}));
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.preset.split(',');document.getElementById('t-rate').value=v[0];document.getElementById('t-regular').value=v[1];document.getElementById('t-overtime').value=v[2];document.getElementById('t-multiplier').value=v[3];document.getElementById('t-period').value=v[4];document.querySelectorAll('[data-preset]').forEach(x=>x.classList.toggle('active',x===b));toolCalc()}));
+toolCalc();
+</script>
+
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
+</script>
+</body></html>

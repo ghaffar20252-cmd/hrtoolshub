@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1698 >>
+stream
+BT /F1 20 Tf 56 760 Td (Pre Tax vs Roth 401k: One Worked Example) Tj /F1 11 Tf 0 -26 Td (HRToolsHub  |  IRS figures checked 31 December 2026) Tj 0 -10 Td 0 -19 Td () Tj 0 -19 Td (You set aside $10,000 of pay each year for 20 years.) Tj 0 -19 Td (Current marginal tax rate: 22 percent. Retirement rate: 15 percent.) Tj 0 -19 Td (Assumed yearly return: 6 percent, end of year contributions.) Tj 0 -19 Td (Employer match: $3,000 a year, contributed pre-tax to both choices.) Tj 0 -19 Td () Tj 0 -19 Td (Step 1: Hold the paycheck cost equal) Tj 0 -19 Td (Pre-tax defers $10,000. Take-home pay falls by $7,800.) Tj 0 -19 Td (Roth pays 22 percent tax first, defers $7,800. Take-home pay falls by $7,800.) Tj 0 -19 Td () Tj 0 -19 Td (Step 2: Grow both balances) Tj 0 -19 Td (Growth factor = \(\(1.06^20\) - 1\) / 0.06 = 36.785591) Tj 0 -19 Td (Pre-tax balance: $10,000 x 36.785591 = $367,855.91 before tax) Tj 0 -19 Td (Roth balance: $7,800 x 36.785591 = $286,927.61) Tj 0 -19 Td () Tj 0 -19 Td (Step 3: Apply retirement tax) Tj 0 -19 Td (Pre-tax after 15 percent tax: $312,677.53) Tj 0 -19 Td (Qualified Roth after tax: $286,927.61) Tj 0 -19 Td (Match after tax, added to both: $93,803.26) Tj 0 -19 Td () Tj 0 -19 Td (Step 4: Compare totals) Tj 0 -19 Td (Pre-tax total: $406,480.78) Tj 0 -19 Td (Roth total: $380,730.87) Tj 0 -19 Td (Pre-tax ahead by $25,749.91 on these rates.) Tj 0 -19 Td (At a 22 percent retirement rate the two totals tie exactly.) Tj 0 -19 Td () Tj 0 -19 Td (2027 limit: $25,500 combined. Catch-up age 50+: $8,500.) Tj 0 -19 Td (Source: IRS Notice 2026-66. 2026 limit $24,500: IRS Notice 2025-67.) Tj 0 -19 Td (General education only, not financial, tax or investment advice.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001991 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2061
+%%EOF

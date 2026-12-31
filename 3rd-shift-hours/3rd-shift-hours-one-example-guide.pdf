@@ -1,0 +1,52 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Length 1900 >>
+stream
+BT /F1 22 Tf 56 720 Td (3rd Shift Hours: One Worked Example) Tj ET
+BT /F2 12 Tf 56 692 Td (HRToolsHub free one example guide, 2027) Tj ET
+BT /F1 14 Tf 56 652 Td (The example) Tj ET
+BT /F2 12 Tf 56 628 Td (Start time: 11:00pm. Paid shift length: 8 hours.) Tj ET
+BT /F2 12 Tf 56 608 Td (Unpaid meal break: 30 minutes. Nights per week: 5.) Tj ET
+BT /F2 12 Tf 56 588 Td (Hourly pay: $20. Shift differential: 15 percent.) Tj ET
+BT /F1 14 Tf 56 548 Td (Step by step) Tj ET
+BT /F2 12 Tf 56 524 Td (Step 1: 8 paid hours from 11:00pm reaches 7:00am.) Tj ET
+BT /F2 12 Tf 56 504 Td (Step 2: Add the 30 minute unpaid break. Finish time is 7:30am) Tj ET
+BT /F2 12 Tf 56 484 Td (the next morning, with 8.5 hours on site and 8 hours paid.) Tj ET
+BT /F2 12 Tf 56 464 Td (Step 3: Weekly paid hours are 8 x 5 = 40 hours.) Tj ET
+BT /F2 12 Tf 56 444 Td (Step 4: 15 percent of $20 is $3, so the effective rate is $23.) Tj ET
+BT /F2 12 Tf 56 424 Td (Step 5: Weekly pay is $23 x 40 = $920 before tax.) Tj ET
+BT /F2 12 Tf 56 404 Td (Base pay alone is $800, so the differential adds $120 a week.) Tj ET
+BT /F1 14 Tf 56 364 Td (Formulas) Tj ET
+BT /F2 12 Tf 56 340 Td (Finish time = start time + paid hours + unpaid break.) Tj ET
+BT /F2 12 Tf 56 320 Td (Weekly paid hours = paid hours per shift x nights per week.) Tj ET
+BT /F2 12 Tf 56 300 Td (Effective rate = hourly pay x \(1 + differential percent / 100\).) Tj ET
+BT /F2 12 Tf 56 280 Td (Weekly pay = weekly paid hours x effective rate.) Tj ET
+BT /F1 14 Tf 56 240 Td (Remember) Tj ET
+BT /F2 12 Tf 56 216 Td (3rd shift hours usually run 11:00pm to 7:00am. Variants include) Tj ET
+BT /F2 12 Tf 56 196 Td (10:00pm to 6:00am, midnight to 8:00am and 12 hour nights) Tj ET
+BT /F2 12 Tf 56 176 Td (from 7:00pm to 7:00am. Extra pay for night work is a matter) Tj ET
+BT /F2 12 Tf 56 156 Td (of agreement between employer and employee, so check your) Tj ET
+BT /F2 12 Tf 56 136 Td (offer letter for the differential amount and the hours it covers.) Tj ET
+BT /F2 11 Tf 56 96 Td (Sources checked 31 December 2026: United States Department) Tj ET
+BT /F2 11 Tf 56 78 Td (of Labor and Centers for Disease Control and Prevention.) Tj ET
+BT /F2 11 Tf 56 60 Td (Estimates only, not legal, tax or payroll advice.) Tj ET
+endstream
+endobj
+trailer
+<< /Root 1 0 R >>
+%%EOF

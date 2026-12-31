@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employer Payroll Tax Calculator 2027: FICA, FUTA and SUTA</title><meta name="description" content="Employer payroll tax calculator for 2027. Work out FICA, FUTA and state unemployment tax per employee, with the Texas $50,000 example at $4,110 a year.">
+<link rel="canonical" href="https://hrtoolshub.com/employer-payroll-tax-calculator/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--ice:#f4f8ff;--green:#10b981;--amber:#f59e0b;--coral:#f97316;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(32px,4vw,46px)}
+h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:20px;font-weight:700}
+p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.25)}
+.btn-glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-soft{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+/* sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:70;background:rgba(255,253,249,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:'Plus Jakarta Sans';font-weight:800;font-size:12px;text-align:center;line-height:1.15;margin-bottom:10px}
+.side-logo svg{width:36px;height:26px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a,.side-nav button{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700;border:0;background:transparent;width:100%}
+.side-nav a:hover,.side-nav button:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted)}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.greet em{font-style:italic;color:var(--blue)}
+.greeting-sub{margin:8px 0 0;color:#68758a;font-size:17px}
+.top-tools{display:flex;align-items:center;gap:14px;flex:0 1 560px;justify-content:flex-end}
+.top-search{position:relative;flex:1 1 auto;min-width:0;max-width:440px}
+.search{display:flex;width:100%;min-width:0;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 18px 45px rgba(11,42,91,.14);padding:8px;display:none;z-index:20}
+.suggestions.open{display:block}
+.suggestions a{display:flex;justify-content:space-between;gap:16px;padding:11px 13px;border-radius:12px;color:var(--navy);font-weight:600}
+.suggestions a:hover{background:var(--ice);text-decoration:none}.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+/* hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:600px;overflow:hidden;border-radius:34% 66% 30% 70% / 13% 18% 15% 17%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.9) 0%,rgba(11,42,91,.62) 46%,rgba(11,42,91,.06) 80%)}
+.featured-copy{position:relative;z-index:2;max-width:640px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy .eyebrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(50px,5.6vw,80px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px;letter-spacing:-.02em}
+.answer{font-size:18px;line-height:1.6;color:#eaf2ff;max-width:560px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:38px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.hero-side{display:grid;gap:24px;align-content:stretch}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 24% 28% 22% 26%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.2);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(11,42,91,.75))}
+.sun{position:absolute;z-index:2;right:72px;top:44px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:36px;right:36px;bottom:34px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.04em;color:#dbeafe;text-transform:uppercase;font-size:12px}
+.pay-widget-copy strong{display:block;font-family:'Plus Jakarta Sans';font-size:52px;line-height:1.05;letter-spacing:-.04em;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.pay-widget-copy .per{font-size:17px;color:#dbeafe}
+.pay-widget-copy .chip{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}
+.next-head h3{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover;flex:0 0 auto}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.next-card .btn{margin-top:18px;width:100%}
+/* stats + shortcuts */
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #efe7d8}.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:'Plus Jakarta Sans';font-size:30px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:12px 12px 28px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.9);transition:transform .18s}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin:0 auto 12px}
+/* sections */
+.section{padding:72px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:30px}
+.section-head p{max-width:640px;margin-top:12px;font-size:17px}
+.banner{width:100%;height:230px;object-fit:cover;border-radius:30px;box-shadow:0 0 0 8px rgba(255,255,255,.6),16px 18px 40px rgba(112,91,65,.18);margin-bottom:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:12px 12px 30px rgba(174,156,128,.15),-8px -8px 22px rgba(255,255,255,.88);min-width:0}
+.card>img{width:100%;height:168px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.card h3{margin-bottom:8px}.card p{font-size:15px;margin:0}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .card{padding:20px;grid-column:span 2}.bento .featured,.bento .wide{grid-column:span 3;background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.tag{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+/* calculator */
+.calc-shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.calc-card{background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.calc-form{padding:34px}.calc-form h3{font-size:26px;margin-bottom:8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.presets button{border:1px solid #dbeafe;background:var(--ice);color:var(--navy);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px}
+.presets button:hover,.presets button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.field{margin-top:20px}.field label{display:block;color:var(--navy);font-weight:700;font-size:14px;margin-bottom:8px}
+.input-wrap{display:flex;align-items:center;border:1px solid #d8cfbd;border-radius:14px;background:#fff;overflow:hidden}
+.input-wrap span{padding-left:16px;color:var(--muted);font-weight:700}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+.fineprint{font-size:13px;color:var(--muted);margin-top:16px}
+.results{background:linear-gradient(155deg,var(--navy),var(--blue) 62%,#0284c7);color:#dbeafe;padding:34px;display:flex;flex-direction:column}
+.results .label{font-size:14px;font-weight:700;color:#bfdbfe}
+.net{font-family:'Plus Jakarta Sans';font-size:clamp(44px,5vw,60px);line-height:1;color:#fff;font-weight:800;letter-spacing:-.04em;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.breakdown{margin-top:20px}
+.breakdown div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.breakdown strong{color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.bar-row{display:grid;grid-template-columns:92px 1fr 84px;gap:12px;align-items:center;margin:10px 0;font-size:13px}
+.bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
+.bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #f0e9db;font-size:15px;font-variant-numeric:tabular-nums}
+th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:14px}
+tr.hl td{background:#eff6ff;color:var(--navy)}
+td strong{color:var(--blue)}
+.note{font-size:14px;color:var(--muted)}
+/* two col prose */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
+/* quote + panel */
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.95),rgba(255,253,249,.6) 58%,rgba(255,253,249,.05))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy .big{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;color:var(--navy);margin:18px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.map-panel h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:24px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+.mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
+.mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
+.faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 22px;box-shadow:8px 8px 22px rgba(174,156,128,.12)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"-"}
+.faq details p{padding:0 0 20px;margin:0}
+/* footer */
+footer{background:var(--navy);color:#bfdbfe;padding:44px 0 0;margin-top:72px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px}
+footer .logo{color:#fff;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:800}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#dbeafe}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* ask guide */
+.mascot-btn{position:fixed;right:20px;bottom:20px;z-index:65;height:58px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;border:3px solid #fff;box-shadow:0 14px 32px rgba(11,42,91,.3);font-weight:800}
+.mascot-panel{position:fixed;right:20px;bottom:90px;z-index:65;width:min(370px,calc(100vw - 40px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:26px;box-shadow:0 24px 55px rgba(11,42,91,.25);padding:22px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+.mascot-panel .ans{background:var(--ice);border-radius:14px;padding:13px 15px;margin:14px 0;min-height:54px;font-size:15px}
+.mascot-panel input{width:100%;padding:12px 14px;border:1px solid #d8cfbd;border-radius:12px;color:var(--navy);background:#fff}
+.chip-btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border:1px solid #dbeafe;border-radius:999px;background:#fff;cursor:pointer;font-size:13px;color:var(--navy);font-weight:600}
+.mobile-nav{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+ body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
+ .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
+ .featured-blob{min-height:560px;border-radius:34px}.featured-copy{padding:42px 28px 118px}.featured-copy h1{font-size:50px}.answer{font-size:17px}.thumb-row{left:28px;bottom:26px}
+ .hero-side{grid-template-columns:1fr}.pay-widget{min-height:310px;border-radius:38px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid #efe7d8}
+ .shortcuts{grid-template-columns:repeat(2,1fr)}.section{padding:52px 0 4px}.section-head{display:block}
+ .calc-card{grid-template-columns:1fr}.calc-form,.results{padding:26px}
+ .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
+ .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
+ .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+ .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+}
+@media print{.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.toolbar,.top-tools,.shortcuts{display:none}body{padding:0;background:#fff}}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+
+.select-wrap select{width:100%;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Employer Payroll Tax Calculator 2027: FICA, FUTA and SUTA", "description": "Employer payroll tax calculator for 2027. Work out FICA, FUTA and state unemployment tax per employee, with the Texas $50,000 example at $4,110 a year.", "url": "https://hrtoolshub.com/employer-payroll-tax-calculator/", "inLanguage": "en-US", "dateModified": "2026-12-31", "applicationCategory": "FinanceApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "Employer Payroll Tax Calculator", "item": "https://hrtoolshub.com/employer-payroll-tax-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What employer payroll taxes do I pay on top of wages?", "acceptedAnswer": {"@type": "Answer", "text": "You pay the employer share of Social Security at 6.2 percent up to the wage base, Medicare at 1.45 percent on all wages, federal unemployment tax (FUTA) on the first $7,000 per employee, and state unemployment tax (SUTA) at your state rate on your state wage base. Federal income tax withholding comes out of the employee pay, so it is not an extra employer cost."}}, {"@type": "Question", "name": "How much employer payroll tax is there on a $50,000 salary in Texas?", "acceptedAnswer": {"@type": "Answer", "text": "For a new Texas employer the total is $4,110.00 a year: Social Security $3,100.00, Medicare $725.00, FUTA $42.00 at 0.6 percent of the first $7,000, and Texas unemployment tax $243.00 at 2.7 percent of the first $9,000. That is 8.22 percent on top of the $50,000 salary, for a total cost of $54,110.00 before benefits."}}, {"@type": "Question", "name": "What is the employer Social Security tax rate and wage base for 2027?", "acceptedAnswer": {"@type": "Answer", "text": "The employer Social Security rate is 6.2 percent of wages up to the 2027 wage base of $192,300 per employee, so the most an employer pays is $11,922.60 per employee in 2027. The Social Security Administration announced the $192,300 taxable maximum on 14 October 2026, up from $184,500 in 2026."}}, {"@type": "Question", "name": "What was the Social Security wage base in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "The 2026 Social Security wage base was $184,500 per employee. At 6.2 percent, the most an employer paid in Social Security tax for one employee in 2026 was $11,439.00. Use the 2026 preset in the calculator if you are checking a 2026 payroll."}}, {"@type": "Question", "name": "Does employer Medicare tax have a wage cap?", "acceptedAnswer": {"@type": "Answer", "text": "No. Employer Medicare tax is 1.45 percent of all covered wages with no wage base limit. On $250,000 of wages the employer Medicare tax is $3,625.00, and it keeps rising with wages even after Social Security tax stops at the wage base."}}, {"@type": "Question", "name": "Do employers match the 0.9 percent Additional Medicare Tax?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no employer match for the 0.9 percent Additional Medicare Tax. You withhold it from the employee wages you pay above $200,000 in a calendar year, starting in the pay period when wages pass $200,000, but your own Medicare rate stays at 1.45 percent."}}, {"@type": "Question", "name": "How much FUTA tax does an employer pay per employee?", "acceptedAnswer": {"@type": "Answer", "text": "FUTA is 6.0 percent of the first $7,000 of wages per employee, reduced by a credit of up to 5.4 percent for state unemployment tax paid in full and on time. With the full credit the net rate is 0.6 percent, which is $42.00 per employee who earns at least $7,000. Only the employer pays FUTA. It is never withheld from employee pay."}}, {"@type": "Question", "name": "When is FUTA more than 0.6 percent?", "acceptedAnswer": {"@type": "Answer", "text": "FUTA is more than 0.6 percent if the state credit is reduced, for example when state unemployment tax is paid late or the state is a credit reduction state for that year. The calculator uses the full credit rate of 0.6 percent, so check the current credit reduction list before you file Form 940."}}, {"@type": "Question", "name": "What is SUTA and who sets the rate?", "acceptedAnswer": {"@type": "Answer", "text": "SUTA is state unemployment tax. Each state sets its own rate and taxable wage base, and your rate usually depends on your industry when you start and on your claims history later. Enter the rate and wage base from your state tax rate notice in the calculator. The default shown is the Texas new employer example."}}, {"@type": "Question", "name": "What is the Texas new employer unemployment tax rate?", "acceptedAnswer": {"@type": "Answer", "text": "The Texas Workforce Commission set the 2026 entry level rate at 2.70 percent for all industry groups, on the first $9,000 of wages per employee, which is at most $243.00 per employee. Experienced Texas employers pay their own assigned rate instead, so replace 2.7 percent with the rate on your Texas tax rate notice."}}, {"@type": "Question", "name": "Is employer payroll tax taken out of employee pay?", "acceptedAnswer": {"@type": "Answer", "text": "No. The employer share of Social Security and Medicare, plus FUTA and SUTA, are paid by the business on top of gross wages. The employee share of Social Security and Medicare and any income tax withholding are separate amounts taken out of the employee gross pay."}}, {"@type": "Question", "name": "Does this calculator include income tax, benefits or workers compensation?", "acceptedAnswer": {"@type": "Answer", "text": "No. It adds only employer Social Security, Medicare, FUTA and state unemployment tax. It does not include federal or state income tax withholding, health insurance, retirement contributions, paid leave programs, local taxes or workers compensation insurance, which vary by employer and state."}}, {"@type": "Question", "name": "How do I work out employer tax for several employees?", "acceptedAnswer": {"@type": "Answer", "text": "Work out the tax per employee first, because the Social Security, FUTA and SUTA wage caps apply to each person separately, then multiply by the number of employees at that wage. The calculator assumes every employee earns the same annual wage. If wages differ, run each wage level separately and add the totals."}}, {"@type": "Question", "name": "Why does the employer tax percentage fall as salary rises?", "acceptedAnswer": {"@type": "Answer", "text": "Because FUTA stops after the first $7,000, SUTA stops at the state wage base and Social Security stops at the annual wage base, while only Medicare keeps going. In the Texas example the total is 8.22 percent on a $50,000 salary but about 6.33 percent on $250,000 of wages."}}, {"@type": "Question", "name": "Is it better to be on payroll or 1099?", "acceptedAnswer": {"@type": "Answer", "text": "That is a worker classification question, not a free choice. Employees are on payroll with employer payroll taxes, while genuine independent contractors are paid without them and handle their own taxes. Calling an employee a contractor to avoid payroll tax can lead to back taxes and penalties, so check the Internal Revenue Service classification rules for your situation."}}]}]}</script>
+<script type="application/json" id="faq-data">[{"q": "What employer payroll taxes do I pay on top of wages?", "a": "You pay the employer share of Social Security at 6.2 percent up to the wage base, Medicare at 1.45 percent on all wages, federal unemployment tax (FUTA) on the first $7,000 per employee, and state unemployment tax (SUTA) at your state rate on your state wage base. Federal income tax withholding comes out of the employee pay, so it is not an extra employer cost."}, {"q": "How much employer payroll tax is there on a $50,000 salary in Texas?", "a": "For a new Texas employer the total is $4,110.00 a year: Social Security $3,100.00, Medicare $725.00, FUTA $42.00 at 0.6 percent of the first $7,000, and Texas unemployment tax $243.00 at 2.7 percent of the first $9,000. That is 8.22 percent on top of the $50,000 salary, for a total cost of $54,110.00 before benefits."}, {"q": "What is the employer Social Security tax rate and wage base for 2027?", "a": "The employer Social Security rate is 6.2 percent of wages up to the 2027 wage base of $192,300 per employee, so the most an employer pays is $11,922.60 per employee in 2027. The Social Security Administration announced the $192,300 taxable maximum on 14 October 2026, up from $184,500 in 2026."}, {"q": "What was the Social Security wage base in 2026?", "a": "The 2026 Social Security wage base was $184,500 per employee. At 6.2 percent, the most an employer paid in Social Security tax for one employee in 2026 was $11,439.00. Use the 2026 preset in the calculator if you are checking a 2026 payroll."}, {"q": "Does employer Medicare tax have a wage cap?", "a": "No. Employer Medicare tax is 1.45 percent of all covered wages with no wage base limit. On $250,000 of wages the employer Medicare tax is $3,625.00, and it keeps rising with wages even after Social Security tax stops at the wage base."}, {"q": "Do employers match the 0.9 percent Additional Medicare Tax?", "a": "No. There is no employer match for the 0.9 percent Additional Medicare Tax. You withhold it from the employee wages you pay above $200,000 in a calendar year, starting in the pay period when wages pass $200,000, but your own Medicare rate stays at 1.45 percent."}, {"q": "How much FUTA tax does an employer pay per employee?", "a": "FUTA is 6.0 percent of the first $7,000 of wages per employee, reduced by a credit of up to 5.4 percent for state unemployment tax paid in full and on time. With the full credit the net rate is 0.6 percent, which is $42.00 per employee who earns at least $7,000. Only the employer pays FUTA. It is never withheld from employee pay."}, {"q": "When is FUTA more than 0.6 percent?", "a": "FUTA is more than 0.6 percent if the state credit is reduced, for example when state unemployment tax is paid late or the state is a credit reduction state for that year. The calculator uses the full credit rate of 0.6 percent, so check the current credit reduction list before you file Form 940."}, {"q": "What is SUTA and who sets the rate?", "a": "SUTA is state unemployment tax. Each state sets its own rate and taxable wage base, and your rate usually depends on your industry when you start and on your claims history later. Enter the rate and wage base from your state tax rate notice in the calculator. The default shown is the Texas new employer example."}, {"q": "What is the Texas new employer unemployment tax rate?", "a": "The Texas Workforce Commission set the 2026 entry level rate at 2.70 percent for all industry groups, on the first $9,000 of wages per employee, which is at most $243.00 per employee. Experienced Texas employers pay their own assigned rate instead, so replace 2.7 percent with the rate on your Texas tax rate notice."}, {"q": "Is employer payroll tax taken out of employee pay?", "a": "No. The employer share of Social Security and Medicare, plus FUTA and SUTA, are paid by the business on top of gross wages. The employee share of Social Security and Medicare and any income tax withholding are separate amounts taken out of the employee gross pay."}, {"q": "Does this calculator include income tax, benefits or workers compensation?", "a": "No. It adds only employer Social Security, Medicare, FUTA and state unemployment tax. It does not include federal or state income tax withholding, health insurance, retirement contributions, paid leave programs, local taxes or workers compensation insurance, which vary by employer and state."}, {"q": "How do I work out employer tax for several employees?", "a": "Work out the tax per employee first, because the Social Security, FUTA and SUTA wage caps apply to each person separately, then multiply by the number of employees at that wage. The calculator assumes every employee earns the same annual wage. If wages differ, run each wage level separately and add the totals."}, {"q": "Why does the employer tax percentage fall as salary rises?", "a": "Because FUTA stops after the first $7,000, SUTA stops at the state wage base and Social Security stops at the annual wage base, while only Medicare keeps going. In the Texas example the total is 8.22 percent on a $50,000 salary but about 6.33 percent on $250,000 of wages."}, {"q": "Is it better to be on payroll or 1099?", "a": "That is a worker classification question, not a free choice. Employees are on payroll with employer payroll taxes, while genuine independent contractors are paid without them and handle their own taxes. Calling an employee a contractor to avoid payroll tax can lead to back taxes and penalties, so check the Internal Revenue Service classification rules for your situation."}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HRToolsHub","url":"https://hrtoolshub.com/"}</script></head><body>
+<aside class="sidebar" aria-label="Site">
+<a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub<br>Hub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator" aria-current="page"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/></svg>Hours</a>
+</nav>
+<nav class="side-nav side-bottom"><button type="button" data-ask><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>Ask</button></nav>
+</aside>
+
+<main id="main"><div class="wrap">
+<div class="dashboard-top">
+<div class="greeting">
+<p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../pay-and-salary/">Pay &amp; Salary</a> &rsaquo; Employer Payroll Tax Calculator</p>
+<p class="greet">Hello, <em>payroll planner</em></p>
+<p class="greeting-sub">See the tax you pay on top of wages, per employee and for the whole team.</p>
+</div>
+<div class="top-tools">
+<div class="top-search"><form class="search" id="site-search" role="search">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="search-input" type="search" placeholder="Search pay tools and guides" aria-label="Search pay tools and guides" autocomplete="off">
+<button type="submit">Search</button></form>
+<div class="suggestions" id="suggestions" aria-label="Search suggestions"></div></div>
+<img class="avatar" src="../assets/hr-team-2.jpg" alt="HR team member" width="56" height="56">
+</div></div>
+
+<div class="hero-bento">
+<div class="featured-blob">
+<img src="../assets/hr-team-3.jpg" alt="Employer reviewing payroll tax figures" width="1200" height="800">
+<div class="featured-copy">
+<span class="eyebrow"><i></i>Employer payroll tax 2027</span>
+<h1>Employer Payroll Tax Calculator</h1>
+<p class="answer">An employer payroll tax calculator adds the taxes you pay on top of wages: Social Security at 6.2 percent up to the 2027 wage base of $192,300, Medicare at 1.45 percent with no cap, FUTA at 0.6 percent on the first $7,000 with full state credit, plus your state unemployment tax. On $50,000 in Texas that is $4,110 a year.</p><p class="note" style="color:#dbeafe;margin-top:10px">This payroll tax calculator for employers, also called an employer tax calculator, uses the Texas new employer state rate as the default. Enter your own state unemployment rate and wage base for your state.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Figures checked 31 December 2026</p>
+<p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
+<div class="hero-actions"><a class="btn btn-primary" href="#calculator">Use the calculator</a><a class="btn btn-glass" href="employer-payroll-tax-calculator-one-example-guide.pdf" download>Free PDF example</a></div>
+</div>
+<div class="thumb-row"><img src="../assets/hr-team-1.jpg" alt="People at work" width="58" height="58"><img src="../assets/hr-team-2.jpg" alt="HR team at work" width="58" height="58"><img src="../assets/hr-team-4.jpg" alt="People reviewing pay figures" width="58" height="58"><span>$50,000 salary in Texas = $4,110 employer tax</span></div>
+</div>
+<div class="hero-side">
+<div class="pay-widget">
+<img src="../assets/hr-team-4.jpg" alt="" width="800" height="600">
+<div class="sun" aria-hidden="true"></div>
+<div class="pay-widget-copy"><small>Employer tax per employee</small>
+<strong id="hero-tax">$4,110.00</strong>
+<span class="per">total cost <span id="hero-total">$54,110.00</span> with wages</span><br>
+<span class="chip">2027 rates, updates as you type</span></div>
+</div>
+<div class="next-card">
+<div class="next-head"><h3>Take it with you</h3><span class="tag" style="margin:0">Free PDF</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="People checking a pay example" width="76" height="76">
+<div><strong>One worked example, one page</strong><span>The $50,000 Texas salary, worked step by step.</span></div></div>
+<a class="btn btn-primary" href="employer-payroll-tax-calculator-one-example-guide.pdf" download>Download the free PDF</a>
+</div>
+</div>
+</div>
+
+<div class="stats" aria-label="Key employer payroll tax figures">
+<div class="stat"><strong>$4,110</strong><span>employer tax on a $50,000 salary, Texas new employer</span></div>
+<div class="stat"><strong>8.22%</strong><span>on top of that $50,000 salary</span></div>
+<div class="stat"><strong>$192,300</strong><span>2027 Social Security wage base per employee</span></div>
+<div class="stat"><strong>$42</strong><span>FUTA per employee at 0.6 percent of the first $7,000</span></div>
+</div>
+
+<nav class="shortcuts" aria-label="Contents">
+<a class="shortcut" href="#calculator"><img src="../assets/hr-team-1.jpg" alt="Calculator" loading="lazy">Calculator</a>
+<a class="shortcut" href="#employer-payroll-taxes-percentage"><img src="../assets/hr-team-2.jpg" alt="Employer tax percentage table" loading="lazy">Percentage table</a>
+<a class="shortcut" href="#more-employer-payroll-tax-questions"><img src="../assets/hr-team-3.jpg" alt="More employer payroll tax questions" loading="lazy">More questions</a>
+<a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Questions" loading="lazy">Questions</a>
+</nav>
+
+<section class="section" id="calculator">
+<div class="section-head"><div><span class="eyebrow"><i></i>Free tool</span>
+<h2 style="margin-top:14px">Payroll tax calculator for employers: FICA, FUTA and SUTA</h2>
+<p>Enter the annual wages for one employee and how many employees earn that wage. The state unemployment fields start with the Texas new employer example, 2.7 percent on the first $9,000. Replace them with the rate and wage base on your own state tax rate notice. Federal rates are fixed for the year you pick.</p></div>
+<a class="btn btn-soft" href="employer-payroll-tax-calculator-one-example-guide.pdf" download>Free PDF example</a></div>
+<div class="calc-shell" style="grid-template-columns:1fr">
+<div class="calc-card">
+<div class="calc-form"><h3>Your wages and state rate</h3>
+<p class="note">Formula: employer tax per employee = 6.2 percent of wages up to the Social Security wage base, plus 1.45 percent of all wages for Medicare, plus 0.6 percent of the first $7,000 for FUTA with full state credit, plus your SUTA rate on wages up to your state wage base.</p>
+<div class="presets" aria-label="Tax year"><button type="button" data-year="2027" class="active" aria-pressed="true">2027 wage base $192,300</button><button type="button" data-year="2026" aria-pressed="false">2026 wage base $184,500</button></div>
+<div class="presets" aria-label="Examples">
+<button type="button" data-preset="50000,1,2.7,9000">$50,000 Texas salary</button>
+<button type="button" data-preset="41600,1,2.7,9000">$20 an hour full time</button>
+<button type="button" data-preset="50000,10,2.7,9000">10 staff at $50,000</button>
+<button type="button" data-preset="250000,1,2.7,9000">$250,000 wages, caps apply</button>
+</div>
+<div class="field"><label for="t-wages">Annual wages per employee (USD)</label><div class="input-wrap"><span>$</span><input id="t-wages" type="number" value="50000" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-count">Number of employees at this wage</label><div class="input-wrap"><span>#</span><input id="t-count" type="number" value="1" min="1" step="1" inputmode="numeric" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-suta-rate">State unemployment tax rate, SUTA (%)</label><div class="input-wrap"><span>%</span><input id="t-suta-rate" type="number" value="2.7" min="0" max="20" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-suta-base">State unemployment wage base (USD)</label><div class="input-wrap"><span>$</span><input id="t-suta-base" type="number" value="9000" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<p class="fineprint" id="t-error" role="alert" hidden style="color:#b91c1c;font-weight:700"></p>
+<p class="fineprint">Caps apply per employee, not to total payroll. This estimate assumes every employee earns the same wage for the full year and that you get the full FUTA state credit. It does not include income tax withholding, benefits, local taxes or workers compensation.</p>
+</div>
+<div class="results" aria-live="polite"><span class="label">Employer payroll tax per employee, per year</span>
+<div class="net" id="t-tax">$4,110.00</div>
+<span class="label" id="t-summary">on $50,000.00 of wages for 1 employee, 2027 rates</span>
+<div class="breakdown">
+<div><span>Social Security, 6.2 percent to the wage base</span><strong id="t-ss">$3,100.00</strong></div>
+<div><span>Medicare, 1.45 percent, no cap</span><strong id="t-med">$725.00</strong></div>
+<div><span>FUTA, 0.6 percent of the first $7,000</span><strong id="t-futa">$42.00</strong></div>
+<div><span>State unemployment tax, your rate and base</span><strong id="t-suta">$243.00</strong></div>
+<div><span>Employer tax for all employees entered</span><strong id="t-all">$4,110.00</strong></div>
+<div><span>Total cost, wages plus employer tax</span><strong id="t-total">$54,110.00</strong></div>
+<div><span>Effective employer tax rate on wages</span><strong id="t-effective">8.22%</strong></div>
+</div>
+<div id="t-chart" style="margin-top:18px" aria-label="Employer payroll tax breakdown chart"></div>
+<p class="fineprint" style="color:#bfdbfe">Chart compares the four employer tax parts for one employee from your inputs.</p>
+</div></div>
+</div>
+</section>
+
+<section class="section" id="employer-payroll-taxes-percentage">
+<div class="section-head"><div><span class="eyebrow"><i></i>Quick reference 2027</span>
+<h2 style="margin-top:14px">Employer payroll taxes percentage table 2027</h2>
+<p>Texas new employer state rate, 2.7 percent on the first $9,000, with 2027 federal rates. The percentage falls as wages rise because FUTA, state tax and then Social Security stop at their wage caps.</p></div></div>
+<img class="banner" src="../assets/hr-team-4.jpg" alt="People reviewing employer payroll costs together" loading="lazy">
+<div class="table-scroll"><table><thead><tr><th>Annual wages</th><th>Social Security 6.2%</th><th>Medicare 1.45%</th><th>FUTA plus Texas SUTA</th><th>Total employer tax</th><th>Percent of wages</th></tr></thead><tbody>
+<tr><td>$30,000</td><td>$1,860.00</td><td>$435.00</td><td>$285.00</td><td><strong>$2,580.00</strong></td><td>8.60%</td></tr>
+<tr><td>$41,600</td><td>$2,579.20</td><td>$603.20</td><td>$285.00</td><td><strong>$3,467.40</strong></td><td>8.34%</td></tr>
+<tr class="hl"><td>$50,000</td><td>$3,100.00</td><td>$725.00</td><td>$285.00</td><td><strong>$4,110.00</strong></td><td>8.22%</td></tr>
+<tr><td>$75,000</td><td>$4,650.00</td><td>$1,087.50</td><td>$285.00</td><td><strong>$6,022.50</strong></td><td>8.03%</td></tr>
+<tr><td>$100,000</td><td>$6,200.00</td><td>$1,450.00</td><td>$285.00</td><td><strong>$7,935.00</strong></td><td>7.94%</td></tr>
+<tr><td>$192,300</td><td>$11,922.60</td><td>$2,788.35</td><td>$285.00</td><td><strong>$14,995.95</strong></td><td>7.80%</td></tr>
+<tr><td>$250,000</td><td>$11,922.60</td><td>$3,625.00</td><td>$285.00</td><td><strong>$15,832.60</strong></td><td>6.33%</td></tr>
+</tbody></table></div>
+<p class="note">FUTA plus Texas SUTA is $42.00 plus $243.00, which is $285.00, for every wage at or above $9,000 in this example. Your state figures will differ.</p>
+</section>
+
+<section class="section" id="how-to-calculate-employer-payroll-taxes">
+<div class="section-head"><div><span class="eyebrow"><i></i>Formula and each tax</span>
+<h2 style="margin-top:14px">How to calculate employer payroll taxes</h2></div></div>
+<div class="split">
+<div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People comparing payroll tax parts" loading="lazy">
+<p>Add four parts for each employee. Social Security is 6.2 percent of wages up to the wage base. Medicare is 1.45 percent of all wages. FUTA is 0.6 percent of the first $7,000 when you get the full state credit. State unemployment tax is your state rate times wages up to your state wage base. Work each employee out on their own first, because every cap is per person.</p>
+<h3>Social Security employer tax: 6.2 percent to the wage cap</h3>
+<p>You match the employee 6.2 percent on wages up to $192,300 in 2027, so your most per employee is $11,922.60. In 2026 the wage base was $184,500 and the most was $11,439.00. Once an employee passes the wage base with you, Social Security tax stops for that employee for the rest of the year.</p>
+<h3>Medicare employer tax: 1.45 percent with no wage cap</h3>
+<p>You match the employee 1.45 percent on every dollar of covered wages, with no limit. The extra 0.9 percent Additional Medicare Tax on employee wages above $200,000 in a year is withheld from the employee only. There is no employer match on that 0.9 percent.</p>
+<h3>FUTA employer tax: 0.6 percent of the first $7,000</h3>
+<p>Federal unemployment tax is 6.0 percent of the first $7,000 per employee, with a credit of up to 5.4 percent for state unemployment tax paid in full and on time. With the full credit you pay 0.6 percent, which is $42.00 per employee. Only the employer pays FUTA.</p>
+<h3>State unemployment tax SUTA: your rate, your wage base</h3>
+<p>Each state sets its own unemployment tax rate and wage base. A new Texas employer was set at 2.70 percent on the first $9,000 for 2026 by the Texas Workforce Commission, at most $243.00 per employee. Experienced employers pay their assigned rate, so use the rate notice your state sends you.</p>
+</div>
+<img class="side" src="../assets/hr-team-2.jpg" alt="HR team discussing payroll costs" loading="lazy">
+</div>
+</section>
+
+<section class="section" id="employer-tax-calculator-texas">
+<div class="inspiration">
+<div class="quote-panel"><img src="../assets/hr-team-5.jpg" alt="People at work in bright light" loading="lazy">
+<div class="quote-copy"><span class="eyebrow"><i></i>Texas example</span>
+<p class="big">&ldquo;A $50,000 salary costs more than $50,000.&rdquo;</p>
+<p>Budget the employer tax on top of wages before you make the offer.</p></div></div>
+<div class="map-panel"><h3>Employer tax calculator Texas: $50,000 salary</h3>
+<p>For a new Texas employer paying a $50,000 salary, Social Security is $50,000 times 6.2 percent, which is $3,100.00. Medicare is $50,000 times 1.45 percent, which is $725.00. FUTA is $7,000 times 0.6 percent, which is $42.00. Texas unemployment tax is $9,000 times 2.7 percent, which is $243.00.</p>
+<div class="map-dots" aria-hidden="true"><i class="ready"></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i></i></div>
+<div class="mini-row"><span>Social Security plus Medicare</span><strong>$3,825.00</strong></div>
+<div class="mini-row"><span>FUTA plus Texas unemployment tax</span><strong>$285.00</strong></div>
+<div class="mini-row"><span>Total employer payroll tax</span><strong>$4,110.00</strong></div>
+<div class="mini-row"><span>Total cost with the $50,000 salary</span><strong>$54,110.00</strong></div>
+<p class="note" style="margin-top:14px">That is 8.22 percent on top of wages, before health insurance, retirement contributions or workers compensation. An experienced Texas employer replaces 2.7 percent with its assigned rate.</p>
+</div></div>
+</section>
+
+<section class="section" id="common-mistakes">
+<div class="section-head"><div><span class="eyebrow"><i></i>Watch out</span>
+<h2 style="margin-top:14px">Common mistakes</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Calculator and payroll paperwork" loading="lazy"><span class="tag">Wage caps</span><h3>Applying caps to total payroll, not each employee</h3><p>The $7,000 FUTA base, your state wage base and the Social Security wage base apply to each employee separately. Ten staff at $50,000 in Texas pay ten lots of $42.00 FUTA and $243.00 state tax, not one lot shared across the team.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People reviewing a paycheck" loading="lazy"><span class="tag">Medicare</span><h3>Matching the 0.9 percent Additional Medicare Tax</h3><p>The 0.9 percent on employee wages above $200,000 is withheld from the employee only. Adding an employer match on $250,000 of wages would overstate your cost by $450.00. Your Medicare rate stays at 1.45 percent.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Team working late at desks" loading="lazy"><span class="tag">Full cost</span><h3>Calling payroll tax the full cost of an employee</h3><p>Employer payroll tax is only one part of hiring cost. Health insurance, retirement contributions, paid leave, local taxes and workers compensation sit on top of the $4,110.00 tax on a $50,000 Texas salary and are not in this calculator.</p></div>
+</div>
+</section>
+
+<section class="section" id="problems">
+<div class="section-head"><div><span class="eyebrow"><i></i>Real problems</span>
+<h2 style="margin-top:14px">Employer payroll tax problems people run into</h2>
+<p>Three details change most employer estimates. Check each one before you budget a new hire.</p></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Employee reviewing a job offer" loading="lazy"><span class="tag">State rate</span><h3>Using the new employer rate for years</h3><p>The Texas 2.7 percent rate is the entry level rate. Once your account is experience rated, your assigned rate can be lower or higher, and the $243.00 per employee figure changes with it. Use the rate on your latest state notice.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Contractor planning work and pay" loading="lazy"><span class="tag">Classification</span><h3>Paying an employee as a 1099 contractor</h3><p>Skipping payroll tax by calling a worker a contractor only works if the worker truly is one. Misclassification can leave the business owing the employer tax, the employee tax that was not withheld, and penalties.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Commuter travelling to work" loading="lazy"><span class="tag">Timing</span><h3>Budgeting the yearly tax evenly each month</h3><p>FUTA and state tax are charged on the first wages of the year, so they land early. On a $50,000 Texas salary the $285.00 of FUTA and state tax is due on the first $9,000 of wages, not spread across twelve months.</p></div>
+</div>
+</section>
+
+<section class="section" id="more-employer-payroll-tax-questions">
+<div class="section-head"><div><span class="eyebrow"><i></i>More questions</span>
+<h2 style="margin-top:14px">More employer payroll tax questions</h2>
+<p>Employer payroll tax questions answered from the same rates, from hourly staff to the manual formula.</p></div></div>
+<img class="banner" src="../assets/hr-team-2.jpg" alt="HR team at work" loading="lazy">
+<div class="bento"><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Employer payroll tax question" loading="lazy"><span class="tag">Formula</span><h3>How do employers calculate payroll tax?</h3><p>For each employee, add 6.2 percent Social Security up to the wage base, 1.45 percent Medicare on all wages, 0.6 percent FUTA on the first $7,000 with full state credit, and your state unemployment rate on wages up to your state wage base. On $50,000 in Texas that is $3,100.00 plus $725.00 plus $42.00 plus $243.00, which is $4,110.00.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Employer payroll tax question" loading="lazy"><span class="tag">How much</span><h3>How much should employer payroll taxes be?</h3><p>It depends on wages and your state rate. Federal employer tax alone is 7.65 percent of wages below the Social Security wage base, plus $42.00 FUTA per employee. With Texas new employer state tax, a $50,000 salary carries $4,110.00 of employer tax, which is 8.22 percent on top of wages before benefits.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Employer payroll tax question" loading="lazy"><span class="tag">Hourly cost</span><h3>How much does a $20 an hour employee cost an employer?</h3><p>At 40 hours a week for 52 weeks, $20 an hour is $41,600 a year. Employer tax in the Texas example is $2,579.20 Social Security, $603.20 Medicare, $42.00 FUTA and $243.00 state tax, which is $3,467.40. Total cost before benefits is $45,067.40 a year.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Employer payroll tax question" loading="lazy"><span class="tag">Manual steps</span><h3>How can I manually calculate payroll taxes?</h3><p>Write the four parts down for one employee. Multiply wages up to $192,300 by 6.2 percent for Social Security in 2027, all wages by 1.45 percent for Medicare, the first $7,000 by 0.6 percent for FUTA, and wages up to your state wage base by your state rate. Add the four answers, then repeat per employee.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Employer payroll tax question" loading="lazy"><span class="tag">2026 rates</span><h3>What are the payroll tax rates for 2026?</h3><p>For 2026 the employer rates were Social Security 6.2 percent on wages up to $184,500, Medicare 1.45 percent on all wages with no cap, and FUTA 0.6 percent on the first $7,000 with the full state credit. A new Texas employer also paid 2.70 percent state unemployment tax on the first $9,000. For 2027 the Social Security wage base rises to $192,300.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Employer payroll tax question" loading="lazy"><span class="tag">Formula</span><h3>What is the formula to calculate payroll?</h3><p>For employer payroll tax the formula is: 6.2 percent of wages up to the Social Security wage base, plus 1.45 percent of all wages, plus 0.6 percent of the first $7,000, plus your state unemployment rate on wages up to your state wage base. Employee take home pay is a different calculation, because income tax withholding depends on the employee Form W-4.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Employer payroll tax question" loading="lazy"><span class="tag">Hourly cost</span><h3>How much does it cost an employer to pay an employee $30 an hour?</h3><p>At 40 hours a week for 52 weeks, $30 an hour is $62,400 a year. Employer tax in the Texas example is $3,868.80 Social Security, $904.80 Medicare, $42.00 FUTA and $243.00 state tax, which is $5,058.60. Total cost before benefits is $67,458.60 a year.</p></div></div>
+</section>
+
+<section class="section" id="worked-examples" style="padding-top:0">
+<div class="section-head"><div><span class="eyebrow"><i></i>Worked examples</span>
+<h2 style="margin-top:14px">Three employer tax examples worked step by step</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Working a Texas payroll tax example" loading="lazy"><span class="tag">Texas salary</span><h3>$50,000 salary, new Texas employer</h3><p>Step 1: Social Security $50,000 times 6.2 percent is $3,100.00. Step 2: Medicare $50,000 times 1.45 percent is $725.00. Step 3: FUTA $7,000 times 0.6 percent is $42.00. Step 4: Texas tax $9,000 times 2.7 percent is $243.00. Total employer tax is $4,110.00 and total cost is $54,110.00.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Working a higher salary payroll tax example" loading="lazy"><span class="tag">Higher salary</span><h3>$100,000 salary, new Texas employer</h3><p>Step 1: Social Security $100,000 times 6.2 percent is $6,200.00. Step 2: Medicare $100,000 times 1.45 percent is $1,450.00. Step 3: FUTA stays $42.00 and Texas tax stays $243.00 because both caps are already passed. Total employer tax is $7,935.00, which is 7.94 percent of wages.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Working a wage cap payroll tax example" loading="lazy"><span class="tag">Wage cap</span><h3>$250,000 wages, caps apply</h3><p>Step 1: Social Security stops at the 2027 wage base, $192,300 times 6.2 percent is $11,922.60. Step 2: Medicare has no cap, $250,000 times 1.45 percent is $3,625.00. Step 3: FUTA $42.00 plus Texas tax $243.00 is $285.00. Total employer tax is $15,832.60, about 6.33 percent of wages.</p></div>
+</div>
+</section>
+
+<section class="section" id="related-pages">
+<div class="section-head"><div><span class="eyebrow"><i></i>Keep exploring</span>
+<h2 style="margin-top:14px">Related pages</h2></div></div>
+<div class="grid g2">
+<div class="card"><img src="../assets/hr-team-4.jpg" alt="People reviewing pay figures" loading="lazy"><h3><a href="../pay-and-salary/">Pay and Salary Hub</a></h3><p>Pay terms, quick conversions and links to published guides.</p></div>
+<div class="card"><img src="../assets/hr-team-1.jpg" alt="People at work" loading="lazy"><h3><a href="../payroll-register/">Payroll Register</a></h3><p>Record gross pay, deductions and employer costs each pay run.</p></div>
+<div class="card"><img src="../assets/hr-team-5.jpg" alt="People checking hours" loading="lazy"><h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a></h3><p>Convert salary to hourly, weekly, biweekly and monthly pay.</p></div>
+<div class="card"><img src="../assets/hr-team-2.jpg" alt="HR team reviewing unemployment figures" loading="lazy"><h3><a href="../unemployment-calculator/">Unemployment Calculator</a></h3><p>Estimate weekly unemployment benefits by state.</p></div>
+</div>
+</section>
+
+<section class="section" id="faq" style="padding-bottom:8px">
+<div class="section-head"><div><span class="eyebrow"><i></i>Questions</span>
+<h2 style="margin-top:14px">Frequently asked questions</h2></div></div>
+<div class="faq-grid">
+<div class="faq-side"><img src="../assets/hr-team-2.jpg" alt="HR team answering questions" loading="lazy">
+<div class="card"><h3>Sources</h3><p>Rates checked 31 December 2026. Internal Revenue Service, <a href="https://www.irs.gov/publications/p15">Publication 15 (2027), Employer Tax Guide</a>: employer Social Security 6.2 percent to the wage base, Medicare 1.45 percent with no wage base, no employer match on the 0.9 percent Additional Medicare Tax, FUTA 6.0 percent on the first $7,000 with a credit of up to 5.4 percent. Social Security Administration, <a href="https://www.ssa.gov/OACT/COLA/cbb.html">Contribution and Benefit Base</a> and 14 October 2026 announcement: 2027 taxable maximum $192,300, 2026 wage base $184,500. Texas Workforce Commission, <a href="https://www.twc.texas.gov/programs/unemployment-tax/tax-rates">Unemployment Insurance Tax Rates</a>: taxable wages up to $9,000 per employee, 2026 entry level rate 2.70 percent for all industry groups. United States Department of Labor, <a href="https://www.dol.gov/node/162347">FUTA credit reduction guidance</a>: 6.0 percent less the 5.4 percent credit gives the 0.6 percent net rate, reduced further in credit reduction states. This page is an estimate tool, not tax, legal or payroll advice.</p>
+<p style="margin-top:14px"><a class="btn btn-primary" href="employer-payroll-tax-calculator-one-example-guide.pdf" download>Download the free one example PDF</a></p></div></div>
+<div class="faq"><details><summary>What employer payroll taxes do I pay on top of wages?</summary><p>You pay the employer share of Social Security at 6.2 percent up to the wage base, Medicare at 1.45 percent on all wages, federal unemployment tax (FUTA) on the first $7,000 per employee, and state unemployment tax (SUTA) at your state rate on your state wage base. Federal income tax withholding comes out of the employee pay, so it is not an extra employer cost.</p></details><details><summary>How much employer payroll tax is there on a $50,000 salary in Texas?</summary><p>For a new Texas employer the total is $4,110.00 a year: Social Security $3,100.00, Medicare $725.00, FUTA $42.00 at 0.6 percent of the first $7,000, and Texas unemployment tax $243.00 at 2.7 percent of the first $9,000. That is 8.22 percent on top of the $50,000 salary, for a total cost of $54,110.00 before benefits.</p></details><details><summary>What is the employer Social Security tax rate and wage base for 2027?</summary><p>The employer Social Security rate is 6.2 percent of wages up to the 2027 wage base of $192,300 per employee, so the most an employer pays is $11,922.60 per employee in 2027. The Social Security Administration announced the $192,300 taxable maximum on 14 October 2026, up from $184,500 in 2026.</p></details><details><summary>What was the Social Security wage base in 2026?</summary><p>The 2026 Social Security wage base was $184,500 per employee. At 6.2 percent, the most an employer paid in Social Security tax for one employee in 2026 was $11,439.00. Use the 2026 preset in the calculator if you are checking a 2026 payroll.</p></details><details><summary>Does employer Medicare tax have a wage cap?</summary><p>No. Employer Medicare tax is 1.45 percent of all covered wages with no wage base limit. On $250,000 of wages the employer Medicare tax is $3,625.00, and it keeps rising with wages even after Social Security tax stops at the wage base.</p></details><details><summary>Do employers match the 0.9 percent Additional Medicare Tax?</summary><p>No. There is no employer match for the 0.9 percent Additional Medicare Tax. You withhold it from the employee wages you pay above $200,000 in a calendar year, starting in the pay period when wages pass $200,000, but your own Medicare rate stays at 1.45 percent.</p></details><details><summary>How much FUTA tax does an employer pay per employee?</summary><p>FUTA is 6.0 percent of the first $7,000 of wages per employee, reduced by a credit of up to 5.4 percent for state unemployment tax paid in full and on time. With the full credit the net rate is 0.6 percent, which is $42.00 per employee who earns at least $7,000. Only the employer pays FUTA. It is never withheld from employee pay.</p></details><details><summary>When is FUTA more than 0.6 percent?</summary><p>FUTA is more than 0.6 percent if the state credit is reduced, for example when state unemployment tax is paid late or the state is a credit reduction state for that year. The calculator uses the full credit rate of 0.6 percent, so check the current credit reduction list before you file Form 940.</p></details><details><summary>What is SUTA and who sets the rate?</summary><p>SUTA is state unemployment tax. Each state sets its own rate and taxable wage base, and your rate usually depends on your industry when you start and on your claims history later. Enter the rate and wage base from your state tax rate notice in the calculator. The default shown is the Texas new employer example.</p></details><details><summary>What is the Texas new employer unemployment tax rate?</summary><p>The Texas Workforce Commission set the 2026 entry level rate at 2.70 percent for all industry groups, on the first $9,000 of wages per employee, which is at most $243.00 per employee. Experienced Texas employers pay their own assigned rate instead, so replace 2.7 percent with the rate on your Texas tax rate notice.</p></details><details><summary>Is employer payroll tax taken out of employee pay?</summary><p>No. The employer share of Social Security and Medicare, plus FUTA and SUTA, are paid by the business on top of gross wages. The employee share of Social Security and Medicare and any income tax withholding are separate amounts taken out of the employee gross pay.</p></details><details><summary>Does this calculator include income tax, benefits or workers compensation?</summary><p>No. It adds only employer Social Security, Medicare, FUTA and state unemployment tax. It does not include federal or state income tax withholding, health insurance, retirement contributions, paid leave programs, local taxes or workers compensation insurance, which vary by employer and state.</p></details><details><summary>How do I work out employer tax for several employees?</summary><p>Work out the tax per employee first, because the Social Security, FUTA and SUTA wage caps apply to each person separately, then multiply by the number of employees at that wage. The calculator assumes every employee earns the same annual wage. If wages differ, run each wage level separately and add the totals.</p></details><details><summary>Why does the employer tax percentage fall as salary rises?</summary><p>Because FUTA stops after the first $7,000, SUTA stops at the state wage base and Social Security stops at the annual wage base, while only Medicare keeps going. In the Texas example the total is 8.22 percent on a $50,000 salary but about 6.33 percent on $250,000 of wages.</p></details><details><summary>Is it better to be on payroll or 1099?</summary><p>That is a worker classification question, not a free choice. Employees are on payroll with employer payroll taxes, while genuine independent contractors are paid without them and handle their own taxes. Calling an employee a contractor to avoid payroll tax can lead to back taxes and penalties, so check the Internal Revenue Service classification rules for your situation.</p></details></div>
+</div>
+</section>
+</div></main>
+
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/raise-calculator/" style="color:#dbeafe">Raise Calculator</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+
+<nav class="mobile-nav" aria-label="Site">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="#faq"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>FAQ</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+</nav>
+
+<button class="mascot-btn" type="button" data-ask aria-label="Ask the HRToolsHub guide">Ask guide</button>
+<div class="mascot-panel" role="dialog" aria-label="HRToolsHub page guide"><h3>Page guide</h3>
+<p class="note">Answers come only from this page. If the answer is not here, the guide will say so.</p>
+<div class="ans" id="mascot-ans">Ask a question about this page, or tap a suggestion.</div>
+<input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question">
+<p style="margin-top:14px"><button class="btn btn-primary" type="button" id="mascot-go" style="min-height:44px">Ask</button></p>
+<div><button class="chip-btn" type="button">How much employer payroll tax is there on a $50,000 salary in Texas?</button><button class="chip-btn" type="button">Do employers match the 0.9 percent Additional Medicare Tax?</button><button class="chip-btn" type="button">How much FUTA tax does an employer pay per employee?</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.'))}else{prompt('Copy this link:',location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the direct answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel');
+document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>panel.classList.toggle('open')));
+function askMascot(q){const box=document.getElementById('mascot-ans');const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many']);const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2&&!stop.has(w));let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(f.q.toLowerCase().replace(/,/g,'').includes(w))s+=2;if(f.a.toLowerCase().replace(/,/g,'').includes(w))s+=1});if(s>score){score=s;best=f}});box.textContent=(best&&score>=4)?best.a:"I do not know that from this page. Please check the FAQ section below."}
+document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+const PAGES=[['Employer Payroll Tax Calculator','#calculator','This page'],['Employer payroll taxes percentage','#employer-payroll-taxes-percentage','Table'],['How to calculate employer payroll taxes','#how-to-calculate-employer-payroll-taxes','Guide'],['Employer tax calculator Texas','#employer-tax-calculator-texas','Guide'],['More employer payroll tax questions','#more-employer-payroll-tax-questions','Questions'],['Frequently asked questions','#faq','Questions'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['Payroll Register','../payroll-register/','Guide'],['Salary to Hourly Calculator','../salary-to-hourly-calculator/','Tool'],['Unemployment Calculator','../unemployment-calculator/','Tool'],['HRToolsHub Home','../','Home']];
+const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
+function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
+sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
+document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try payroll, FUTA or questions.')});
+
+const fmt=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+let taxYear=2027;const SSBASE={2027:192300,2026:184500};
+function clearResults(msg){const err=document.getElementById('t-error');err.textContent=msg;err.hidden=false;
+['t-tax','t-ss','t-med','t-futa','t-suta','t-all','t-total','t-effective','hero-tax','hero-total'].forEach(id=>document.getElementById(id).textContent='n/a');
+document.getElementById('t-summary').textContent='Fix the inputs above to see your result.';
+document.getElementById('t-chart').innerHTML=''}
+function num(id){const v=document.getElementById(id).value.trim();return v===''?null:parseFloat(v)}
+function toolCalc(){
+const wages=num('t-wages'),count=num('t-count'),sutaRate=num('t-suta-rate'),sutaBase=num('t-suta-base');
+const errors=[];
+const badWages=!(wages>0&&wages<=10000000),badCount=!(Number.isInteger(count)&&count>=1&&count<=100000),badRate=!(sutaRate>=0&&sutaRate<=20),badBase=!(sutaBase>=0&&sutaBase<=1000000);
+if(badWages)errors.push('Annual wages per employee must be more than $0 and no more than $10,000,000.');
+if(badCount)errors.push('Number of employees must be a whole number from 1 to 100,000.');
+if(badRate)errors.push('State unemployment tax rate must be between 0 and 20 percent. Enter the rate from your state notice.');
+if(badBase)errors.push('State unemployment wage base must be $0 or more.');
+[['t-wages',badWages],['t-count',badCount],['t-suta-rate',badRate],['t-suta-base',badBase]].forEach(([id,bad])=>{const el=document.getElementById(id);if(bad)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')});
+if(errors.length){clearResults(errors.join(' '));return}
+const err=document.getElementById('t-error');err.textContent='';err.hidden=true;
+const ss=Math.min(wages,SSBASE[taxYear])*0.062;
+const med=wages*0.0145;
+const futa=Math.min(wages,7000)*0.006;
+const suta=Math.min(wages,sutaBase)*sutaRate/100;
+const per=ss+med+futa+suta,all=per*count,total=(wages+per)*count,eff=per/wages*100;
+document.getElementById('t-tax').textContent=fmt(per);
+document.getElementById('hero-tax').textContent=fmt(per);
+document.getElementById('hero-total').textContent=fmt(wages+per);
+document.getElementById('t-ss').textContent=fmt(ss);
+document.getElementById('t-med').textContent=fmt(med);
+document.getElementById('t-futa').textContent=fmt(futa);
+document.getElementById('t-suta').textContent=fmt(suta);
+document.getElementById('t-all').textContent=fmt(all);
+document.getElementById('t-total').textContent=fmt(total);
+document.getElementById('t-effective').textContent=eff.toFixed(2)+'%';
+document.getElementById('t-summary').textContent='on '+fmt(wages)+' of wages for '+count+(count===1?' employee':' employees')+', '+taxYear+' rates, Social Security wage base '+fmt(SSBASE[taxYear]);
+const data=[['Social Security',ss],['Medicare',med],['FUTA',futa],['State unemployment',suta]];const mx=Math.max(...data.map(d=>d[1]),1);
+document.getElementById('t-chart').innerHTML=data.map(d=>'<div class="bar-row"><span>'+d[0]+'</span><span class="bar"><i style="width:'+Math.round(d[1]/mx*100)+'%"></i></span><strong>'+fmt(d[1])+'</strong></div>').join('')}
+document.querySelectorAll('[data-year]').forEach(b=>b.addEventListener('click',()=>{taxYear=parseInt(b.dataset.year,10);document.querySelectorAll('[data-year]').forEach(x=>{const on=x===b;x.classList.toggle('active',on);x.setAttribute('aria-pressed',on?'true':'false')});toolCalc()}));
+['t-wages','t-count','t-suta-rate','t-suta-base'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(b=>b.classList.remove('active'));toolCalc()}));
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.preset.split(',');document.getElementById('t-wages').value=v[0];document.getElementById('t-count').value=v[1];document.getElementById('t-suta-rate').value=v[2];document.getElementById('t-suta-base').value=v[3];document.querySelectorAll('[data-preset]').forEach(x=>x.classList.toggle('active',x===b));toolCalc()}));
+toolCalc();
+</script>
+
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
+</script>
+</body></html>
