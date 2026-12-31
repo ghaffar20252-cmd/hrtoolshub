@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1958 >>
+stream
+BT /F1 20 Tf 56 760 Td (HR Benefits: One Worked Example \(2027\)) Tj ET
+BT /F1 11 Tf 56 728 Td (HRToolsHub - hrtoolshub.com/hr-benefits/) Tj ET
+BT /F1 11 Tf 56 709 Td () Tj ET
+BT /F1 11 Tf 56 690 Td (Example: $60,000 salary with employer benefits) Tj ET
+BT /F1 11 Tf 56 671 Td () Tj ET
+BT /F1 13 Tf 56 652 Td (Step 1: Retirement contribution) Tj ET
+BT /F1 11 Tf 56 633 Td (  $60,000 x 4 percent = $2,400 per year) Tj ET
+BT /F1 11 Tf 56 614 Td () Tj ET
+BT /F1 13 Tf 56 595 Td (Step 2: Benefits total \(employer cost\)) Tj ET
+BT /F1 11 Tf 56 576 Td (  Health insurance employer cost   $7,200) Tj ET
+BT /F1 11 Tf 56 557 Td (  Retirement contribution          $2,400) Tj ET
+BT /F1 11 Tf 56 538 Td (  Other employer-paid benefits     $1,200) Tj ET
+BT /F1 11 Tf 56 519 Td (  Benefits total                   $10,800) Tj ET
+BT /F1 11 Tf 56 500 Td () Tj ET
+BT /F1 13 Tf 56 481 Td (Step 3: Total compensation) Tj ET
+BT /F1 11 Tf 56 462 Td (  $60,000 salary + $10,800 benefits = $70,800) Tj ET
+BT /F1 11 Tf 56 443 Td () Tj ET
+BT /F1 13 Tf 56 424 Td (Step 4: Benefits share) Tj ET
+BT /F1 11 Tf 56 405 Td (  $10,800 / $70,800 = 15.25 percent of total compensation) Tj ET
+BT /F1 11 Tf 56 386 Td (  $10,800 / $60,000 = 18.00 percent of salary) Tj ET
+BT /F1 11 Tf 56 367 Td () Tj ET
+BT /F1 13 Tf 56 348 Td (Paid time off value \(already inside salary, do not add twice\):) Tj ET
+BT /F1 11 Tf 56 329 Td (  $60,000 / 260 x 15 days = $3,461.54) Tj ET
+BT /F1 11 Tf 56 310 Td () Tj ET
+BT /F1 13 Tf 56 291 Td (Benchmark: Bureau of Labor Statistics, Employer Costs for) Tj ET
+BT /F1 11 Tf 56 272 Td (Employee Compensation, June 2026 \(released 9 September 2026\):) Tj ET
+BT /F1 11 Tf 56 253 Td (private industry benefits averaged $14.07 per hour worked,) Tj ET
+BT /F1 11 Tf 56 234 Td (30.0 percent of $46.89 total compensation. Checked 31 Dec 2026.) Tj ET
+BT /F1 11 Tf 56 215 Td () Tj ET
+BT /F1 11 Tf 56 196 Td (General information only, not legal, tax or benefits advice.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002250 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2320
+%%EOF

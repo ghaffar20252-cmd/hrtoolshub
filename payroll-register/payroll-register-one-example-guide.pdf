@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2698 >>
+stream
+BT /F2 16 Tf 30 540 Td (Payroll Register: One Worked Example \(2027\)) Tj ET
+BT /F1 10 Tf 30 516 Td (HRToolsHub free one example guide. Pay period 4 to 17 January 2027, pay date 22 January 2027.) Tj ET
+BT /F2 9 Tf 30 486 Td (Employee      Reg/OT hrs  Rate     Gross     Federal   State    FICA      Other     Net       YTD gross) Tj ET
+BT /F1 9 Tf 30 471 Td (Ava Chen      80 / 5      $25.00   $2,187.50 $210.00   $60.00   $167.34   $75.00    $1,675.16 $43,387.50) Tj ET
+BT /F1 9 Tf 30 456 Td (Ben Ortiz     80 / 0      $20.00   $1,600.00 $150.00   $45.00   $122.40   $50.00    $1,232.60 $34,400.00) Tj ET
+BT /F1 9 Tf 30 441 Td (Cara Mills    64 / 4      $30.00   $2,100.00 $260.00   $80.00   $160.65   $120.00   $1,479.35 $41,000.00) Tj ET
+BT /F2 9 Tf 30 426 Td (TOTALS        224 / 9              $5,887.50 $620.00   $185.00  $450.39   $245.00   $4,387.11 $118,787.50) Tj ET
+BT /F2 12 Tf 30 396 Td (How each row works) Tj ET
+BT /F1 10 Tf 30 377 Td (Gross pay = regular hours x rate + overtime hours x rate x 1.5.) Tj ET
+BT /F1 10 Tf 30 362 Td (Ava Chen: 80 x $25 = $2,000.00, plus 5 x $37.50 = $187.50, gross $2,187.50.) Tj ET
+BT /F1 10 Tf 30 347 Td (FICA = gross pay x 7.65 percent \(6.2 percent Social Security + 1.45 percent Medicare\).) Tj ET
+BT /F1 10 Tf 30 332 Td (Ava Chen FICA: $2,187.50 x 0.0765 = $167.34 when rounded.) Tj ET
+BT /F1 10 Tf 30 317 Td (Net pay = gross - federal tax - state tax - FICA - other deductions.) Tj ET
+BT /F1 10 Tf 30 302 Td (Ava Chen net: $2,187.50 - $210.00 - $60.00 - $167.34 - $75.00 = $1,675.16.) Tj ET
+BT /F1 10 Tf 30 287 Td (Year to date gross = prior year to date gross + this gross. Ava: $41,200.00 + $2,187.50 = $43,387.50.) Tj ET
+BT /F2 12 Tf 30 257 Td (Totals cross check) Tj ET
+BT /F1 10 Tf 30 238 Td ($5,887.50 gross - $620.00 federal - $185.00 state - $450.39 FICA - $245.00 other = $4,387.11 net.) Tj ET
+BT /F1 10 Tf 30 223 Td (If gross minus withholdings does not equal net, find the row before payday.) Tj ET
+BT /F2 12 Tf 30 193 Td (Keep the record) Tj ET
+BT /F1 10 Tf 30 174 Td (Internal Revenue Service guidance: keep employment tax records at least 4 years after the tax) Tj ET
+BT /F1 10 Tf 30 159 Td (becomes due or is paid, whichever is later. Fair Labor Standards Act payroll records: at least) Tj ET
+BT /F1 10 Tf 30 144 Td (3 years, time cards behind them at least 2 years. Keeping 4 years covers both federal rules.) Tj ET
+BT /F1 10 Tf 30 129 Td (Checked 31 December 2026. Income tax figures here are entered example amounts; real withholding) Tj ET
+BT /F1 10 Tf 30 114 Td (depends on each employee Form W-4 and current withholding tables.) Tj ET
+BT /F2 10 Tf 30 84 Td (Build your own register at hrtoolshub.com/payroll-register/) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003001 00000 n 
+0000003069 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3142
+%%EOF

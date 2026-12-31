@@ -1,0 +1,552 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Time Is Second Shift? 2027 Hours: 3pm to 11pm</title><meta name="description" content="Second shift usually runs 3pm to 11pm or 4pm to midnight. Compare 1st, 2nd and 3rd shift hours, pay, sleep and family time in 2027.">
+<link rel="canonical" href="https://hrtoolshub.com/what-time-is-second-shift/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--ice:#f4f8ff;--green:#10b981;--amber:#f59e0b;--coral:#f97316;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(32px,4vw,46px)}
+h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:20px;font-weight:700}
+p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.25)}
+.btn-glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-soft{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+/* sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:70;background:rgba(255,253,249,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:'Plus Jakarta Sans';font-weight:800;font-size:12px;text-align:center;line-height:1.15;margin-bottom:10px}
+.side-logo svg{width:36px;height:26px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a,.side-nav button{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700;border:0;background:transparent;width:100%}
+.side-nav a:hover,.side-nav button:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted)}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.greet em{font-style:italic;color:var(--blue)}
+.greeting-sub{margin:8px 0 0;color:#68758a;font-size:17px}
+.top-tools{display:flex;align-items:center;gap:14px;flex:0 1 560px;justify-content:flex-end}
+.top-search{position:relative;flex:1 1 auto;min-width:0;max-width:440px}
+.search{display:flex;width:100%;min-width:0;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 18px 45px rgba(11,42,91,.14);padding:8px;display:none;z-index:20}
+.suggestions.open{display:block}
+.suggestions a{display:flex;justify-content:space-between;gap:16px;padding:11px 13px;border-radius:12px;color:var(--navy);font-weight:600}
+.suggestions a:hover{background:var(--ice);text-decoration:none}.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+/* hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:600px;overflow:hidden;border-radius:34% 66% 30% 70% / 13% 18% 15% 17%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.9) 0%,rgba(11,42,91,.62) 46%,rgba(11,42,91,.06) 80%)}
+.featured-copy{position:relative;z-index:2;max-width:640px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy .eyebrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(50px,5.6vw,80px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px;letter-spacing:-.02em}
+.answer{font-size:18px;line-height:1.6;color:#eaf2ff;max-width:560px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:38px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.hero-side{display:grid;gap:24px;align-content:stretch}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 24% 28% 22% 26%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.2);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(11,42,91,.75))}
+.sun{position:absolute;z-index:2;right:72px;top:44px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:36px;right:36px;bottom:34px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.04em;color:#dbeafe;text-transform:uppercase;font-size:12px}
+.pay-widget-copy strong{display:block;font-family:'Plus Jakarta Sans';font-size:52px;line-height:1.05;letter-spacing:-.04em;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.pay-widget-copy .per{font-size:17px;color:#dbeafe}
+.pay-widget-copy .chip{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}
+.next-head h3{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover;flex:0 0 auto}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.next-card .btn{margin-top:18px;width:100%}
+/* stats + shortcuts */
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #efe7d8}.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:'Plus Jakarta Sans';font-size:30px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:12px 12px 28px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.9);transition:transform .18s}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin:0 auto 12px}
+/* sections */
+.section{padding:72px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:30px}
+.section-head p{max-width:640px;margin-top:12px;font-size:17px}
+.banner{width:100%;height:230px;object-fit:cover;border-radius:30px;box-shadow:0 0 0 8px rgba(255,255,255,.6),16px 18px 40px rgba(112,91,65,.18);margin-bottom:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:12px 12px 30px rgba(174,156,128,.15),-8px -8px 22px rgba(255,255,255,.88);min-width:0}
+.card>img{width:100%;height:168px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.card h3{margin-bottom:8px}.card p{font-size:15px;margin:0}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .card{padding:20px;grid-column:span 2}.bento .featured,.bento .wide{grid-column:span 3;background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.tag{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+/* calculator */
+.calc-shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.calc-card{background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.calc-form{padding:34px}.calc-form h3{font-size:26px;margin-bottom:8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.presets button{border:1px solid #dbeafe;background:var(--ice);color:var(--navy);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px}
+.presets button:hover,.presets button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.field{margin-top:20px}.field label{display:block;color:var(--navy);font-weight:700;font-size:14px;margin-bottom:8px}
+.input-wrap{display:flex;align-items:center;border:1px solid #d8cfbd;border-radius:14px;background:#fff;overflow:hidden}
+.input-wrap span{padding-left:16px;color:var(--muted);font-weight:700}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+.fineprint{font-size:13px;color:var(--muted);margin-top:16px}
+.results{background:linear-gradient(155deg,var(--navy),var(--blue) 62%,#0284c7);color:#dbeafe;padding:34px;display:flex;flex-direction:column}
+.results .label{font-size:14px;font-weight:700;color:#bfdbfe}
+.net{font-family:'Plus Jakarta Sans';font-size:clamp(44px,5vw,60px);line-height:1;color:#fff;font-weight:800;letter-spacing:-.04em;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.breakdown{margin-top:20px}
+.breakdown div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.breakdown strong{color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.bar-row{display:grid;grid-template-columns:92px 1fr 84px;gap:12px;align-items:center;margin:10px 0;font-size:13px}
+.bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
+.bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #f0e9db;font-size:15px;font-variant-numeric:tabular-nums}
+th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:14px}
+tr.hl td{background:#eff6ff;color:var(--navy)}
+td strong{color:var(--blue)}
+.note{font-size:14px;color:var(--muted)}
+/* two col prose */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
+/* quote + panel */
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.95),rgba(255,253,249,.6) 58%,rgba(255,253,249,.05))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy .big{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;color:var(--navy);margin:18px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.map-panel h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:24px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+.mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
+.mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
+.faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 22px;box-shadow:8px 8px 22px rgba(174,156,128,.12)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"-"}
+.faq details p{padding:0 0 20px;margin:0}
+/* footer */
+footer{background:var(--navy);color:#bfdbfe;padding:44px 0 0;margin-top:72px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px}
+footer .logo{color:#fff;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:800}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#dbeafe}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* ask guide */
+.mascot-btn{position:fixed;right:20px;bottom:20px;z-index:65;height:58px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;border:3px solid #fff;box-shadow:0 14px 32px rgba(11,42,91,.3);font-weight:800}
+.mascot-panel{position:fixed;right:20px;bottom:90px;z-index:65;width:min(370px,calc(100vw - 40px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:26px;box-shadow:0 24px 55px rgba(11,42,91,.25);padding:22px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+.mascot-panel .ans{background:var(--ice);border-radius:14px;padding:13px 15px;margin:14px 0;min-height:54px;font-size:15px}
+.mascot-panel input{width:100%;padding:12px 14px;border:1px solid #d8cfbd;border-radius:12px;color:var(--navy);background:#fff}
+.chip-btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border:1px solid #dbeafe;border-radius:999px;background:#fff;cursor:pointer;font-size:13px;color:var(--navy);font-weight:600}
+.mobile-nav{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+ body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
+ .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
+ .featured-blob{min-height:560px;border-radius:34px}.featured-copy{padding:42px 28px 118px}.featured-copy h1{font-size:50px}.answer{font-size:17px}.thumb-row{left:28px;bottom:26px}
+ .hero-side{grid-template-columns:1fr}.pay-widget{min-height:310px;border-radius:38px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid #efe7d8}
+ .shortcuts{grid-template-columns:repeat(2,1fr)}.section{padding:52px 0 4px}.section-head{display:block}
+ .calc-card{grid-template-columns:1fr}.calc-form,.results{padding:26px}
+ .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
+ .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
+ .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+ .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+}
+@media print{.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.toolbar,.top-tools,.shortcuts{display:none}body{padding:0;background:#fff}}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+
+.select-wrap select{width:100%;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "What Time Is Second Shift? 2027 Hours: 3pm to 11pm", "description": "Second shift usually runs 3pm to 11pm or 4pm to midnight. Compare 1st, 2nd and 3rd shift hours, pay, sleep and family time in 2027.", "url": "https://hrtoolshub.com/what-time-is-second-shift/", "inLanguage": "en-US", "dateModified": "2026-12-31"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "What Time Is Second Shift", "item": "https://hrtoolshub.com/what-time-is-second-shift/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What time is second shift?", "acceptedAnswer": {"@type": "Answer", "text": "Second shift usually runs from 3:00pm to 11:00pm, or from 4:00pm to midnight. Some employers use 2:00pm to 10:00pm, and retail or hospitality shifts can run 5:00pm to 1:00am. There is no single legal start time, so the posted schedule for your job is the time that counts."}}, {"@type": "Question", "name": "What time does second shift start and end?", "acceptedAnswer": {"@type": "Answer", "text": "A classic second shift starts at 3:00pm and ends at 11:00pm. If the start moves to 4:00pm, an 8 hour shift ends at midnight. Add any unpaid meal break to the clock time: 8 paid hours from 3:00pm with a 30 minute unpaid break finishes at 11:30pm."}}, {"@type": "Question", "name": "Is second shift the same as swing shift?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, in most workplaces second shift, swing shift, evening shift and afternoon shift name the same block between the day shift and the night shift. In a few workplaces swing can mean a rotating slot that moves between shifts, so check whether the job is fixed evenings or a rotation."}}, {"@type": "Question", "name": "What are 1st, 2nd and 3rd shift hours?", "acceptedAnswer": {"@type": "Answer", "text": "On a common 8 hour pattern, 1st shift is about 7:00am to 3:00pm, 2nd shift is about 3:00pm to 11:00pm and 3rd shift is about 11:00pm to 7:00am. Employers shift these blocks by an hour or two, so treat the pattern as a guide and read the exact posted times."}}, {"@type": "Question", "name": "Is 2pm to 10pm second shift?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. A 2:00pm to 10:00pm shift is an early second shift, also called swing shift or evening shift, and it is common in manufacturing and labs. It ends earlier than the classic 3:00pm to 11:00pm block, which can leave more of the late evening free."}}, {"@type": "Question", "name": "Is 5pm to 1am second shift?", "acceptedAnswer": {"@type": "Answer", "text": "It can be. A 5:00pm to 1:00am shift is a late second shift in retail, restaurants and hospitality, where closing work runs past midnight. Some employers would call those night hours instead, so the label matters less than the exact start, finish and pay in the job offer."}}, {"@type": "Question", "name": "What is second shift in a hospital?", "acceptedAnswer": {"@type": "Answer", "text": "In hospitals on 8 hour schedules, second shift is commonly 3:00pm to 11:00pm, between the day shift and the overnight shift. Many hospitals use 12 hour day and night shifts instead, such as 7:00am to 7:00pm and 7:00pm to 7:00am, in which case there is no separate second shift."}}, {"@type": "Question", "name": "Does second shift pay more?", "acceptedAnswer": {"@type": "Answer", "text": "Often, but not always. Extra pay for evening hours is called a shift differential, and federal law does not require it. The United States Department of Labor treats extra pay for night work as a matter of agreement between employer and employee, so check the offer letter or pay policy."}}, {"@type": "Question", "name": "How much is a second shift differential?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the employer. For federal wage employees, the Office of Personnel Management rule pays 7.5 percent more when most hours fall between 3:00pm and midnight. Schneider lists $1.25 per hour more for second shift during the week as one employer example. Use 5 to 10 percent only as a planning range until your employer states a figure."}}, {"@type": "Question", "name": "Is second shift better than third shift?", "acceptedAnswer": {"@type": "Answer", "text": "Second shift usually lets you sleep at night, but it takes your evenings. Third shift frees the afternoon and evening, but moves sleep into daylight. Second shift suits many people who want a normal night of sleep, while third shift can suit people who need daytime hours free and can protect daytime sleep."}}, {"@type": "Question", "name": "Which shift is healthiest?", "acceptedAnswer": {"@type": "Answer", "text": "A regular daytime schedule is usually easiest on sleep, because it matches daylight activity and night sleep. Evening shift still allows night sleep, but late finishes can push bedtime later. Night and rotating shifts carry the highest sleep problems in federal health studies, so regularity matters as much as the shift name."}}, {"@type": "Question", "name": "What is the worst shift to work?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single worst shift for everyone. Many people find rotating shifts hardest because sleep times keep moving, and overnight work is hardest on sleep. For parents, second shift can feel worst because it removes weekday evenings, even though sleep stays at night. Judge it against your sleep, family and travel."}}, {"@type": "Question", "name": "How do you sleep on second shift?", "acceptedAnswer": {"@type": "Answer", "text": "Keep one bedtime and wake time, even on days off. After an 11:00pm finish, a wind down hour and bed around 1:00am can still give 8 hours of sleep before a 9:00am wake up. Dim lights late, eat the main meal before the shift if late meals keep you awake, and protect the morning from appointments."}}, {"@type": "Question", "name": "Can second shift be part time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Second shift describes the time of day, not the number of hours. A part time second shift might run 4:00pm to 8:00pm on weekdays or cover weekend evenings. Ask how many days a week, whether breaks are paid, and whether the differential applies to part time hours."}}, {"@type": "Question", "name": "What should you ask before taking a second shift job?", "acceptedAnswer": {"@type": "Answer", "text": "Ask for the exact start and finish times, paid hours versus time on site, meal break length and whether it is paid, days per week, weekend rotation, the differential amount and when it applies, overtime rules, and how you will travel home after a late finish. Get the answers in writing."}}]}]}</script>
+<script type="application/json" id="faq-data">[{"q": "What time is second shift?", "a": "Second shift usually runs from 3:00pm to 11:00pm, or from 4:00pm to midnight. Some employers use 2:00pm to 10:00pm, and retail or hospitality shifts can run 5:00pm to 1:00am. There is no single legal start time, so the posted schedule for your job is the time that counts."}, {"q": "What time does second shift start and end?", "a": "A classic second shift starts at 3:00pm and ends at 11:00pm. If the start moves to 4:00pm, an 8 hour shift ends at midnight. Add any unpaid meal break to the clock time: 8 paid hours from 3:00pm with a 30 minute unpaid break finishes at 11:30pm."}, {"q": "Is second shift the same as swing shift?", "a": "Yes, in most workplaces second shift, swing shift, evening shift and afternoon shift name the same block between the day shift and the night shift. In a few workplaces swing can mean a rotating slot that moves between shifts, so check whether the job is fixed evenings or a rotation."}, {"q": "What are 1st, 2nd and 3rd shift hours?", "a": "On a common 8 hour pattern, 1st shift is about 7:00am to 3:00pm, 2nd shift is about 3:00pm to 11:00pm and 3rd shift is about 11:00pm to 7:00am. Employers shift these blocks by an hour or two, so treat the pattern as a guide and read the exact posted times."}, {"q": "Is 2pm to 10pm second shift?", "a": "Yes. A 2:00pm to 10:00pm shift is an early second shift, also called swing shift or evening shift, and it is common in manufacturing and labs. It ends earlier than the classic 3:00pm to 11:00pm block, which can leave more of the late evening free."}, {"q": "Is 5pm to 1am second shift?", "a": "It can be. A 5:00pm to 1:00am shift is a late second shift in retail, restaurants and hospitality, where closing work runs past midnight. Some employers would call those night hours instead, so the label matters less than the exact start, finish and pay in the job offer."}, {"q": "What is second shift in a hospital?", "a": "In hospitals on 8 hour schedules, second shift is commonly 3:00pm to 11:00pm, between the day shift and the overnight shift. Many hospitals use 12 hour day and night shifts instead, such as 7:00am to 7:00pm and 7:00pm to 7:00am, in which case there is no separate second shift."}, {"q": "Does second shift pay more?", "a": "Often, but not always. Extra pay for evening hours is called a shift differential, and federal law does not require it. The United States Department of Labor treats extra pay for night work as a matter of agreement between employer and employee, so check the offer letter or pay policy."}, {"q": "How much is a second shift differential?", "a": "It depends on the employer. For federal wage employees, the Office of Personnel Management rule pays 7.5 percent more when most hours fall between 3:00pm and midnight. Schneider lists $1.25 per hour more for second shift during the week as one employer example. Use 5 to 10 percent only as a planning range until your employer states a figure."}, {"q": "Is second shift better than third shift?", "a": "Second shift usually lets you sleep at night, but it takes your evenings. Third shift frees the afternoon and evening, but moves sleep into daylight. Second shift suits many people who want a normal night of sleep, while third shift can suit people who need daytime hours free and can protect daytime sleep."}, {"q": "Which shift is healthiest?", "a": "A regular daytime schedule is usually easiest on sleep, because it matches daylight activity and night sleep. Evening shift still allows night sleep, but late finishes can push bedtime later. Night and rotating shifts carry the highest sleep problems in federal health studies, so regularity matters as much as the shift name."}, {"q": "What is the worst shift to work?", "a": "There is no single worst shift for everyone. Many people find rotating shifts hardest because sleep times keep moving, and overnight work is hardest on sleep. For parents, second shift can feel worst because it removes weekday evenings, even though sleep stays at night. Judge it against your sleep, family and travel."}, {"q": "How do you sleep on second shift?", "a": "Keep one bedtime and wake time, even on days off. After an 11:00pm finish, a wind down hour and bed around 1:00am can still give 8 hours of sleep before a 9:00am wake up. Dim lights late, eat the main meal before the shift if late meals keep you awake, and protect the morning from appointments."}, {"q": "Can second shift be part time?", "a": "Yes. Second shift describes the time of day, not the number of hours. A part time second shift might run 4:00pm to 8:00pm on weekdays or cover weekend evenings. Ask how many days a week, whether breaks are paid, and whether the differential applies to part time hours."}, {"q": "What should you ask before taking a second shift job?", "a": "Ask for the exact start and finish times, paid hours versus time on site, meal break length and whether it is paid, days per week, weekend rotation, the differential amount and when it applies, overtime rules, and how you will travel home after a late finish. Get the answers in writing."}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HRToolsHub","url":"https://hrtoolshub.com/"}</script></head><body>
+<aside class="sidebar" aria-label="Site">
+<a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub<br>Hub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator" aria-current="page"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/></svg>Hours</a>
+</nav>
+<nav class="side-nav side-bottom"><button type="button" data-ask><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>Ask</button></nav>
+</aside>
+
+<main id="main"><div class="wrap">
+<div class="dashboard-top">
+<div class="greeting">
+<p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../pay-and-salary/">Pay &amp; Salary</a> &rsaquo; What Time Is Second Shift</p>
+<p class="greet">Hello, <em>evening shift checker</em></p>
+<p class="greeting-sub">Find the usual second shift times, then work out your finish time and weekly pay.</p>
+</div>
+<div class="top-tools">
+<div class="top-search"><form class="search" id="site-search" role="search">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="search-input" type="search" placeholder="Search pay tools and guides" aria-label="Search pay tools and guides" autocomplete="off">
+<button type="submit">Search</button></form>
+<div class="suggestions" id="suggestions" aria-label="Search suggestions"></div></div>
+<img class="avatar" src="../assets/hr-team-2.jpg" alt="HR team member" width="56" height="56">
+</div></div>
+
+<div class="hero-bento">
+<div class="featured-blob">
+<img src="../assets/hr-team-3.jpg" alt="Team member checking an evening shift schedule" width="1200" height="800">
+<div class="featured-copy">
+<span class="eyebrow"><i></i>Shift hours guide 2027</span>
+<h1>What Time Is Second Shift</h1>
+<p class="answer">Second shift usually runs from 3:00pm to 11:00pm, or from 4:00pm to midnight, in 2027 schedules. Some employers run it from 2:00pm to 10:00pm in manufacturing and labs, or from 5:00pm to 1:00am in retail and hospitality. It is also called swing shift or evening shift, and your employer sets the exact start and finish times.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Figures checked 31 December 2026</p>
+<p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
+<div class="hero-actions"><a class="btn btn-primary" href="#calculator">Work out your finish time</a><a class="btn btn-glass" href="what-time-is-second-shift-one-example-guide.pdf" download>Free PDF example</a></div>
+</div>
+<div class="thumb-row"><img src="../assets/hr-team-1.jpg" alt="People at work" width="58" height="58"><img src="../assets/hr-team-2.jpg" alt="HR team at work" width="58" height="58"><img src="../assets/hr-team-4.jpg" alt="People reviewing shift times" width="58" height="58"><span>3:00pm to 11:00pm is the classic block</span></div>
+</div>
+<div class="hero-side">
+<div class="pay-widget">
+<img src="../assets/hr-team-4.jpg" alt="" width="800" height="600">
+<div class="sun" aria-hidden="true"></div>
+<div class="pay-widget-copy"><small>Your shift ends</small>
+<strong id="hero-end">11:30pm</strong>
+<span class="per">weekly pay <span id="hero-pay">$880.00</span> with your inputs</span><br>
+<span class="chip">Updates as you type</span></div>
+</div>
+<div class="next-card">
+<div class="next-head"><h3>Take it with you</h3><span class="tag" style="margin:0">Free PDF</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="People checking a shift example" width="76" height="76">
+<div><strong>One worked example, one page</strong><span>A 3:00pm start with 8 paid hours and a 30 minute unpaid break.</span></div></div>
+<a class="btn btn-primary" href="what-time-is-second-shift-one-example-guide.pdf" download>Download the free PDF</a>
+</div>
+</div>
+</div>
+
+<div class="stats" aria-label="Key second shift figures">
+<div class="stat"><strong>3pm to 11pm</strong><span>the classic second shift block</span></div>
+<div class="stat"><strong>4pm to midnight</strong><span>the other common 8 hour version</span></div>
+<div class="stat"><strong>2pm to midnight</strong><span>evening window used by the Bureau of Labor Statistics</span></div>
+<div class="stat"><strong>7.5%</strong><span>federal wage rule when most hours fall 3pm to midnight</span></div>
+</div>
+
+<nav class="shortcuts" aria-label="Contents">
+<a class="shortcut" href="#calculator"><img src="../assets/hr-team-1.jpg" alt="Shift end time calculator" loading="lazy">Calculator</a>
+<a class="shortcut" href="#shift-table"><img src="../assets/hr-team-2.jpg" alt="Shift comparison table" loading="lazy">Shift table</a>
+<a class="shortcut" href="#more-shift-questions"><img src="../assets/hr-team-3.jpg" alt="More shift questions" loading="lazy">More questions</a>
+<a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Questions" loading="lazy">Questions</a>
+</nav>
+
+<section class="section" id="calculator">
+<div class="section-head"><div><span class="eyebrow"><i></i>Free tool</span>
+<h2 style="margin-top:14px">Second shift end time calculator: start, length and break</h2>
+<p>Enter your start time, paid shift length and unpaid break. The calculator adds the break to the clock, then works out paid hours per week and weekly pay with an optional differential percent.</p></div>
+<a class="btn btn-soft" href="what-time-is-second-shift-one-example-guide.pdf" download>Free PDF example</a></div>
+<div class="calc-shell" style="grid-template-columns:1fr">
+<div class="calc-card">
+<div class="calc-form"><h3>Your second shift</h3>
+<p class="note">Formulas: finish time = start time + paid hours + unpaid break. Weekly paid hours = paid hours per shift x days per week. Weekly pay = weekly paid hours x hourly pay x (1 + differential percent / 100).</p>
+<div class="presets" aria-label="Examples">
+<button type="button" data-preset="15:00,8,30,5,20,10">3pm start, 8 paid hours</button>
+<button type="button" data-preset="14:00,7.5,30,5,20,10">2pm to 10pm</button>
+<button type="button" data-preset="16:00,7.5,30,5,20,10">4pm to midnight</button>
+<button type="button" data-preset="17:00,7.5,30,5,20,10">5pm to 1am</button>
+</div>
+<div class="field"><label for="t-start">Shift start time</label><div class="input-wrap"><input id="t-start" type="time" value="15:00" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-length">Paid shift length (hours)</label><div class="input-wrap"><span>h</span><input id="t-length" type="number" value="8" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-break">Unpaid break (minutes)</label><div class="input-wrap"><span>min</span><input id="t-break" type="number" value="30" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-days">Days per week</label><div class="input-wrap"><span>days</span><input id="t-days" type="number" value="5" min="1" max="7" step="1" inputmode="numeric" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-pay">Hourly pay (USD, optional)</label><div class="input-wrap"><span>$</span><input id="t-pay" type="number" value="20" min="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-diff">Shift differential (percent, optional)</label><div class="input-wrap"><span>%</span><input id="t-diff" type="number" value="10" min="0" max="100" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<p class="fineprint" id="t-error" role="alert" hidden style="color:#b91c1c;font-weight:700"></p>
+<p class="fineprint">Paid hours are the hours you are paid for. If a job advert says 3:00pm to 11:00pm with a 30 minute unpaid meal break, paid hours are 7.5, not 8. The $20 pay and 10 percent differential above are example inputs you can change, not a promised rate.</p>
+</div>
+<div class="results" aria-live="polite"><span class="label">Your shift ends at</span>
+<div class="net" id="t-end">11:30pm</div>
+<span class="label" id="t-summary">3:00pm start, 8 paid hours plus a 30 minute unpaid break</span>
+<div class="breakdown">
+<div><span>Time on site per shift</span><strong id="t-onsite">8.5 hours</strong></div>
+<div><span>Paid hours per week</span><strong id="t-weekly-hours">40 hours</strong></div>
+<div><span>Effective hourly rate</span><strong id="t-rate">$22.00</strong></div>
+<div><span>Weekly pay before tax</span><strong id="t-weekly-pay">$880.00</strong></div>
+</div>
+<div id="t-chart" style="margin-top:18px" aria-label="Weekly pay breakdown chart"></div>
+<p class="fineprint" style="color:#bfdbfe">Chart compares weekly base pay with the extra differential pay from your inputs. Overtime, weekend premiums and tax are not included.</p>
+</div></div>
+</div>
+</section>
+
+<section class="section" id="shift-table">
+<div class="section-head"><div><span class="eyebrow"><i></i>Quick reference 2027</span>
+<h2 style="margin-top:14px">Second shift hours compared with 1st and 3rd shift</h2>
+<p>Three 8 hour blocks cover the full day in many factories, warehouses and hospitals. Employers move the blocks, and guides disagree on the exact label, so the table shows the common pattern and the disagreement.</p></div></div>
+<img class="banner" src="../assets/hr-team-4.jpg" alt="People reviewing a shift schedule together" loading="lazy">
+<div class="table-scroll"><table><thead><tr><th>Shift</th><th>Common hours</th><th>Also called</th><th>Where you see it</th></tr></thead><tbody>
+<tr><td>1st shift</td><td>7:00am to 3:00pm</td><td>Day shift, morning shift</td><td>Offices, factories, warehouses</td></tr>
+<tr class="hl"><td><strong>2nd shift</strong></td><td><strong>3:00pm to 11:00pm</strong></td><td>Swing shift, evening shift</td><td>Factories, hospitals, warehouses</td></tr>
+<tr><td>2nd shift variants</td><td>2:00pm to 10:00pm, 4:00pm to midnight, 5:00pm to 1:00am</td><td>Early or late swing shift</td><td>Manufacturing, labs, retail, hospitality</td></tr>
+<tr><td>3rd shift</td><td>11:00pm to 7:00am</td><td>Night shift, graveyard shift</td><td>Hospitals, security, 24 hour plants</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Guides do not all agree. Schneider and OnTheClock describe second shift as about 3:00pm to 11:00pm. Indeed lists 3:00pm to 11:00pm, 4:00pm to midnight and 5:00pm to 1:00am as common swing hours. One scheduling guide uses an 11:00am to 7:00pm standard model, which most other guides would call a late day shift. The Bureau of Labor Statistics counts a job as an evening shift when most hours fall between 2:00pm and midnight, checked 31 December 2026.</p>
+</section>
+
+<section class="section" id="second-shift-meaning">
+<div class="section-head"><div><span class="eyebrow"><i></i>Meaning and names</span>
+<h2 style="margin-top:14px">What second shift means: swing shift and evening shift</h2></div></div>
+<div class="split">
+<div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People comparing shift schedules" loading="lazy">
+<p>Second shift is the middle block of a three shift day. First shift covers the morning and early afternoon, second shift covers the afternoon and evening, and third shift covers the night. The name tells you the order, not a legal clock time, so two employers can both offer second shift and start an hour apart.</p>
+<h3>2nd shift hours in a hospital</h3>
+<p>Hospitals on 8 hour schedules commonly run second shift from 3:00pm to 11:00pm, covering evening admissions, medication rounds and family visiting time. Hospitals on 12 hour schedules usually have only day and night shifts, such as 7:00am to 7:00pm and 7:00pm to 7:00am, so a hospital job advert may never mention second shift at all.</p>
+<h3>Second shift in California and across the USA</h3>
+<p>The clock pattern is similar across the USA, including California: afternoon start, late evening finish. What changes by state is pay law, such as meal break and daily overtime rules, not the meaning of second shift. Check your state labor rules and your offer letter for break pay and overtime, because the shift name alone gives no extra pay.</p>
+<h4>What 2pm to 10pm is called</h4>
+<p>A 2:00pm to 10:00pm shift is called second shift, swing shift or evening shift. It is an early version of the classic block and is common where the day shift starts at 6:00am, so the evening crew takes over at 2:00pm.</p>
+<h3>3rd shift hours</h3>
+<p>Third shift is the overnight block, commonly 11:00pm to 7:00am, also called night shift or graveyard shift. It is a separate schedule with its own sleep and pay questions, covered in the comparison table above so you can see where second shift ends and third shift begins.</p>
+</div>
+<img class="side" src="../assets/hr-team-2.jpg" alt="HR team discussing evening shift times" loading="lazy">
+</div>
+</section>
+
+<section class="section" id="pay-and-sleep">
+<div class="inspiration">
+<div class="quote-panel"><img src="../assets/hr-team-5.jpg" alt="People at work in bright light" loading="lazy">
+<div class="quote-copy"><span class="eyebrow"><i></i>Sleep stays at night</span>
+<p class="big">&ldquo;Second shift takes the evening, not the night.&rdquo;</p>
+<p>That is the trade: mornings are free and sleep stays at night, but weekday evenings with family and friends are gone.</p></div></div>
+<div class="map-panel"><h3>Second shift pay, differential and sleep</h3>
+<p>Extra pay for evening hours is called a shift differential. Federal law does not require it, and the United States Department of Labor treats extra pay for night work as a matter of agreement. Where it is paid, it can be a flat amount or a percent. For federal wage employees, the Office of Personnel Management rule pays 7.5 percent more when most hours fall between 3:00pm and midnight. Schneider lists $1.25 per hour more for second shift during the week as one employer example. Treat 5 to 10 percent only as a planning range until an employer states a figure in writing.</p>
+<div class="map-dots" aria-hidden="true"><i class="ready"></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i class="ready"></i><i></i></div>
+<div class="mini-row"><span>Example base pay, $20 an hour for 40 hours</span><strong>$800 a week</strong></div>
+<div class="mini-row"><span>Example with a 10 percent differential</span><strong>$880 a week</strong></div>
+<div class="mini-row"><span>Extra from that differential</span><strong>$80 a week</strong></div>
+<div class="mini-row"><span>Evening workers taking 30 minutes or more to fall asleep</span><strong>43 percent</strong></div>
+<p class="note" style="margin-top:14px">The sleep figure is from a Centers for Disease Control and Prevention study of United States workers, where evening shift meant hours between 4:00pm and midnight. A late finish can push bedtime later, so keep one sleep time and protect the morning.</p>
+</div></div>
+</section>
+
+<section class="section" id="common-mistakes">
+<div class="section-head"><div><span class="eyebrow"><i></i>Watch out</span>
+<h2 style="margin-top:14px">Common mistakes</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Calculator and shift schedule paperwork" loading="lazy"><span class="tag">Paid hours</span><h3>Counting 3pm to 11pm as 8 paid hours</h3><p>If the meal break is unpaid, 3:00pm to 11:00pm with a 30 minute break is 7.5 paid hours. Five shifts pay 37.5 hours a week, not 40, so always ask whether the break is paid.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People reviewing a job offer" loading="lazy"><span class="tag">Differential</span><h3>Assuming second shift always pays more</h3><p>Some employers pay no differential at all. The shift name does not create extra pay, so check the amount, the hours it covers and whether it applies on weekends before you accept.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Team working late at desks" loading="lazy"><span class="tag">Rotation</span><h3>Missing that swing can mean rotating</h3><p>In most places swing shift means fixed evenings. In a few workplaces it means a slot that rotates between day, evening and night. Ask whether your hours stay fixed or move each week.</p></div>
+</div>
+</section>
+
+<section class="section" id="problems">
+<div class="section-head"><div><span class="eyebrow"><i></i>Real problems</span>
+<h2 style="margin-top:14px">Second shift problems people run into</h2>
+<p>Three problems come up again and again on evening hours. Plan for each one before the first week, not after it.</p></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Employee planning sleep after a late finish" loading="lazy"><span class="tag">Sleep drift</span><h3>Bedtime slides later every night</h3><p>An 11:00pm finish plus food, phone and television can push bedtime to 3:00am, then the morning disappears. Set a wind down time, keep the same wake time on days off, and move appointments to late morning.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Family planning time together" loading="lazy"><span class="tag">Family time</span><h3>Weekday evenings belong to work</h3><p>Dinner, homework, clubs and partner time all sit inside second shift hours. Families often move the main meal to before the shift and protect one shared day, so time together is planned instead of squeezed in.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Commuter travelling home late" loading="lazy"><span class="tag">Transport</span><h3>Getting home after 11pm</h3><p>Buses and trains thin out late, and a missed connection can add an hour. Check the last service home from the workplace, parking safety at night, and whether a lift share or taxi cost eats the differential.</p></div>
+</div>
+</section>
+
+<section class="section" id="more-shift-questions">
+<div class="section-head"><div><span class="eyebrow"><i></i>More questions</span>
+<h2 style="margin-top:14px">More second shift questions</h2>
+<p>Short answers on how second shift compares with the other shifts.</p></div></div>
+<img class="banner" src="../assets/hr-team-2.jpg" alt="HR team at work" loading="lazy">
+<div class="bento">
+<div class="card featured"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Checking shift times" loading="lazy"><span class="tag">All three shifts</span><h3>What time are 1st, 2nd and 3rd shift?</h3><p>About 7:00am to 3:00pm, 3:00pm to 11:00pm and 11:00pm to 7:00am on a common 8 hour pattern. Employers move each block by an hour or two, so the posted times decide.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Comparing evening and night work" loading="lazy"><span class="tag">2nd or 3rd</span><h3>Is 2nd shift or 3rd shift better?</h3><p>Second shift keeps sleep at night but removes evenings. Third shift frees evenings but moves sleep into daylight. Better depends on family hours, sleep and the differential each one pays.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Planning a four shift rota" loading="lazy"><span class="tag">Fourth shift</span><h3>What are 1st, 2nd, 3rd and 4th shift?</h3><p>First, second and third are the day, evening and night blocks. A fourth shift, where it exists, is usually a weekend or relief crew that covers days off, not a fourth block in the day.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Worker resting after a shift" loading="lazy"><span class="tag">Hardest</span><h3>What is the worst shift to work?</h3><p>Rotating shifts are hardest on sleep because times keep moving, and overnight work is hardest to sleep around. Second shift feels worst for people who need weekday evenings at home.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Morning light and regular sleep" loading="lazy"><span class="tag">Health</span><h3>What is the healthiest shift?</h3><p>A regular daytime schedule is usually easiest on sleep. Evening shift is next for many people because sleep stays at night, as long as bedtime does not drift later each day.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Evening crew starting work" loading="lazy"><span class="tag">Early swing</span><h3>What is a 2pm to 10pm shift called?</h3><p>Second shift, swing shift or evening shift. It is the early version of the classic block, common in manufacturing and labs where the day shift starts early.</p></div>
+<div class="card wide"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Choosing a shift that fits family life" loading="lazy"><span class="tag">Best fit</span><h3>Which shift is best to work?</h3><p>The best shift is the one that protects your sleep, pays fairly for the hours and leaves time for the people at home. Second shift suits night owls who want free mornings, free daytime appointments and no early alarm, and who can give up weekday evenings.</p></div>
+</div>
+</section>
+
+<section class="section" id="worked-examples" style="padding-top:0">
+<div class="section-head"><div><span class="eyebrow"><i></i>Worked examples</span>
+<h2 style="margin-top:14px">Three second shifts worked step by step</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Working a second shift finish time example" loading="lazy"><span class="tag">Finish time</span><h3>3:00pm start, 8 paid hours, 30 minute break</h3><p>Step 1: 8 paid hours from 3:00pm reaches 11:00pm. Step 2: add the 30 minute unpaid break. Finish time is 11:30pm, with 8.5 hours on site and 8 hours paid.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Working weekly second shift hours" loading="lazy"><span class="tag">Weekly hours</span><h3>2:00pm to 10:00pm, five days a week</h3><p>Step 1: 2:00pm to 10:00pm is 8 hours on site. Step 2: take off a 30 minute unpaid break, leaving 7.5 paid hours. Step 3: 7.5 x 5 days is 37.5 paid hours a week.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Working second shift differential pay" loading="lazy"><span class="tag">Differential pay</span><h3>$20 an hour with a 10 percent differential</h3><p>Step 1: 10 percent of $20 is $2, so the effective rate is $22 an hour. Step 2: $22 x 40 hours is $880 a week. Step 3: base pay alone is $800, so the differential adds $80 a week before tax.</p></div>
+</div>
+</section>
+
+<section class="section" id="related-pages">
+<div class="section-head"><div><span class="eyebrow"><i></i>Keep exploring</span>
+<h2 style="margin-top:14px">Related pages</h2></div></div>
+<div class="grid g2">
+<div class="card"><img src="../assets/hr-team-4.jpg" alt="People starting a day shift" loading="lazy"><h3><a href="../1st-shift/">1st Shift Hours</a></h3><p>Usual first shift times, pay and how the day shift compares with evenings and nights.</p></div>
+<div class="card"><img src="../assets/hr-team-1.jpg" alt="People checking shift length" loading="lazy"><h3><a href="../8-hour-shift-calculator/">8 Hour Shift Calculator</a></h3><p>Work out start and finish times, breaks and paid hours for an 8 hour shift.</p></div>
+<div class="card"><img src="../assets/hr-team-5.jpg" alt="People taking a break at work" loading="lazy"><h3><a href="../how-many-breaks-in-a-12-hour-shift-by-law/">Breaks in a 12 Hour Shift</a></h3><p>Meal and rest break rules on long shifts, and what to check in your state.</p></div>
+<div class="card"><img src="../assets/hr-team-2.jpg" alt="Manager planning a staff rota" loading="lazy"><h3><a href="../staff-scheduling/">Staff Scheduling</a></h3><p>Plan rotas that cover evenings and weekends without burning out the team.</p></div>
+</div>
+</section>
+
+<section class="section" id="faq" style="padding-bottom:8px">
+<div class="section-head"><div><span class="eyebrow"><i></i>Questions</span>
+<h2 style="margin-top:14px">Frequently asked questions</h2></div></div>
+<div class="faq-grid">
+<div class="faq-side"><img src="../assets/hr-team-2.jpg" alt="HR team answering questions" loading="lazy">
+<div class="card"><h3>Sources</h3><p>Shift times are common employer patterns, checked 31 December 2026. Evening shift definition: United States Bureau of Labor Statistics, <a href="https://www.bls.gov/news.release/flex2.nr0.htm">Job Flexibilities and Work Schedules</a>. Sleep figure: Centers for Disease Control and Prevention, <a href="https://www.cdc.gov/niosh/bulletin/2016/shift-work.html">Shift Work and Sleep</a>. Employer examples: <a href="https://schneiderjobs.com/blog/what-is-second-shift">Schneider second shift guide</a> and <a href="https://www.indeed.com/hire/c/info/what-is-a-swing-shift?co=US">Indeed swing shift guide</a>. Differential and overtime rules are set by employer policy, agreement and state law.</p>
+<p style="margin-top:14px"><a class="btn btn-primary" href="what-time-is-second-shift-one-example-guide.pdf" download>Download the free one example PDF</a></p></div></div>
+<div class="faq"><details><summary>What time is second shift?</summary><p>Second shift usually runs from 3:00pm to 11:00pm, or from 4:00pm to midnight. Some employers use 2:00pm to 10:00pm, and retail or hospitality shifts can run 5:00pm to 1:00am. There is no single legal start time, so the posted schedule for your job is the time that counts.</p></details><details><summary>What time does second shift start and end?</summary><p>A classic second shift starts at 3:00pm and ends at 11:00pm. If the start moves to 4:00pm, an 8 hour shift ends at midnight. Add any unpaid meal break to the clock time: 8 paid hours from 3:00pm with a 30 minute unpaid break finishes at 11:30pm.</p></details><details><summary>Is second shift the same as swing shift?</summary><p>Yes, in most workplaces second shift, swing shift, evening shift and afternoon shift name the same block between the day shift and the night shift. In a few workplaces swing can mean a rotating slot that moves between shifts, so check whether the job is fixed evenings or a rotation.</p></details><details><summary>What are 1st, 2nd and 3rd shift hours?</summary><p>On a common 8 hour pattern, 1st shift is about 7:00am to 3:00pm, 2nd shift is about 3:00pm to 11:00pm and 3rd shift is about 11:00pm to 7:00am. Employers shift these blocks by an hour or two, so treat the pattern as a guide and read the exact posted times.</p></details><details><summary>Is 2pm to 10pm second shift?</summary><p>Yes. A 2:00pm to 10:00pm shift is an early second shift, also called swing shift or evening shift, and it is common in manufacturing and labs. It ends earlier than the classic 3:00pm to 11:00pm block, which can leave more of the late evening free.</p></details><details><summary>Is 5pm to 1am second shift?</summary><p>It can be. A 5:00pm to 1:00am shift is a late second shift in retail, restaurants and hospitality, where closing work runs past midnight. Some employers would call those night hours instead, so the label matters less than the exact start, finish and pay in the job offer.</p></details><details><summary>What is second shift in a hospital?</summary><p>In hospitals on 8 hour schedules, second shift is commonly 3:00pm to 11:00pm, between the day shift and the overnight shift. Many hospitals use 12 hour day and night shifts instead, such as 7:00am to 7:00pm and 7:00pm to 7:00am, in which case there is no separate second shift.</p></details><details><summary>Does second shift pay more?</summary><p>Often, but not always. Extra pay for evening hours is called a shift differential, and federal law does not require it. The United States Department of Labor treats extra pay for night work as a matter of agreement between employer and employee, so check the offer letter or pay policy.</p></details><details><summary>How much is a second shift differential?</summary><p>It depends on the employer. For federal wage employees, the Office of Personnel Management rule pays 7.5 percent more when most hours fall between 3:00pm and midnight. Schneider lists $1.25 per hour more for second shift during the week as one employer example. Use 5 to 10 percent only as a planning range until your employer states a figure.</p></details><details><summary>Is second shift better than third shift?</summary><p>Second shift usually lets you sleep at night, but it takes your evenings. Third shift frees the afternoon and evening, but moves sleep into daylight. Second shift suits many people who want a normal night of sleep, while third shift can suit people who need daytime hours free and can protect daytime sleep.</p></details><details><summary>Which shift is healthiest?</summary><p>A regular daytime schedule is usually easiest on sleep, because it matches daylight activity and night sleep. Evening shift still allows night sleep, but late finishes can push bedtime later. Night and rotating shifts carry the highest sleep problems in federal health studies, so regularity matters as much as the shift name.</p></details><details><summary>What is the worst shift to work?</summary><p>There is no single worst shift for everyone. Many people find rotating shifts hardest because sleep times keep moving, and overnight work is hardest on sleep. For parents, second shift can feel worst because it removes weekday evenings, even though sleep stays at night. Judge it against your sleep, family and travel.</p></details><details><summary>How do you sleep on second shift?</summary><p>Keep one bedtime and wake time, even on days off. After an 11:00pm finish, a wind down hour and bed around 1:00am can still give 8 hours of sleep before a 9:00am wake up. Dim lights late, eat the main meal before the shift if late meals keep you awake, and protect the morning from appointments.</p></details><details><summary>Can second shift be part time?</summary><p>Yes. Second shift describes the time of day, not the number of hours. A part time second shift might run 4:00pm to 8:00pm on weekdays or cover weekend evenings. Ask how many days a week, whether breaks are paid, and whether the differential applies to part time hours.</p></details><details><summary>What should you ask before taking a second shift job?</summary><p>Ask for the exact start and finish times, paid hours versus time on site, meal break length and whether it is paid, days per week, weekend rotation, the differential amount and when it applies, overtime rules, and how you will travel home after a late finish. Get the answers in writing.</p></details></div>
+</div>
+</section>
+</div></main>
+
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/raise-calculator/" style="color:#dbeafe">Raise Calculator</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+<nav class="mobile-nav" aria-label="Site">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="#faq"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>FAQ</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+</nav>
+<button class="mascot-btn" type="button" data-ask aria-label="Ask the HRToolsHub guide">Ask guide</button>
+<div class="mascot-panel" role="dialog" aria-label="HRToolsHub page guide"><h3>Page guide</h3>
+<p class="note">Answers come only from this page. If the answer is not here, the guide will say so.</p>
+<div class="ans" id="mascot-ans">Ask a question about this page, or tap a suggestion.</div>
+<input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question">
+<p style="margin-top:14px"><button class="btn btn-primary" type="button" id="mascot-go" style="min-height:44px">Ask</button></p>
+<div><button class="chip-btn" type="button">What time is second shift?</button><button class="chip-btn" type="button">Does second shift pay more?</button><button class="chip-btn" type="button">How do you sleep on second shift?</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.'))}else{prompt('Copy this link:',location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the direct answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel');
+document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>panel.classList.toggle('open')));
+function askMascot(q){const box=document.getElementById('mascot-ans');const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many']);const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2&&!stop.has(w));let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(f.q.toLowerCase().replace(/,/g,'').includes(w))s+=2;if(f.a.toLowerCase().replace(/,/g,'').includes(w))s+=1});if(s>score){score=s;best=f}});box.textContent=(best&&score>=4)?best.a:"I do not know that from this page. Please check the FAQ section below."}
+document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+const PAGES=[['What Time Is Second Shift','#calculator','This page'],['Shift table','#shift-table','Table'],['More second shift questions','#more-shift-questions','Questions'],['Second shift meaning','#second-shift-meaning','Guide'],['Pay and sleep','#pay-and-sleep','Guide'],['Common mistakes','#common-mistakes','Guide'],['Frequently asked questions','#faq','Questions'],['1st Shift Hours','../1st-shift/','Guide'],['8 Hour Shift Calculator','../8-hour-shift-calculator/','Tool'],['Staff Scheduling','../staff-scheduling/','Guide'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['HRToolsHub Home','../','Home']];
+const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
+function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
+sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
+document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try second shift, swing or questions.')});
+
+</script>
+
+<script>
+const fmtMoney=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+function fmtTime(mins){mins=((Math.round(mins)%1440)+1440)%1440;let h=Math.floor(mins/60),m=mins%60;const ap=h>=12?'pm':'am';let h12=h%12;if(h12===0)h12=12;return h12+':'+String(m).padStart(2,'0')+ap}
+function trimNum(v){return (Math.round(v*100)/100).toString()}
+function numVal(id){const v=document.getElementById(id).value.trim();return v===''?null:parseFloat(v)}
+function clearShift(msg){const err=document.getElementById('t-error');err.textContent=msg;err.hidden=false;
+['t-end','t-onsite','t-weekly-hours','t-rate','t-weekly-pay','hero-end','hero-pay'].forEach(id=>document.getElementById(id).textContent='n/a');
+document.getElementById('t-summary').textContent='Fix the inputs above to see your result.';
+document.getElementById('t-chart').innerHTML=''}
+function toolCalc(){
+const startRaw=document.getElementById('t-start').value;
+const length=numVal('t-length'),brk=numVal('t-break'),days=numVal('t-days'),payRaw=numVal('t-pay'),diffRaw=numVal('t-diff');
+const pay=payRaw===null?0:payRaw,diff=diffRaw===null?0:diffRaw;
+const m=/^(\d{1,2}):(\d{2})$/.exec(startRaw||'');
+const startMin=m?(parseInt(m[1],10)*60+parseInt(m[2],10)):null;
+const errors=[];
+const badStart=startMin===null||startMin<0||startMin>=1440;
+const badLength=!(length>0&&length<=16);
+const badBreak=!(brk>=0&&brk<=240);
+const badDays=!(Number.isInteger(days)&&days>=1&&days<=7);
+const badPay=!(pay>=0);
+const badDiff=!(diff>=0&&diff<=100);
+if(badStart)errors.push('Enter a valid start time.');
+if(badLength)errors.push('Paid shift length must be more than 0 and no more than 16 hours.');
+if(badBreak)errors.push('Unpaid break must be between 0 and 240 minutes.');
+if(badDays)errors.push('Days per week must be a whole number from 1 to 7.');
+if(badPay)errors.push('Hourly pay cannot be below $0. Leave it blank if you only want times.');
+if(badDiff)errors.push('Shift differential must be between 0 and 100 percent. Leave it blank if there is none.');
+[['t-start',badStart],['t-length',badLength],['t-break',badBreak],['t-days',badDays],['t-pay',badPay],['t-diff',badDiff]].forEach(([id,bad])=>{const el=document.getElementById(id);if(bad)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')});
+if(errors.length){clearShift(errors.join(' '));return}
+const err=document.getElementById('t-error');err.textContent='';err.hidden=true;
+const endMin=startMin+length*60+brk;
+const onsite=length+brk/60;
+const weeklyHours=length*days;
+const rate=pay*(1+diff/100);
+const weeklyPay=weeklyHours*rate;
+const baseWeekly=weeklyHours*pay;
+const diffWeekly=weeklyPay-baseWeekly;
+document.getElementById('t-end').textContent=fmtTime(endMin);
+document.getElementById('hero-end').textContent=fmtTime(endMin);
+document.getElementById('hero-pay').textContent=fmtMoney(weeklyPay);
+document.getElementById('t-onsite').textContent=trimNum(onsite)+' hours';
+document.getElementById('t-weekly-hours').textContent=trimNum(weeklyHours)+' hours';
+document.getElementById('t-rate').textContent=fmtMoney(rate);
+document.getElementById('t-weekly-pay').textContent=fmtMoney(weeklyPay);
+let s=fmtTime(startMin)+' start, '+trimNum(length)+' paid hours';
+s+=brk>0?' plus a '+trimNum(brk)+' minute unpaid break':' with no unpaid break';
+if(endMin>=1440)s+=' (next day)';
+document.getElementById('t-summary').textContent=s;
+const data=[['Base pay',baseWeekly],['Differential',diffWeekly]];const mx=Math.max(...data.map(d=>Math.abs(d[1])),1);
+document.getElementById('t-chart').innerHTML=data.map(d=>'<div class="bar-row"><span>'+d[0]+'</span><span class="bar"><i style="width:'+Math.round(Math.abs(d[1])/mx*100)+'%"></i></span><strong>'+fmtMoney(d[1])+'</strong></div>').join('')}
+['t-start','t-length','t-break','t-days','t-pay','t-diff'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(b=>b.classList.remove('active'));toolCalc()}));
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.preset.split(',');document.getElementById('t-start').value=v[0];document.getElementById('t-length').value=v[1];document.getElementById('t-break').value=v[2];document.getElementById('t-days').value=v[3];document.getElementById('t-pay').value=v[4];document.getElementById('t-diff').value=v[5];document.querySelectorAll('[data-preset]').forEach(x=>x.classList.toggle('active',x===b));toolCalc()}));
+toolCalc();
+</script>
+
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script><script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
+</script>
+</body></html>

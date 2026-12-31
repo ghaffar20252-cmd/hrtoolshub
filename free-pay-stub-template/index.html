@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Pay Stub Template 2027: Builder, PDF and Example</title><meta name="description" content="Build a free pay stub template for real pay in 2027. Enter hours, rate or salary, overtime and deductions, then print a stub with gross, net and YTD.">
+<link rel="canonical" href="https://hrtoolshub.com/free-pay-stub-template/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--ice:#f4f8ff;--green:#10b981;--amber:#f59e0b;--coral:#f97316;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(32px,4vw,46px)}
+h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:20px;font-weight:700}
+p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.25)}
+.btn-glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-soft{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+/* sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:70;background:rgba(255,253,249,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:'Plus Jakarta Sans';font-weight:800;font-size:12px;text-align:center;line-height:1.15;margin-bottom:10px}
+.side-logo svg{width:36px;height:26px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a,.side-nav button{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700;border:0;background:transparent;width:100%}
+.side-nav a:hover,.side-nav button:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted)}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.greet em{font-style:italic;color:var(--blue)}
+.greeting-sub{margin:8px 0 0;color:#68758a;font-size:17px}
+.top-tools{display:flex;align-items:center;gap:14px;flex:0 1 560px;justify-content:flex-end}
+.top-search{position:relative;flex:1 1 auto;min-width:0;max-width:440px}
+.search{display:flex;width:100%;min-width:0;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 18px 45px rgba(11,42,91,.14);padding:8px;display:none;z-index:20}
+.suggestions.open{display:block}
+.suggestions a{display:flex;justify-content:space-between;gap:16px;padding:11px 13px;border-radius:12px;color:var(--navy);font-weight:600}
+.suggestions a:hover{background:var(--ice);text-decoration:none}.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+/* hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:600px;overflow:hidden;border-radius:34% 66% 30% 70% / 13% 18% 15% 17%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.9) 0%,rgba(11,42,91,.62) 46%,rgba(11,42,91,.06) 80%)}
+.featured-copy{position:relative;z-index:2;max-width:640px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy .eyebrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(50px,5.6vw,80px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px;letter-spacing:-.02em}
+.answer{font-size:18px;line-height:1.6;color:#eaf2ff;max-width:560px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:38px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.hero-side{display:grid;gap:24px;align-content:stretch}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 24% 28% 22% 26%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.2);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(11,42,91,.75))}
+.sun{position:absolute;z-index:2;right:72px;top:44px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:36px;right:36px;bottom:34px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.04em;color:#dbeafe;text-transform:uppercase;font-size:12px}
+.pay-widget-copy strong{display:block;font-family:'Plus Jakarta Sans';font-size:52px;line-height:1.05;letter-spacing:-.04em;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.pay-widget-copy .per{font-size:17px;color:#dbeafe}
+.pay-widget-copy .chip{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}
+.next-head h3{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover;flex:0 0 auto}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.next-card .btn{margin-top:18px;width:100%}
+/* stats + shortcuts */
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #efe7d8}.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:'Plus Jakarta Sans';font-size:30px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:12px 12px 28px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.9);transition:transform .18s}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin:0 auto 12px}
+/* sections */
+.section{padding:72px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:30px}
+.section-head p{max-width:640px;margin-top:12px;font-size:17px}
+.banner{width:100%;height:230px;object-fit:cover;border-radius:30px;box-shadow:0 0 0 8px rgba(255,255,255,.6),16px 18px 40px rgba(112,91,65,.18);margin-bottom:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:12px 12px 30px rgba(174,156,128,.15),-8px -8px 22px rgba(255,255,255,.88);min-width:0}
+.card>img{width:100%;height:168px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.card h3{margin-bottom:8px}.card p{font-size:15px;margin:0}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .card{padding:20px;grid-column:span 2}.bento .featured,.bento .wide{grid-column:span 3;background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.tag{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+/* calculator */
+.calc-shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.calc-card{background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.calc-form{padding:34px}.calc-form h3{font-size:26px;margin-bottom:8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.presets button{border:1px solid #dbeafe;background:var(--ice);color:var(--navy);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px}
+.presets button:hover,.presets button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.field{margin-top:20px}.field label{display:block;color:var(--navy);font-weight:700;font-size:14px;margin-bottom:8px}
+.input-wrap{display:flex;align-items:center;border:1px solid #d8cfbd;border-radius:14px;background:#fff;overflow:hidden}
+.input-wrap span{padding-left:16px;color:var(--muted);font-weight:700}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+.fineprint{font-size:13px;color:var(--muted);margin-top:16px}
+.results{background:linear-gradient(155deg,var(--navy),var(--blue) 62%,#0284c7);color:#dbeafe;padding:34px;display:flex;flex-direction:column}
+.results .label{font-size:14px;font-weight:700;color:#bfdbfe}
+.net{font-family:'Plus Jakarta Sans';font-size:clamp(44px,5vw,60px);line-height:1;color:#fff;font-weight:800;letter-spacing:-.04em;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.breakdown{margin-top:20px}
+.breakdown div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.breakdown strong{color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.bar-row{display:grid;grid-template-columns:92px 1fr 84px;gap:12px;align-items:center;margin:10px 0;font-size:13px}
+.bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
+.bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #f0e9db;font-size:15px;font-variant-numeric:tabular-nums}
+th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:14px}
+tr.hl td{background:#eff6ff;color:var(--navy)}
+td strong{color:var(--blue)}
+.note{font-size:14px;color:var(--muted)}
+/* two col prose */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
+/* quote + panel */
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.95),rgba(255,253,249,.6) 58%,rgba(255,253,249,.05))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy .big{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;color:var(--navy);margin:18px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.map-panel h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:24px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+.mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
+.mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
+.faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 22px;box-shadow:8px 8px 22px rgba(174,156,128,.12)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"-"}
+.faq details p{padding:0 0 20px;margin:0}
+/* footer */
+footer{background:var(--navy);color:#bfdbfe;padding:44px 0 0;margin-top:72px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px}
+footer .logo{color:#fff;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:800}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#dbeafe}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* ask guide */
+.mascot-btn{position:fixed;right:20px;bottom:20px;z-index:65;height:58px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;border:3px solid #fff;box-shadow:0 14px 32px rgba(11,42,91,.3);font-weight:800}
+.mascot-panel{position:fixed;right:20px;bottom:90px;z-index:65;width:min(370px,calc(100vw - 40px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:26px;box-shadow:0 24px 55px rgba(11,42,91,.25);padding:22px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+.mascot-panel .ans{background:var(--ice);border-radius:14px;padding:13px 15px;margin:14px 0;min-height:54px;font-size:15px}
+.mascot-panel input{width:100%;padding:12px 14px;border:1px solid #d8cfbd;border-radius:12px;color:var(--navy);background:#fff}
+.chip-btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border:1px solid #dbeafe;border-radius:999px;background:#fff;cursor:pointer;font-size:13px;color:var(--navy);font-weight:600}
+.mobile-nav{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+ body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
+ .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
+ .featured-blob{min-height:560px;border-radius:34px}.featured-copy{padding:42px 28px 118px}.featured-copy h1{font-size:50px}.answer{font-size:17px}.thumb-row{left:28px;bottom:26px}
+ .hero-side{grid-template-columns:1fr}.pay-widget{min-height:310px;border-radius:38px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid #efe7d8}
+ .shortcuts{grid-template-columns:repeat(2,1fr)}.section{padding:52px 0 4px}.section-head{display:block}
+ .calc-card{grid-template-columns:1fr}.calc-form,.results{padding:26px}
+ .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
+ .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
+ .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+ .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+}
+@media print{.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.toolbar,.top-tools,.shortcuts{display:none}body{padding:0;background:#fff}}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+
+.select-wrap select{width:100%;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+
+/* pay stub builder */
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.stub{background:#fff;border:1px solid #d8cfbd;border-radius:24px;padding:28px;margin-top:24px;color:#334155}
+.stub h3{font-size:24px}
+.stub table{min-width:0;margin-top:14px}
+.stub th,.stub td{padding:9px 12px;font-size:14px}
+.stub .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stub-head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:3px solid var(--navy);padding-bottom:14px}
+.stub-meta{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;margin-top:14px;font-size:14px}
+.warn{border-left:6px solid #b91c1c}
+@media(max-width:640px){.fgrid,.stub-meta{grid-template-columns:1fr}.stub{padding:18px}.stub th,.stub td{padding:8px 6px;font-size:13px}}
+@media print{body *{visibility:hidden}#stub-print,#stub-print *{visibility:visible}#stub-print{position:absolute;left:0;top:0;width:100%;border:0;margin:0}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Free Pay Stub Template 2027: Builder, PDF and Example", "description": "Build a free pay stub template for real pay in 2027. Enter hours, rate or salary, overtime and deductions, then print a stub with gross, net and YTD.", "url": "https://hrtoolshub.com/free-pay-stub-template/", "inLanguage": "en-US", "dateModified": "2026-12-31", "applicationCategory": "FinanceApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "Free Pay Stub Template", "item": "https://hrtoolshub.com/free-pay-stub-template/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a pay stub?", "acceptedAnswer": {"@type": "Answer", "text": "A pay stub, also called a wage statement or earnings statement, is the record that comes with a paycheck. It shows who paid whom, the pay period and pay date, hours and rates or salary, gross pay, each deduction, net pay and usually year to date totals."}}, {"@type": "Question", "name": "What should a free pay stub template include?", "acceptedAnswer": {"@type": "Answer", "text": "Include the employer legal name and address, the employee name and an employee ID or only the last four digits of the Social Security number, pay period dates, pay date, hours at each rate, gross pay, every deduction, net pay and year to date totals."}}, {"@type": "Question", "name": "How do I fill in a pay stub template?", "acceptedAnswer": {"@type": "Answer", "text": "Start from real payroll records. Enter the employer and employee details, the pay period and pay date, then regular hours and rate or salary for the period, overtime and any other earnings. Add each deduction exactly as withheld, then check that gross pay minus total deductions equals net pay."}}, {"@type": "Question", "name": "How is gross pay worked out on a pay stub?", "acceptedAnswer": {"@type": "Answer", "text": "For hourly pay, multiply regular hours by the hourly rate and add overtime hours at the overtime rate plus any bonus, tips or commission. In the example on this page, 80 hours at $22 is $1,760 and 5 overtime hours at $33 is $165, so gross pay is $1,925."}}, {"@type": "Question", "name": "How is net pay worked out on a pay stub?", "acceptedAnswer": {"@type": "Answer", "text": "Net pay is gross pay minus total deductions. In the example, gross pay of $1,925 minus deductions of $492.26 leaves net pay of $1,432.74. If your stub does not balance this way, a line is missing or a figure was typed wrong."}}, {"@type": "Question", "name": "What deductions belong on a pay stub?", "acceptedAnswer": {"@type": "Answer", "text": "List each amount actually withheld or taken out: federal income tax, state and local tax where they apply, Social Security, Medicare, health or retirement contributions, garnishments and any other deduction. Show them as separate lines, not one lump sum, so the employee can check each one."}}, {"@type": "Question", "name": "What does year to date mean on a pay stub?", "acceptedAnswer": {"@type": "Answer", "text": "Year to date, or YTD, is the running total from the start of the calendar year through this paycheck. Add this period gross pay, deductions and net pay to the prior YTD totals. In the example, YTD gross pay rises from $34,650 to $36,575."}}, {"@type": "Question", "name": "Is a pay stub the same as a paycheck?", "acceptedAnswer": {"@type": "Answer", "text": "No. The paycheck is the payment itself, by check, direct deposit or payroll card. The pay stub is the statement that explains the payment: what was earned, what was deducted and what the net amount is."}}, {"@type": "Question", "name": "Do employers have to give pay stubs?", "acceptedAnswer": {"@type": "Answer", "text": "Federal law under the Fair Labor Standards Act requires employers to keep accurate records of hours and wages, but it does not require them to hand employees a pay stub. Most states do require a wage statement, and the required items differ by state, so check your state labor department."}}, {"@type": "Question", "name": "What must a California pay stub show?", "acceptedAnswer": {"@type": "Answer", "text": "California Labor Code section 226 requires an itemized wage statement showing gross wages, total hours worked, piece rate units and rate if applicable, all deductions, net wages, the pay period dates, the employee name with only the last four digits of the Social Security number or an employee ID, the employer legal name and address, and all hourly rates with hours at each rate."}}, {"@type": "Question", "name": "Can I make my own pay stub if I am self employed?", "acceptedAnswer": {"@type": "Answer", "text": "You can keep a clear income summary from your real books, but it is not an employer pay stub and it is not proof of income by itself. Landlords and lenders usually want tax returns, 1099 forms and bank statements. Never invent an employer, withholding or income you did not earn."}}, {"@type": "Question", "name": "Can a pay stub template be used as proof of income?", "acceptedAnswer": {"@type": "Answer", "text": "Only a real stub issued by the employer who paid you works as proof, and the person checking may still verify it with the employer or bank records. A template filled with invented figures is a false document. Using one to get a lease, loan or benefit can be fraud."}}, {"@type": "Question", "name": "What if my employer never gives me a pay stub?", "acceptedAnswer": {"@type": "Answer", "text": "Check the payroll portal or app first, since direct deposit stubs often live there. Then ask payroll or HR in writing for the pay dates you need. If your state requires wage statements and the employer refuses, contact your state labor department and keep your own record of hours, rate and payments."}}, {"@type": "Question", "name": "Should a pay stub show a full Social Security number?", "acceptedAnswer": {"@type": "Answer", "text": "No. Show an employee ID number, or only the last four digits of the Social Security number where a state rule asks for it, as California does. A full Social Security number on a printed stub is an identity theft risk if the paper is lost."}}, {"@type": "Question", "name": "How long should pay stubs be kept?", "acceptedAnswer": {"@type": "Answer", "text": "Employers in California must keep a copy of each wage statement for at least three years, and federal payroll records must generally be kept for three years. Employees should keep stubs at least until the tax return for that year is filed and checked against the W-2."}}]}]}</script>
+<script type="application/json" id="faq-data">[{"q": "What is a pay stub?", "a": "A pay stub, also called a wage statement or earnings statement, is the record that comes with a paycheck. It shows who paid whom, the pay period and pay date, hours and rates or salary, gross pay, each deduction, net pay and usually year to date totals."}, {"q": "What should a free pay stub template include?", "a": "Include the employer legal name and address, the employee name and an employee ID or only the last four digits of the Social Security number, pay period dates, pay date, hours at each rate, gross pay, every deduction, net pay and year to date totals."}, {"q": "How do I fill in a pay stub template?", "a": "Start from real payroll records. Enter the employer and employee details, the pay period and pay date, then regular hours and rate or salary for the period, overtime and any other earnings. Add each deduction exactly as withheld, then check that gross pay minus total deductions equals net pay."}, {"q": "How is gross pay worked out on a pay stub?", "a": "For hourly pay, multiply regular hours by the hourly rate and add overtime hours at the overtime rate plus any bonus, tips or commission. In the example on this page, 80 hours at $22 is $1,760 and 5 overtime hours at $33 is $165, so gross pay is $1,925."}, {"q": "How is net pay worked out on a pay stub?", "a": "Net pay is gross pay minus total deductions. In the example, gross pay of $1,925 minus deductions of $492.26 leaves net pay of $1,432.74. If your stub does not balance this way, a line is missing or a figure was typed wrong."}, {"q": "What deductions belong on a pay stub?", "a": "List each amount actually withheld or taken out: federal income tax, state and local tax where they apply, Social Security, Medicare, health or retirement contributions, garnishments and any other deduction. Show them as separate lines, not one lump sum, so the employee can check each one."}, {"q": "What does year to date mean on a pay stub?", "a": "Year to date, or YTD, is the running total from the start of the calendar year through this paycheck. Add this period gross pay, deductions and net pay to the prior YTD totals. In the example, YTD gross pay rises from $34,650 to $36,575."}, {"q": "Is a pay stub the same as a paycheck?", "a": "No. The paycheck is the payment itself, by check, direct deposit or payroll card. The pay stub is the statement that explains the payment: what was earned, what was deducted and what the net amount is."}, {"q": "Do employers have to give pay stubs?", "a": "Federal law under the Fair Labor Standards Act requires employers to keep accurate records of hours and wages, but it does not require them to hand employees a pay stub. Most states do require a wage statement, and the required items differ by state, so check your state labor department."}, {"q": "What must a California pay stub show?", "a": "California Labor Code section 226 requires an itemized wage statement showing gross wages, total hours worked, piece rate units and rate if applicable, all deductions, net wages, the pay period dates, the employee name with only the last four digits of the Social Security number or an employee ID, the employer legal name and address, and all hourly rates with hours at each rate."}, {"q": "Can I make my own pay stub if I am self employed?", "a": "You can keep a clear income summary from your real books, but it is not an employer pay stub and it is not proof of income by itself. Landlords and lenders usually want tax returns, 1099 forms and bank statements. Never invent an employer, withholding or income you did not earn."}, {"q": "Can a pay stub template be used as proof of income?", "a": "Only a real stub issued by the employer who paid you works as proof, and the person checking may still verify it with the employer or bank records. A template filled with invented figures is a false document. Using one to get a lease, loan or benefit can be fraud."}, {"q": "What if my employer never gives me a pay stub?", "a": "Check the payroll portal or app first, since direct deposit stubs often live there. Then ask payroll or HR in writing for the pay dates you need. If your state requires wage statements and the employer refuses, contact your state labor department and keep your own record of hours, rate and payments."}, {"q": "Should a pay stub show a full Social Security number?", "a": "No. Show an employee ID number, or only the last four digits of the Social Security number where a state rule asks for it, as California does. A full Social Security number on a printed stub is an identity theft risk if the paper is lost."}, {"q": "How long should pay stubs be kept?", "a": "Employers in California must keep a copy of each wage statement for at least three years, and federal payroll records must generally be kept for three years. Employees should keep stubs at least until the tax return for that year is filed and checked against the W-2."}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HRToolsHub","url":"https://hrtoolshub.com/"}</script></head><body>
+<aside class="sidebar" aria-label="Site">
+<a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub<br>Hub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator" aria-current="page"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/></svg>Hours</a>
+</nav>
+<nav class="side-nav side-bottom"><button type="button" data-ask><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>Ask</button></nav>
+</aside>
+
+<main id="main"><div class="wrap">
+<div class="dashboard-top">
+<div class="greeting">
+<p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../pay-and-salary/">Pay &amp; Salary</a> &rsaquo; Free Pay Stub Template</p>
+<p class="greet">Hello, <em>pay stub builder</em></p>
+<p class="greeting-sub">Turn real hours, rates and deductions into a clear stub you can print.</p>
+</div>
+<div class="top-tools">
+<div class="top-search"><form class="search" id="site-search" role="search">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="search-input" type="search" placeholder="Search pay tools and guides" aria-label="Search pay tools and guides" autocomplete="off">
+<button type="submit">Search</button></form>
+<div class="suggestions" id="suggestions" aria-label="Search suggestions"></div></div>
+<img class="avatar" src="../assets/hr-team-2.jpg" alt="HR team member" width="56" height="56">
+</div></div>
+
+<div class="hero-bento">
+<div class="featured-blob">
+<img src="../assets/hr-team-3.jpg" alt="Payroll paperwork and calculator on a desk" width="1200" height="800">
+<div class="featured-copy">
+<span class="eyebrow"><i></i>Pay template 2027</span>
+<h1>Free Pay Stub Template</h1>
+<p class="answer">A free pay stub template records pay that was actually paid: employer and employee details, pay period and pay date, hours and rates or salary, gross pay, each deduction, net pay and year to date totals. Build yours below from real payroll figures, check gross minus deductions equals net, then print it. Never use a template to invent pay, an employer or withholding.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Figures checked 31 December 2026</p>
+<p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
+<div class="hero-actions"><a class="btn btn-primary" href="#calculator">Build the pay stub</a><a class="btn btn-glass" href="free-pay-stub-template-one-example-guide.pdf" download>Free PDF example</a></div>
+</div>
+<div class="thumb-row"><img src="../assets/hr-team-1.jpg" alt="People at work" width="58" height="58"><img src="../assets/hr-team-2.jpg" alt="HR team at work" width="58" height="58"><img src="../assets/hr-team-4.jpg" alt="People reviewing pay figures" width="58" height="58"><span>Gross $1,925 - deductions $492.26 = net $1,432.74</span></div>
+</div>
+<div class="hero-side">
+<div class="pay-widget">
+<img src="../assets/hr-team-4.jpg" alt="" width="800" height="600">
+<div class="sun" aria-hidden="true"></div>
+<div class="pay-widget-copy"><small>Your net pay</small>
+<strong id="hero-net">$1,432.74</strong>
+<span class="per">gross pay <span id="hero-gross">$1,925.00</span> for this period</span><br>
+<span class="chip">Real pay only, updates as you type</span></div>
+</div>
+<div class="next-card">
+<div class="next-head"><h3>Take it with you</h3><span class="tag" style="margin:0">Free PDF</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="People checking a pay example" width="76" height="76">
+<div><strong>One filled example, one page</strong><span>The 80 hour example stub, worked line by line.</span></div></div>
+<a class="btn btn-primary" href="free-pay-stub-template-one-example-guide.pdf" download>Download the free PDF</a>
+</div>
+</div>
+</div>
+
+<div class="stats" aria-label="Key pay stub figures">
+<div class="stat"><strong>$1,925</strong><span>gross pay, 80 hours at $22 plus 5 overtime hours at $33</span></div>
+<div class="stat"><strong>$492.26</strong><span>total deductions in the worked example</span></div>
+<div class="stat"><strong>$1,432.74</strong><span>net pay the employee actually receives</span></div>
+<div class="stat"><strong>9 items</strong><span>California Labor Code section 226 wage statement list</span></div>
+</div>
+
+<nav class="shortcuts" aria-label="Contents">
+<a class="shortcut" href="#calculator"><img src="../assets/hr-team-1.jpg" alt="Pay stub builder" loading="lazy">Builder</a>
+<a class="shortcut" href="#stub-table"><img src="../assets/hr-team-2.jpg" alt="Pay stub lines table" loading="lazy">Stub lines</a>
+<a class="shortcut" href="#more-pay-stub-questions"><img src="../assets/hr-team-3.jpg" alt="More pay stub questions" loading="lazy">More questions</a>
+<a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Questions" loading="lazy">Questions</a>
+</nav>
+
+<section class="section" id="calculator">
+<div class="section-head"><div><span class="eyebrow"><i></i>Free tool</span>
+<h2 style="margin-top:14px">Editable pay stub template with calculator: build and print</h2>
+<p>Fill in pay that was actually paid. The preview updates as you type, works out gross pay, total deductions, net pay and year to date totals, and prints as a clean one page stub. Nothing you type is sent anywhere. This builder does not calculate tax withholding for you: enter the deduction amounts from your real payroll records.</p></div>
+<a class="btn btn-soft" href="free-pay-stub-template-one-example-guide.pdf" download>Free PDF example</a></div>
+<div class="calc-shell" style="grid-template-columns:1fr">
+<div class="calc-card">
+<div class="calc-form"><h3>Employer, employee and pay</h3>
+<p class="note">Formulas: gross pay = regular pay + overtime pay + other earnings. Net pay = gross pay - total deductions. Year to date = prior year to date + this period.</p>
+<div class="presets" aria-label="Pay type"><button type="button" data-pmode="hourly" class="active" aria-pressed="true">Hourly</button><button type="button" data-pmode="salary" aria-pressed="false">Salary</button></div>
+<div class="presets" aria-label="Examples">
+<button type="button" data-preset="hourly">Hourly example: 80 hours at $22 plus overtime</button>
+<button type="button" data-preset="salary">Salary example: $2,600 a period</button>
+<button type="button" data-preset="blank">Blank template</button>
+</div>
+<div class="fgrid">
+<div class="field"><label for="t-employer">Employer legal name</label><div class="input-wrap"><input id="t-employer" type="text" value="Example Bakery LLC" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-empaddr">Employer address</label><div class="input-wrap"><input id="t-empaddr" type="text" value="120 Main Street, Austin, TX 78701" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-employee">Employee name</label><div class="input-wrap"><input id="t-employee" type="text" value="Jordan Lee (example)" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-empid">Employee ID or last 4 of SSN</label><div class="input-wrap"><input id="t-empid" type="text" value="E-1042" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-start">Pay period start</label><div class="input-wrap"><input id="t-start" type="date" value="2027-01-04" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-end">Pay period end</label><div class="input-wrap"><input id="t-end" type="date" value="2027-01-17" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-paydate">Pay date</label><div class="input-wrap"><input id="t-paydate" type="date" value="2027-01-22" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-other">Other earnings: bonus, tips, commission (USD)</label><div class="input-wrap"><span>$</span><input id="t-other" type="number" value="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+</div>
+<div class="fgrid" id="hourly-fields">
+<div class="field"><label for="t-hours">Regular hours</label><div class="input-wrap"><input id="t-hours" type="number" value="80" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-rate">Hourly rate (USD)</label><div class="input-wrap"><span>$</span><input id="t-rate" type="number" value="22" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-othours">Overtime hours</label><div class="input-wrap"><input id="t-othours" type="number" value="5" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-otrate">Overtime rate (USD)</label><div class="input-wrap"><span>$</span><input id="t-otrate" type="number" value="33" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+</div>
+<div class="fgrid" id="salary-fields" hidden>
+<div class="field"><label for="t-salary">Salary for this pay period (USD)</label><div class="input-wrap"><span>$</span><input id="t-salary" type="number" value="2600" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-salhours">Hours worked, if tracked (optional)</label><div class="input-wrap"><input id="t-salhours" type="number" value="80" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+</div>
+<h3 style="margin-top:28px;font-size:20px">Deductions actually withheld</h3>
+<div class="fgrid">
+<div class="field"><label for="t-fed">Federal income tax (USD)</label><div class="input-wrap"><span>$</span><input id="t-fed" type="number" value="210" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-state">State and local tax (USD)</label><div class="input-wrap"><span>$</span><input id="t-state" type="number" value="75" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-ss">Social Security (USD)</label><div class="input-wrap"><span>$</span><input id="t-ss" type="number" value="119.35" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-med">Medicare (USD)</label><div class="input-wrap"><span>$</span><input id="t-med" type="number" value="27.91" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-benefits">Benefits and retirement (USD)</label><div class="input-wrap"><span>$</span><input id="t-benefits" type="number" value="60" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-otherded">Other deduction (USD)</label><div class="input-wrap"><span>$</span><input id="t-otherded" type="number" value="0" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-otherdedlabel">Other deduction label</label><div class="input-wrap"><input id="t-otherdedlabel" type="text" value="Other deduction" aria-describedby="t-error"></div></div>
+</div>
+<h3 style="margin-top:28px;font-size:20px">Year to date before this paycheck</h3>
+<div class="fgrid">
+<div class="field"><label for="t-ytdgross">Prior YTD gross pay (USD)</label><div class="input-wrap"><span>$</span><input id="t-ytdgross" type="number" value="34650" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+<div class="field"><label for="t-ytdded">Prior YTD deductions (USD)</label><div class="input-wrap"><span>$</span><input id="t-ytdded" type="number" value="8850" step="any" inputmode="decimal" aria-describedby="t-error"></div></div>
+</div>
+<p class="fineprint" id="t-error" role="alert" hidden style="color:#b91c1c;font-weight:700"></p>
+<p class="fineprint">Use this template only to record real pay. Do not invent an employer, hours, withholding or income, and do not hand a made up stub to a landlord, lender or agency as proof of income. That can be fraud and can cost you the lease, loan or job.</p>
+<p style="margin-top:16px"><button class="btn btn-primary" type="button" id="print-stub">Print this pay stub</button></p>
+</div>
+<div class="results" aria-live="polite"><span class="label">Net pay for this period</span>
+<div class="net" id="t-net">$1,432.74</div>
+<span class="label" id="t-summary">gross $1,925.00 minus deductions $492.26</span>
+<div class="breakdown">
+<div><span>Gross pay</span><strong id="t-gross">$1,925.00</strong></div>
+<div><span>Total deductions</span><strong id="t-ded">$492.26</strong></div>
+<div><span>Net pay</span><strong id="t-net2">$1,432.74</strong></div>
+<div><span>YTD gross pay</span><strong id="t-ytdg">$36,575.00</strong></div>
+<div><span>YTD net pay</span><strong id="t-ytdn">$27,232.74</strong></div>
+</div>
+<div id="t-chart" style="margin-top:18px" aria-label="Pay breakdown chart"></div>
+<p class="fineprint" style="color:#bfdbfe">Chart compares gross pay, total deductions and net pay from your inputs. Hand check: 80 x $22 = $1,760, plus 5 x $33 = $165, gross $1,925. Deductions $210 + $75 + $119.35 + $27.91 + $60 = $492.26. Net $1,925 - $492.26 = $1,432.74.</p>
+</div></div>
+<div class="stub" id="stub-print" aria-label="Printable pay stub preview"></div>
+</div>
+</section>
+
+<section class="section" id="stub-table">
+<div class="section-head"><div><span class="eyebrow"><i></i>Quick reference 2027</span>
+<h2 style="margin-top:14px">Pay stub template lines: the example stub worked out</h2>
+<p>Every line of the example above, so you can check the builder by hand. Regular pay is hours times rate, overtime is overtime hours times the overtime rate, and net pay is gross pay minus every deduction line.</p></div></div>
+<img class="banner" src="../assets/hr-team-4.jpg" alt="People reviewing pay figures together" loading="lazy">
+<div class="table-scroll"><table><thead><tr><th>Line</th><th>How it is worked out</th><th>Amount</th></tr></thead><tbody>
+<tr><td>Regular pay</td><td>80 hours x $22.00</td><td>$1,760.00</td></tr>
+<tr><td>Overtime pay</td><td>5 hours x $33.00</td><td>$165.00</td></tr>
+<tr class="hl"><td><strong>Gross pay</strong></td><td>$1,760.00 + $165.00</td><td><strong>$1,925.00</strong></td></tr>
+<tr><td>Federal income tax</td><td>As withheld in payroll</td><td>-$210.00</td></tr>
+<tr><td>State tax</td><td>As withheld in payroll</td><td>-$75.00</td></tr>
+<tr><td>Social Security</td><td>As withheld in payroll</td><td>-$119.35</td></tr>
+<tr><td>Medicare</td><td>As withheld in payroll</td><td>-$27.91</td></tr>
+<tr><td>Benefits</td><td>As deducted in payroll</td><td>-$60.00</td></tr>
+<tr class="hl"><td><strong>Net pay</strong></td><td>$1,925.00 - $492.26</td><td><strong>$1,432.74</strong></td></tr>
+<tr><td>Year to date gross</td><td>$34,650.00 + $1,925.00</td><td>$36,575.00</td></tr>
+<tr><td>Year to date net</td><td>$25,800.00 + $1,432.74</td><td>$27,232.74</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Computed 31 December 2026. The example employer and employee are fictional and the deduction amounts are example payroll figures, not tax calculations for any real person. Your withholding depends on your W-4, state and pay frequency.</p>
+</section>
+
+<section class="section" id="formats">
+<div class="section-head"><div><span class="eyebrow"><i></i>Formats</span>
+<h2 style="margin-top:14px">Free pay stub template PDF, Word and Excel: pick the format</h2></div></div>
+<div class="split">
+<div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People comparing pay documents" loading="lazy">
+<p>The format matters less than the lines on the stub and whether the totals calculate themselves. A template in any format should carry the employer legal name and address, employee name and ID, pay period and pay date, hours at each rate or salary, gross pay, each deduction on its own line, net pay and year to date totals.</p>
+<h3>Free pay stub template PDF: best for handing over</h3>
+<p>A PDF keeps the layout fixed, so the stub an employee files is the stub you issued. Use the print button in the builder and save as PDF, or download the filled one example PDF from this page and copy its line order. A fillable PDF is handy for one stub at a time, but type the totals carefully because most fillable PDFs do no math.</p>
+<h3>Pay stub template Word: best for typing by hand</h3>
+<p>A Word or Google Docs template is easy to restyle with a company name and logo, and it suits a household employer or a very small team. The risk is arithmetic: nothing stops a typed net pay that does not equal gross minus deductions. Work the example on this page by hand once, then check every stub the same way.</p>
+<h4>Editable pay stub template: what should stay locked</h4>
+<p>Names, dates, hours, rates and deduction amounts should be editable. Gross pay, total deductions, net pay and year to date totals should be formulas or calculated fields that cannot be typed over. That one rule prevents most stub errors and most arguments about them.</p>
+<h3>Pay stub template with calculator Excel: best for a register</h3>
+<p>An Excel or Google Sheets template with formulas suits an employer who pays the same people every period, because year to date totals can carry forward from the last stub instead of being retyped. Keep one sheet per employee per year, protect the formula cells, and test the sheet against a hand worked example before the first real payday.</p>
+<h4>Best free pay stub template: the short test</h4>
+<p>Run three checks on any template before using it. One, does it show every line your state requires. Two, does gross minus deductions equal net without you typing the net. Three, does it avoid a full Social Security number. A template that passes all three is good enough, whatever it looks like.</p>
+</div>
+<img class="side" src="../assets/hr-team-2.jpg" alt="HR team discussing pay" loading="lazy">
+</div>
+</section>
+
+<section class="section" id="rules">
+<div class="inspiration">
+<div class="quote-panel"><img src="../assets/hr-team-5.jpg" alt="People at work in bright light" loading="lazy">
+<div class="quote-copy"><span class="eyebrow"><i></i>Real pay only</span>
+<p class="big">&ldquo;A template records a payment. It never creates one.&rdquo;</p>
+<p>Use a pay stub template to document wages an employer actually paid, with withholding that actually happened. Inventing an employer, hours or income turns the stub into a false document, and handing it to a landlord, lender or agency can be fraud.</p></div></div>
+<div class="map-panel"><h3>Wage statement rules: federal records, state stubs</h3>
+<p>Federal law under the Fair Labor Standards Act requires employers to keep accurate records of hours worked and wages paid, including additions and deductions, total wages each pay period and the pay date, but it does not require handing the employee a pay stub. Most states fill that gap with their own wage statement rules, and the required lines differ, so check your state labor department before relying on a generic template.</p>
+<div class="map-dots" aria-hidden="true"><i class="ready"></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i class="ready"></i><i></i><i class="ready"></i><i></i><i></i><i></i></div>
+<div class="mini-row"><span>California itemized wage statement items</span><strong>9</strong></div>
+<div class="mini-row"><span>California statement copies kept by employer</span><strong>At least 3 years</strong></div>
+<div class="mini-row"><span>Federal payroll records kept by employer</span><strong>At least 3 years</strong></div>
+<div class="mini-row"><span>Social Security number on the stub</span><strong>Last 4 digits or employee ID</strong></div>
+<p class="note" style="margin-top:14px">California Labor Code section 226 is the strict example: gross wages, total hours, piece rate units and rate if applicable, all deductions, net wages, pay period dates, employee name with last four digits or ID, employer legal name and address, and every hourly rate with hours at each rate.</p>
+</div></div>
+</section>
+
+<section class="section" id="common-mistakes">
+<div class="section-head"><div><span class="eyebrow"><i></i>Watch out</span>
+<h2 style="margin-top:14px">Common mistakes</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="HR team at work" loading="lazy"><span class="tag">Fake stubs</span><h3>Inventing pay on a template</h3><p>The serious mistake is not arithmetic. A stub for a job, employer or income that does not exist is a false document, even if the numbers look realistic. Self employed workers should send tax returns, 1099 forms and bank statements instead, with any summary clearly labeled as their own.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="HR team at work" loading="lazy"><span class="tag">One lump sum</span><h3>Hiding deductions in one line</h3><p>A single deductions total gives the employee no way to check tax, benefits or a garnishment. List every deduction on its own line with its real amount, so gross minus the lines equals net and each line can be questioned on its own.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="HR team at work" loading="lazy"><span class="tag">Full SSN</span><h3>Printing a full Social Security number</h3><p>A stub travels by email, printer trays and glove boxes. Show an employee ID, or only the last four digits of the Social Security number where a state rule asks for it. The full number belongs in payroll records, not on paper handed around.</p></div>
+</div>
+</section>
+
+<section class="section" id="problems">
+<div class="section-head"><div><span class="eyebrow"><i></i>Real problems</span>
+<h2 style="margin-top:14px">Pay stub problems people run into</h2>
+<p>Three situations bring most people to a template: a landlord wants proof, an employer never issues stubs, or a small employer is paying someone for the first time.</p></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="HR team at work" loading="lazy"><span class="tag">Landlord proof</span><h3>No stub to show a landlord</h3><p>New job, gig work and self employment all leave people without stubs. Send the real records you have, such as an offer letter, tax return, 1099 forms and bank statements, and ask what the landlord accepts. A generated stub that pretends to come from an employer can get the application refused.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="HR team at work" loading="lazy"><span class="tag">Missing stub</span><h3>The employer never gives a stub</h3><p>Check the payroll portal first, then ask payroll or HR in writing for the pay dates you need. Most states require a wage statement, so if the employer refuses, your state labor department is the next step. Keep your own record of hours, rate and each payment meanwhile.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="HR team at work" loading="lazy"><span class="tag">First hire</span><h3>Paying an employee for the first time</h3><p>A template is only the paper. Before the first payday, set up real withholding, keep hours and wage records, and check your state wage statement lines. The stub then reports what payroll actually did, instead of guessing at tax amounts.</p></div>
+</div>
+</section>
+
+<section class="section" id="more-pay-stub-questions">
+<div class="section-head"><div><span class="eyebrow"><i></i>More questions</span>
+<h2 style="margin-top:14px">More pay stub questions</h2>
+<p>Format and proof questions answered from the same rules as the builder above.</p></div></div>
+<img class="banner" src="../assets/hr-team-2.jpg" alt="HR team at work" loading="lazy">
+<div class="bento"><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="HR team at work" loading="lazy"><span class="tag">PDF</span><h3>Where can I get a free pay stub template PDF?</h3><p>Print the builder above to PDF from your browser, or download the free one example PDF on this page. A PDF is best for handing over or filing because the layout cannot shift. Fill it only with figures from real payroll records.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="HR team at work" loading="lazy"><span class="tag">Word</span><h3>Is there a free pay stub template for Word?</h3><p>A Word template suits a small employer who types each stub by hand, but Word does no math, so gross, deductions and net must be checked by hand every time. The builder above does that math and prints the same layout, which removes the most common typing errors.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="HR team at work" loading="lazy"><span class="tag">Excel</span><h3>What about a free pay stub template with calculator in Excel?</h3><p>Excel and Google Sheets templates add formulas for gross pay, deductions, net pay and year to date totals, and they suit employers who keep a running register. Check every formula once against a hand worked example before trusting a downloaded sheet with real payroll.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="HR team at work" loading="lazy"><span class="tag">Editable</span><h3>What makes an editable pay stub template safe to use?</h3><p>Every field should be editable except the totals, which should calculate themselves. Names, dates, hours, rates and each deduction line need their own field, and the stub should never ask for a full Social Security number. If a template lets you type over the net pay total, do not use it.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="HR team at work" loading="lazy"><span class="tag">Best</span><h3>What is the best free pay stub template?</h3><p>The best one is the one that matches your state wage statement rules and balances every time: employer legal name and address, employee name and ID, pay period, hours at each rate, gross, itemized deductions, net and year to date. A pretty layout that drops a required line is worse than a plain one that keeps them all.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="HR team at work" loading="lazy"><span class="tag">Contractors</span><h3>Can a contractor use a pay stub template?</h3><p>A contractor is not on an employer payroll, so a contractor payment statement should say so and list the client, work period, amount paid and any amount withheld. Calling it an employee pay stub, or adding tax withholding that never happened, misrepresents the payment.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="HR team at work" loading="lazy"><span class="tag">Proof of income</span><h3>A landlord asked for pay stubs and I have none. What do I send?</h3><p>Send real records that agree with each other: tax returns, 1099 forms, bank statements showing deposits, and a short income summary you prepared and labeled as your own. Ask the landlord what they accept. Never create a stub that pretends an employer paid you.</p></div></div>
+</section>
+
+<section class="section" id="worked-examples" style="padding-top:0">
+<div class="section-head"><div><span class="eyebrow"><i></i>Worked examples</span>
+<h2 style="margin-top:14px">Three pay stubs worked step by step</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="HR team at work" loading="lazy"><span class="tag">Hourly plus overtime</span><h3>80 hours at $22, 5 overtime hours at $33</h3><p>Step 1: regular pay is 80 x $22 = $1,760. Step 2: overtime pay is 5 x $33 = $165. Step 3: gross pay is $1,925. Step 4: deductions total $492.26, so net pay is $1,925 - $492.26 = $1,432.74.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="HR team at work" loading="lazy"><span class="tag">Salary</span><h3>$2,600 salary for the period</h3><p>Step 1: gross pay is the $2,600 salary for the period. Step 2: deductions of $320 + $110 + $161.20 + $37.70 + $90 total $718.90. Step 3: net pay is $2,600 - $718.90 = $1,881.10. Load this example in the builder to see the stub.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="HR team at work" loading="lazy"><span class="tag">Year to date</span><h3>Adding this paycheck to YTD</h3><p>Step 1: prior YTD gross pay is $34,650. Step 2: add this period gross pay of $1,925 for YTD gross of $36,575. Step 3: prior YTD deductions of $8,850 plus $492.26 is $9,342.26. Step 4: YTD net is $36,575 - $9,342.26 = $27,232.74.</p></div>
+</div>
+</section>
+
+<section class="section" id="related-pages">
+<div class="section-head"><div><span class="eyebrow"><i></i>Keep exploring</span>
+<h2 style="margin-top:14px">Related pages</h2></div></div>
+<div class="grid g2">
+<div class="card"><img src="../assets/hr-team-4.jpg" alt="People reviewing pay figures" loading="lazy"><h3><a href="../commission-calculator/">Commission Calculator</a></h3><p>Work out commission before it lands on a pay stub as other earnings.</p></div>
+<div class="card"><img src="../assets/hr-team-5.jpg" alt="People checking hours" loading="lazy"><h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a></h3><p>Convert salary to hourly, weekly, biweekly and monthly pay.</p></div>
+<div class="card"><img src="../assets/hr-team-1.jpg" alt="People at work" loading="lazy"><h3><a href="../california-wage-calculator/">California Wage Calculator</a></h3><p>California pay figures to check against the wage statement lines.</p></div>
+<div class="card"><img src="../assets/hr-team-2.jpg" alt="HR team reviewing pay" loading="lazy"><h3><a href="../raise-calculator/">Raise Calculator</a></h3><p>Turn a percent, a flat amount or a new pay offer into new pay.</p></div>
+</div>
+</section>
+
+<section class="section" id="faq" style="padding-bottom:8px">
+<div class="section-head"><div><span class="eyebrow"><i></i>Questions</span>
+<h2 style="margin-top:14px">Frequently asked questions</h2></div></div>
+<div class="faq-grid">
+<div class="faq-side"><img src="../assets/hr-team-2.jpg" alt="HR team answering questions" loading="lazy">
+<div class="card"><h3>Sources</h3><p>Formulas, table and examples computed on this page, 31 December 2026. Wage statement items: California Department of Industrial Relations, <a href="https://www.dir.ca.gov/dlse/FAQ_Paydays.htm">Paydays, pay periods, and the final wages</a>, checked 31 December 2026, listing the nine Labor Code section 226 items and the last four digits rule. Federal records: U.S. Department of Labor, <a href="https://beta.dol.gov/research-data/fact-sheets/fact-sheet-21-flsa-recordkeeping">Fact Sheet 21, Recordkeeping Requirements under the Fair Labor Standards Act</a>, checked 31 December 2026: records must include hours, wages, additions and deductions, total wages each pay period and pay date, kept at least three years. This page is a template and estimate tool, not legal, tax or payroll advice. Check your state labor department for the wage statement lines that apply to you.</p>
+<p style="margin-top:14px"><a class="btn btn-primary" href="free-pay-stub-template-one-example-guide.pdf" download>Download the free one example PDF</a></p></div></div>
+<div class="faq"><details><summary>What is a pay stub?</summary><p>A pay stub, also called a wage statement or earnings statement, is the record that comes with a paycheck. It shows who paid whom, the pay period and pay date, hours and rates or salary, gross pay, each deduction, net pay and usually year to date totals.</p></details><details><summary>What should a free pay stub template include?</summary><p>Include the employer legal name and address, the employee name and an employee ID or only the last four digits of the Social Security number, pay period dates, pay date, hours at each rate, gross pay, every deduction, net pay and year to date totals.</p></details><details><summary>How do I fill in a pay stub template?</summary><p>Start from real payroll records. Enter the employer and employee details, the pay period and pay date, then regular hours and rate or salary for the period, overtime and any other earnings. Add each deduction exactly as withheld, then check that gross pay minus total deductions equals net pay.</p></details><details><summary>How is gross pay worked out on a pay stub?</summary><p>For hourly pay, multiply regular hours by the hourly rate and add overtime hours at the overtime rate plus any bonus, tips or commission. In the example on this page, 80 hours at $22 is $1,760 and 5 overtime hours at $33 is $165, so gross pay is $1,925.</p></details><details><summary>How is net pay worked out on a pay stub?</summary><p>Net pay is gross pay minus total deductions. In the example, gross pay of $1,925 minus deductions of $492.26 leaves net pay of $1,432.74. If your stub does not balance this way, a line is missing or a figure was typed wrong.</p></details><details><summary>What deductions belong on a pay stub?</summary><p>List each amount actually withheld or taken out: federal income tax, state and local tax where they apply, Social Security, Medicare, health or retirement contributions, garnishments and any other deduction. Show them as separate lines, not one lump sum, so the employee can check each one.</p></details><details><summary>What does year to date mean on a pay stub?</summary><p>Year to date, or YTD, is the running total from the start of the calendar year through this paycheck. Add this period gross pay, deductions and net pay to the prior YTD totals. In the example, YTD gross pay rises from $34,650 to $36,575.</p></details><details><summary>Is a pay stub the same as a paycheck?</summary><p>No. The paycheck is the payment itself, by check, direct deposit or payroll card. The pay stub is the statement that explains the payment: what was earned, what was deducted and what the net amount is.</p></details><details><summary>Do employers have to give pay stubs?</summary><p>Federal law under the Fair Labor Standards Act requires employers to keep accurate records of hours and wages, but it does not require them to hand employees a pay stub. Most states do require a wage statement, and the required items differ by state, so check your state labor department.</p></details><details><summary>What must a California pay stub show?</summary><p>California Labor Code section 226 requires an itemized wage statement showing gross wages, total hours worked, piece rate units and rate if applicable, all deductions, net wages, the pay period dates, the employee name with only the last four digits of the Social Security number or an employee ID, the employer legal name and address, and all hourly rates with hours at each rate.</p></details><details><summary>Can I make my own pay stub if I am self employed?</summary><p>You can keep a clear income summary from your real books, but it is not an employer pay stub and it is not proof of income by itself. Landlords and lenders usually want tax returns, 1099 forms and bank statements. Never invent an employer, withholding or income you did not earn.</p></details><details><summary>Can a pay stub template be used as proof of income?</summary><p>Only a real stub issued by the employer who paid you works as proof, and the person checking may still verify it with the employer or bank records. A template filled with invented figures is a false document. Using one to get a lease, loan or benefit can be fraud.</p></details><details><summary>What if my employer never gives me a pay stub?</summary><p>Check the payroll portal or app first, since direct deposit stubs often live there. Then ask payroll or HR in writing for the pay dates you need. If your state requires wage statements and the employer refuses, contact your state labor department and keep your own record of hours, rate and payments.</p></details><details><summary>Should a pay stub show a full Social Security number?</summary><p>No. Show an employee ID number, or only the last four digits of the Social Security number where a state rule asks for it, as California does. A full Social Security number on a printed stub is an identity theft risk if the paper is lost.</p></details><details><summary>How long should pay stubs be kept?</summary><p>Employers in California must keep a copy of each wage statement for at least three years, and federal payroll records must generally be kept for three years. Employees should keep stubs at least until the tax return for that year is filed and checked against the W-2.</p></details></div>
+</div>
+</section>
+</div></main>
+
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/raise-calculator/" style="color:#dbeafe">Raise Calculator</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+
+<nav class="mobile-nav" aria-label="Site">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="#faq"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>FAQ</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+</nav>
+
+<button class="mascot-btn" type="button" data-ask aria-label="Ask the HRToolsHub guide">Ask guide</button>
+<div class="mascot-panel" role="dialog" aria-label="HRToolsHub page guide"><h3>Page guide</h3>
+<p class="note">Answers come only from this page. If the answer is not here, the guide will say so.</p>
+<div class="ans" id="mascot-ans">Ask a question about this page, or tap a suggestion.</div>
+<input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question">
+<p style="margin-top:14px"><button class="btn btn-primary" type="button" id="mascot-go" style="min-height:44px">Ask</button></p>
+<div><button class="chip-btn" type="button">What should a free pay stub template include?</button><button class="chip-btn" type="button">How is net pay worked out on a pay stub?</button><button class="chip-btn" type="button">Can a pay stub template be used as proof of income?</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+
+
+<script>
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.'))}else{prompt('Copy this link:',location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the direct answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel');
+document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>panel.classList.toggle('open')));
+function askMascot(q){const box=document.getElementById('mascot-ans');const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many']);const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2&&!stop.has(w));let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(f.q.toLowerCase().replace(/,/g,'').includes(w))s+=2;if(f.a.toLowerCase().replace(/,/g,'').includes(w))s+=1});if(s>score){score=s;best=f}});box.textContent=(best&&score>=4)?best.a:"I do not know that from this page. Please check the FAQ section below."}
+document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+const PAGES=[['Free Pay Stub Template','#calculator','This page'],['Pay stub lines','#stub-table','Table'],['More pay stub questions','#more-pay-stub-questions','Questions'],['PDF Word and Excel formats','#formats','Guide'],['Wage statement rules','#rules','Guide'],['Common mistakes','#common-mistakes','Guide'],['Frequently asked questions','#faq','Questions'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['Commission Calculator','../commission-calculator/','Tool'],['Salary to Hourly Calculator','../salary-to-hourly-calculator/','Tool'],['Raise Calculator','../raise-calculator/','Tool'],['HRToolsHub Home','../','Home']];
+const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
+function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
+sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
+document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try pay stub, PDF or questions.')});
+
+const fmt=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let pmode='hourly';
+function num(id){const v=document.getElementById(id).value.trim();return v===''?null:parseFloat(v)}
+function txt(id){return document.getElementById(id).value.trim()}
+function clearResults(msg){const err=document.getElementById('t-error');err.textContent=msg;err.hidden=false;
+['t-net','t-gross','t-ded','t-net2','t-ytdg','t-ytdn','hero-net','hero-gross'].forEach(id=>document.getElementById(id).textContent='n/a');
+document.getElementById('t-summary').textContent='Fix the inputs above to see your result.';
+document.getElementById('t-chart').innerHTML='';
+document.getElementById('stub-print').innerHTML='<h3>Pay stub preview</h3><p>Fix the inputs above and the printable stub will appear here.</p>'}
+function toolCalc(){
+const employer=txt('t-employer'),empaddr=txt('t-empaddr'),employee=txt('t-employee'),empid=txt('t-empid');
+const start=txt('t-start'),end=txt('t-end'),paydate=txt('t-paydate');
+const other=num('t-other')||0,hours=num('t-hours'),rate=num('t-rate'),oth=num('t-othours')||0,otr=num('t-otrate')||0;
+const salary=num('t-salary'),salhours=num('t-salhours');
+const deds=[['Federal income tax',num('t-fed')||0],['State and local tax',num('t-state')||0],['Social Security',num('t-ss')||0],['Medicare',num('t-med')||0],['Benefits and retirement',num('t-benefits')||0],[txt('t-otherdedlabel')||'Other deduction',num('t-otherded')||0]];
+const ytdg0=num('t-ytdgross')||0,ytdd0=num('t-ytdded')||0;
+const errors=[];
+if(!employer)errors.push('Employer legal name is required.');
+if(!employee)errors.push('Employee name is required.');
+if(!start||!end||!paydate)errors.push('Pay period start, pay period end and pay date are required.');
+else if(end<start)errors.push('Pay period end cannot be before the pay period start.');
+if(!(other>=0))errors.push('Other earnings cannot be below $0.');
+if(pmode==='hourly'){
+ if(!(hours>0))errors.push('Regular hours must be more than 0.');
+ if(!(rate>0))errors.push('Hourly rate must be more than $0.');
+ if(!(oth>=0))errors.push('Overtime hours cannot be below 0.');
+ if(oth>0&&!(otr>0))errors.push('Overtime rate must be more than $0 when overtime hours are entered.');
+}else{
+ if(!(salary>0))errors.push('Salary for this pay period must be more than $0.');
+ if(salhours!==null&&!(salhours>=0))errors.push('Hours worked cannot be below 0.');
+}
+if(deds.some(d=>!(d[1]>=0)))errors.push('Deduction amounts cannot be below $0. Leave a line at 0 if it does not apply.');
+if(!(ytdg0>=0)||!(ytdd0>=0))errors.push('Prior year to date amounts cannot be below $0.');
+const earnLines=[];
+let gross=0;
+if(pmode==='hourly'&&hours>0&&rate>0){earnLines.push(['Regular pay',hours+' hours x '+fmt(rate),hours*rate]);if(oth>0)earnLines.push(['Overtime pay',oth+' hours x '+fmt(otr),oth*otr]);}
+if(pmode==='salary'&&salary>0){earnLines.push(['Salary for the period',(salhours?salhours+' hours tracked':'Salary'),salary]);}
+if(other>0)earnLines.push(['Other earnings','Bonus, tips or commission',other]);
+gross=earnLines.reduce((a,l)=>a+l[2],0);
+const totalDed=deds.reduce((a,d)=>a+d[1],0);
+if(!errors.length&&totalDed>gross)errors.push('Total deductions are more than gross pay. Check each deduction line against payroll records.');
+if(errors.length){clearResults(errors.join(' '));return}
+const err=document.getElementById('t-error');err.textContent='';err.hidden=true;
+const net=gross-totalDed,ytdg=ytdg0+gross,ytdd=ytdd0+totalDed,ytdn=ytdg-ytdd;
+document.getElementById('t-net').textContent=fmt(net);
+document.getElementById('t-net2').textContent=fmt(net);
+document.getElementById('hero-net').textContent=fmt(net);
+document.getElementById('hero-gross').textContent=fmt(gross);
+document.getElementById('t-gross').textContent=fmt(gross);
+document.getElementById('t-ded').textContent=fmt(totalDed);
+document.getElementById('t-ytdg').textContent=fmt(ytdg);
+document.getElementById('t-ytdn').textContent=fmt(ytdn);
+document.getElementById('t-summary').textContent='gross '+fmt(gross)+' minus deductions '+fmt(totalDed);
+const data=[['Gross pay',gross],['Deductions',totalDed],['Net pay',net]];const mx=Math.max(...data.map(d=>Math.abs(d[1])),1);
+document.getElementById('t-chart').innerHTML=data.map(d=>'<div class="bar-row"><span>'+d[0]+'</span><span class="bar"><i style="width:'+Math.round(Math.abs(d[1])/mx*100)+'%"></i></span><strong>'+fmt(d[1])+'</strong></div>').join('');
+const earnRows=earnLines.map(l=>'<tr><td>'+esc(l[0])+'</td><td>'+esc(l[1])+'</td><td class="num">'+fmt(l[2])+'</td></tr>').join('');
+const dedRows=deds.filter(d=>d[1]>0).map(d=>'<tr><td>'+esc(d[0])+'</td><td></td><td class="num">-'+fmt(d[1])+'</td></tr>').join('')||'<tr><td>No deductions</td><td></td><td class="num">$0.00</td></tr>';
+document.getElementById('stub-print').innerHTML=
+'<div class="stub-head"><div><h3>Pay Stub</h3><p>'+esc(employer)+(empaddr?'<br>'+esc(empaddr):'')+'</p></div><div><p><strong>Pay date:</strong> '+esc(paydate)+'<br><strong>Pay period:</strong> '+esc(start)+' to '+esc(end)+'</p></div></div>'
++'<div class="stub-meta"><span><strong>Employee:</strong> '+esc(employee)+'</span><span><strong>Employee ID:</strong> '+esc(empid||'Not shown')+'</span></div>'
++'<table><thead><tr><th>Earnings</th><th>Detail</th><th class="num">Amount</th></tr></thead><tbody>'+earnRows
++'<tr class="hl"><td><strong>Gross pay</strong></td><td></td><td class="num"><strong>'+fmt(gross)+'</strong></td></tr></tbody></table>'
++'<table><thead><tr><th>Deductions</th><th></th><th class="num">Amount</th></tr></thead><tbody>'+dedRows
++'<tr class="hl"><td><strong>Total deductions</strong></td><td></td><td class="num"><strong>-'+fmt(totalDed)+'</strong></td></tr></tbody></table>'
++'<table><thead><tr><th>Summary</th><th class="num">This period</th><th class="num">Year to date</th></tr></thead><tbody>'
++'<tr><td>Gross pay</td><td class="num">'+fmt(gross)+'</td><td class="num">'+fmt(ytdg)+'</td></tr>'
++'<tr><td>Total deductions</td><td class="num">-'+fmt(totalDed)+'</td><td class="num">-'+fmt(ytdd)+'</td></tr>'
++'<tr class="hl"><td><strong>Net pay</strong></td><td class="num"><strong>'+fmt(net)+'</strong></td><td class="num"><strong>'+fmt(ytdn)+'</strong></td></tr>'
++'</tbody></table>'
++'<p class="note" style="margin-top:14px">Record of pay actually paid for the period above. Check every line against payroll records and your state wage statement rules.</p>';
+}
+function syncMode(){
+document.getElementById('hourly-fields').hidden=pmode!=='hourly';
+document.getElementById('salary-fields').hidden=pmode!=='salary';
+document.querySelectorAll('[data-pmode]').forEach(b=>{const on=b.dataset.pmode===pmode;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')})}
+document.querySelectorAll('[data-pmode]').forEach(b=>b.addEventListener('click',()=>{pmode=b.dataset.pmode;syncMode();toolCalc()}));
+const FIELDS=['t-employer','t-empaddr','t-employee','t-empid','t-start','t-end','t-paydate','t-other','t-hours','t-rate','t-othours','t-otrate','t-salary','t-salhours','t-fed','t-state','t-ss','t-med','t-benefits','t-otherded','t-otherdedlabel','t-ytdgross','t-ytdded'];
+FIELDS.forEach(id=>document.getElementById(id).addEventListener('input',toolCalc));
+const PRESETS={
+hourly:{mode:'hourly',v:{'t-employer':'Example Bakery LLC','t-empaddr':'120 Main Street, Austin, TX 78701','t-employee':'Jordan Lee (example)','t-empid':'E-1042','t-start':'2027-01-04','t-end':'2027-01-17','t-paydate':'2027-01-22','t-other':'0','t-hours':'80','t-rate':'22','t-othours':'5','t-otrate':'33','t-fed':'210','t-state':'75','t-ss':'119.35','t-med':'27.91','t-benefits':'60','t-otherded':'0','t-ytdgross':'34650','t-ytdded':'8850'}},
+salary:{mode:'salary',v:{'t-employer':'Example Bakery LLC','t-empaddr':'120 Main Street, Austin, TX 78701','t-employee':'Jordan Lee (example)','t-empid':'E-1042','t-start':'2027-01-04','t-end':'2027-01-17','t-paydate':'2027-01-22','t-other':'0','t-salary':'2600','t-salhours':'80','t-fed':'320','t-state':'110','t-ss':'161.20','t-med':'37.70','t-benefits':'90','t-otherded':'0','t-ytdgross':'31200','t-ytdded':'8626.80'}},
+blank:{mode:'hourly',v:{'t-employer':'','t-empaddr':'','t-employee':'','t-empid':'','t-start':'','t-end':'','t-paydate':'','t-other':'0','t-hours':'','t-rate':'','t-othours':'0','t-otrate':'','t-salary':'','t-salhours':'','t-fed':'0','t-state':'0','t-ss':'0','t-med':'0','t-benefits':'0','t-otherded':'0','t-ytdgross':'0','t-ytdded':'0'}}};
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const p=PRESETS[b.dataset.preset];pmode=p.mode;Object.keys(p.v).forEach(id=>document.getElementById(id).value=p.v[id]);syncMode();toolCalc()}));
+document.getElementById('print-stub').addEventListener('click',()=>window.print());
+syncMode();toolCalc();
+</script>
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
+</script>
+</body></html>

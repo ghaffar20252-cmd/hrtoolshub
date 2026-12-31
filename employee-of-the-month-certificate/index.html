@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Employee of the Month Certificate 2027: Free Builder</title><meta name="description" content="Build an employee of the month certificate with name, month and one specific achievement. Preview it live, print on cardstock or download the PDF example.">
+<link rel="canonical" href="https://hrtoolshub.com/employee-of-the-month-certificate/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--ice:#f4f8ff;--green:#10b981;--amber:#f59e0b;--coral:#f97316;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(32px,4vw,46px)}
+h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:20px;font-weight:700}
+p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.25)}
+.btn-glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-soft{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+/* sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:70;background:rgba(255,253,249,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:'Plus Jakarta Sans';font-weight:800;font-size:12px;text-align:center;line-height:1.15;margin-bottom:10px}
+.side-logo svg{width:36px;height:26px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a,.side-nav button{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700;border:0;background:transparent;width:100%}
+.side-nav a:hover,.side-nav button:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted)}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.greet em{font-style:italic;color:var(--blue)}
+.greeting-sub{margin:8px 0 0;color:#68758a;font-size:17px}
+.top-tools{display:flex;align-items:center;gap:14px;flex:0 1 560px;justify-content:flex-end}
+.top-search{position:relative;flex:1 1 auto;min-width:0;max-width:440px}
+.search{display:flex;width:100%;min-width:0;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 18px 45px rgba(11,42,91,.14);padding:8px;display:none;z-index:20}
+.suggestions.open{display:block}
+.suggestions a{display:flex;justify-content:space-between;gap:16px;padding:11px 13px;border-radius:12px;color:var(--navy);font-weight:600}
+.suggestions a:hover{background:var(--ice);text-decoration:none}.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+/* hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:600px;overflow:hidden;border-radius:34% 66% 30% 70% / 13% 18% 15% 17%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.9) 0%,rgba(11,42,91,.62) 46%,rgba(11,42,91,.06) 80%)}
+.featured-copy{position:relative;z-index:2;max-width:640px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy .eyebrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(50px,5.6vw,80px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px;letter-spacing:-.02em}
+.answer{font-size:18px;line-height:1.6;color:#eaf2ff;max-width:560px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:38px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.hero-side{display:grid;gap:24px;align-content:stretch}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 24% 28% 22% 26%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.2);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(11,42,91,.75))}
+.sun{position:absolute;z-index:2;right:72px;top:44px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:36px;right:36px;bottom:34px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.04em;color:#dbeafe;text-transform:uppercase;font-size:12px}
+.pay-widget-copy strong{display:block;font-family:'Plus Jakarta Sans';font-size:52px;line-height:1.05;letter-spacing:-.04em;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.pay-widget-copy .per{font-size:17px;color:#dbeafe}
+.pay-widget-copy .chip{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}
+.next-head h3{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover;flex:0 0 auto}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.next-card .btn{margin-top:18px;width:100%}
+/* stats + shortcuts */
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #efe7d8}.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:'Plus Jakarta Sans';font-size:30px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:12px 12px 28px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.9);transition:transform .18s}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin:0 auto 12px}
+/* sections */
+.section{padding:72px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:30px}
+.section-head p{max-width:640px;margin-top:12px;font-size:17px}
+.banner{width:100%;height:230px;object-fit:cover;border-radius:30px;box-shadow:0 0 0 8px rgba(255,255,255,.6),16px 18px 40px rgba(112,91,65,.18);margin-bottom:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:12px 12px 30px rgba(174,156,128,.15),-8px -8px 22px rgba(255,255,255,.88);min-width:0}
+.card>img{width:100%;height:168px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.card h3{margin-bottom:8px}.card p{font-size:15px;margin:0}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .card{padding:20px;grid-column:span 2}.bento .featured,.bento .wide{grid-column:span 3;background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.tag{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+/* calculator */
+.calc-shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.calc-card{background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.calc-form{padding:34px}.calc-form h3{font-size:26px;margin-bottom:8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.presets button{border:1px solid #dbeafe;background:var(--ice);color:var(--navy);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px}
+.presets button:hover,.presets button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.field{margin-top:20px}.field label{display:block;color:var(--navy);font-weight:700;font-size:14px;margin-bottom:8px}
+.input-wrap{display:flex;align-items:center;border:1px solid #d8cfbd;border-radius:14px;background:#fff;overflow:hidden}
+.input-wrap span{padding-left:16px;color:var(--muted);font-weight:700}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+.fineprint{font-size:13px;color:var(--muted);margin-top:16px}
+.results{background:linear-gradient(155deg,var(--navy),var(--blue) 62%,#0284c7);color:#dbeafe;padding:34px;display:flex;flex-direction:column}
+.results .label{font-size:14px;font-weight:700;color:#bfdbfe}
+.net{font-family:'Plus Jakarta Sans';font-size:clamp(44px,5vw,60px);line-height:1;color:#fff;font-weight:800;letter-spacing:-.04em;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.breakdown{margin-top:20px}
+.breakdown div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.breakdown strong{color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.bar-row{display:grid;grid-template-columns:92px 1fr 84px;gap:12px;align-items:center;margin:10px 0;font-size:13px}
+.bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
+.bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #f0e9db;font-size:15px;font-variant-numeric:tabular-nums}
+th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:14px}
+tr.hl td{background:#eff6ff;color:var(--navy)}
+td strong{color:var(--blue)}
+.note{font-size:14px;color:var(--muted)}
+/* two col prose */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
+/* quote + panel */
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.95),rgba(255,253,249,.6) 58%,rgba(255,253,249,.05))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy .big{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;color:var(--navy);margin:18px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.map-panel h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:24px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+.mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
+.mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
+.faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 22px;box-shadow:8px 8px 22px rgba(174,156,128,.12)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"-"}
+.faq details p{padding:0 0 20px;margin:0}
+/* footer */
+footer{background:var(--navy);color:#bfdbfe;padding:44px 0 0;margin-top:72px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px}
+footer .logo{color:#fff;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:800}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#dbeafe}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* ask guide */
+.mascot-btn{position:fixed;right:20px;bottom:20px;z-index:65;height:58px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;border:3px solid #fff;box-shadow:0 14px 32px rgba(11,42,91,.3);font-weight:800}
+.mascot-panel{position:fixed;right:20px;bottom:90px;z-index:65;width:min(370px,calc(100vw - 40px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:26px;box-shadow:0 24px 55px rgba(11,42,91,.25);padding:22px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+.mascot-panel .ans{background:var(--ice);border-radius:14px;padding:13px 15px;margin:14px 0;min-height:54px;font-size:15px}
+.mascot-panel input{width:100%;padding:12px 14px;border:1px solid #d8cfbd;border-radius:12px;color:var(--navy);background:#fff}
+.chip-btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border:1px solid #dbeafe;border-radius:999px;background:#fff;cursor:pointer;font-size:13px;color:var(--navy);font-weight:600}
+.mobile-nav{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+ body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
+ .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
+ .featured-blob{min-height:560px;border-radius:34px}.featured-copy{padding:42px 28px 118px}.featured-copy h1{font-size:50px}.answer{font-size:17px}.thumb-row{left:28px;bottom:26px}
+ .hero-side{grid-template-columns:1fr}.pay-widget{min-height:310px;border-radius:38px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid #efe7d8}
+ .shortcuts{grid-template-columns:repeat(2,1fr)}.section{padding:52px 0 4px}.section-head{display:block}
+ .calc-card{grid-template-columns:1fr}.calc-form,.results{padding:26px}
+ .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
+ .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
+ .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+ .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+}
+@media print{.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.toolbar,.top-tools,.shortcuts{display:none}body{padding:0;background:#fff}}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+
+.select-wrap select{width:100%;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+
+.cert-preview{background:#fffdf9;border:3px double #b8860b;outline:1px solid #0b2a5b;outline-offset:-14px;border-radius:6px;padding:44px 40px;text-align:center;color:#0b2a5b;position:relative}
+.cert-preview .cert-company{letter-spacing:.22em;text-transform:uppercase;font-size:13px;font-weight:700;color:#475569}
+.cert-preview .cert-award{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,4.5vw,44px);font-weight:600;margin:14px 0 4px;line-height:1.15}
+.cert-preview .cert-month{font-size:17px;font-weight:700;color:#b8860b;letter-spacing:.08em;text-transform:uppercase}
+.cert-preview .cert-presented{margin:22px 0 6px;color:#475569}
+.cert-preview .cert-name{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(30px,5vw,48px);font-weight:600;line-height:1.2;overflow-wrap:anywhere}
+.cert-preview .cert-achievement{max-width:560px;margin:16px auto 0;color:#334155;font-size:16px;overflow-wrap:anywhere}
+.cert-preview .cert-foot{display:flex;justify-content:space-between;gap:24px;margin-top:38px;text-align:left;font-size:14px}
+.cert-preview .cert-sig{border-top:1px solid #0b2a5b;padding-top:8px;min-width:180px}
+.cert-preview .cert-seal{width:74px;height:74px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f6d365,#b8860b);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:11px;letter-spacing:.06em;text-align:center;margin:0 auto;flex:0 0 auto}
+@media(max-width:640px){.cert-preview{padding:34px 22px}.cert-preview .cert-foot{flex-direction:column;align-items:center;text-align:center}}
+@media print{body.printing-cert *{visibility:hidden}body.printing-cert #cert-print-area,body.printing-cert #cert-print-area *{visibility:visible}body.printing-cert #cert-print-area{position:absolute;inset:0;margin:0}body.printing-cert .cert-preview{border-radius:0;min-height:96vh;display:flex;flex-direction:column;justify-content:center}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Employee of the Month Certificate 2027: Free Builder", "description": "Build an employee of the month certificate with name, month and one specific achievement. Preview it live, print on cardstock or download the PDF example.", "url": "https://hrtoolshub.com/employee-of-the-month-certificate/", "inLanguage": "en-US", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "Employee of the Month Certificate", "item": "https://hrtoolshub.com/employee-of-the-month-certificate/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should be on an employee of the month certificate?", "acceptedAnswer": {"@type": "Answer", "text": "Put six parts on it: the award title, the employee full name, the month and year, one specific achievement, the company name and the presenter signature. Add the team or role in a large company, and the date it was presented. If space is tight, shorten the achievement line before you drop it, because that line is what makes the award feel earned."}}, {"@type": "Question", "name": "What qualifies you for employee of the month?", "acceptedAnswer": {"@type": "Answer", "text": "Qualifying work is specific and visible in that month: a result beaten, a customer problem solved, a colleague trained, errors prevented or a process improved. Good programs publish two or three criteria in advance, such as customer impact, teamwork and reliability, and judge nominations against them. Turning up and being liked is not enough on its own."}}, {"@type": "Question", "name": "Is getting employee of the month a big deal?", "acceptedAnswer": {"@type": "Answer", "text": "It is a big deal when the reason is specific and the choice is trusted. A certificate that names a real achievement, signed by a manager and presented in front of the team, is something people keep and mention in reviews. It stops feeling like a big deal when the same names rotate, the wording is generic or nobody knows how the winner was chosen."}}, {"@type": "Question", "name": "What does employee of the month get you?", "acceptedAnswer": {"@type": "Answer", "text": "Usually a certificate, public recognition and sometimes a small reward such as a gift card, a preferred parking spot, a team lunch or extra time off. The lasting value is the documented achievement: it can support a performance review, a promotion case or a reference. Any cash reward is set by the employer, and payroll treats cash awards as taxable wages."}}, {"@type": "Question", "name": "What is a good appreciation message to write on a certificate?", "acceptedAnswer": {"@type": "Answer", "text": "Name the action and its effect in one sentence. For example: for rebuilding the returns process and clearing the holiday backlog in nine days, so customers got refunds faster. That beats a general line about hard work because only one person could have earned it. Keep it under about 25 words so it fits on two lines."}}, {"@type": "Question", "name": "What should I write for employee of the month?", "acceptedAnswer": {"@type": "Answer", "text": "Write the name, the month and one sentence that starts with for and names what the person did. Ask their closest colleague what changed because of them, keep the action and the result, and cut the adjectives. Read it aloud: if the line could describe anyone on the team, add one more detail until it could only describe the winner."}}, {"@type": "Question", "name": "How is the employee of the month chosen?", "acceptedAnswer": {"@type": "Answer", "text": "In a fair program, nominations come from colleagues and managers with a short reason, and a small group judges them against published criteria such as customer impact, teamwork and reliability. The reason is recorded next to the name, and that note becomes the wording on the certificate. Manager-only picks with no written reason are where popularity complaints start."}}, {"@type": "Question", "name": "Is employee of the month a good or bad idea?", "acceptedAnswer": {"@type": "Answer", "text": "It is a good idea when criteria are published, nominations carry evidence and it sits beside everyday thank-yous, so more than one person gets recognized. It turns bad when it is the only recognition, the same people keep winning, or visible work beats quiet work. In a team of 20, one winner a month means 19 people do not win, so fairness has to be designed in."}}, {"@type": "Question", "name": "What to say when you get employee of the month?", "acceptedAnswer": {"@type": "Answer", "text": "Keep it short and share the credit: thank the person who nominated you, name one colleague who helped, and say what you enjoyed about the work. For example, thank you, this was a team month, and Priya covered my queue while I rebuilt the returns process. Then stop. A short, specific thank-you lands better than a speech."}}, {"@type": "Question", "name": "Why should I nominate someone for employee of the month?", "acceptedAnswer": {"@type": "Answer", "text": "Nominating records good work that managers may never see, especially quiet work that prevents problems. A nomination with one concrete example also gives the certificate its wording, so the winner is honored for something real. If your program only hears from managers, it will keep rewarding the most visible people instead of the most deserving."}}, {"@type": "Question", "name": "What size should an employee of the month certificate be?", "acceptedAnswer": {"@type": "Answer", "text": "Use US Letter, 8.5 by 11 inches, in landscape for standard frames and office printers. Print at actual size, 100 percent, with narrow margins so the border is not clipped. Heavy cardstock around 80 to 110 lb feels noticeably more formal than copy paper and holds up in a frame."}}, {"@type": "Question", "name": "Can I make an employee of the month certificate in Word or PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Type the six parts into the builder on this page and print, or choose Save as PDF in the print dialog to keep a PDF copy. If you prefer Word, copy the wording lines from this page into a landscape Word document, set narrow margins, and use a large name line with a simple double border."}}, {"@type": "Question", "name": "Who should sign an employee of the month certificate?", "acceptedAnswer": {"@type": "Answer", "text": "The winner direct manager should sign it, and a second signature from a department head or owner adds weight in larger companies. Type the presenter name and title under the signature line so it stays readable later. A certificate signed by someone who knows the work means more than one signed only at the top."}}, {"@type": "Question", "name": "Should the certificate include a photo of the employee?", "acceptedAnswer": {"@type": "Answer", "text": "A photo is optional. It helps on a wall display or a team announcement, and many designs leave a round photo space beside the name. Ask the employee first, use a recent work photo they like, and skip it if they prefer privacy. The certificate itself works perfectly well with name, month and achievement alone."}}, {"@type": "Question", "name": "How do I announce the employee of the month winner?", "acceptedAnswer": {"@type": "Answer", "text": "Announce the name, the month and the specific reason together, in the team meeting and in writing the same day. Present the signed certificate in person where you can, and send a photo or PDF copy to remote teammates. Naming the reason in public teaches the whole team what good work looks like that month."}}]}]}</script>
+<script type="application/json" id="faq-data">[{"q": "What should be on an employee of the month certificate?", "a": "Put six parts on it: the award title, the employee full name, the month and year, one specific achievement, the company name and the presenter signature. Add the team or role in a large company, and the date it was presented. If space is tight, shorten the achievement line before you drop it, because that line is what makes the award feel earned."}, {"q": "What qualifies you for employee of the month?", "a": "Qualifying work is specific and visible in that month: a result beaten, a customer problem solved, a colleague trained, errors prevented or a process improved. Good programs publish two or three criteria in advance, such as customer impact, teamwork and reliability, and judge nominations against them. Turning up and being liked is not enough on its own."}, {"q": "Is getting employee of the month a big deal?", "a": "It is a big deal when the reason is specific and the choice is trusted. A certificate that names a real achievement, signed by a manager and presented in front of the team, is something people keep and mention in reviews. It stops feeling like a big deal when the same names rotate, the wording is generic or nobody knows how the winner was chosen."}, {"q": "What does employee of the month get you?", "a": "Usually a certificate, public recognition and sometimes a small reward such as a gift card, a preferred parking spot, a team lunch or extra time off. The lasting value is the documented achievement: it can support a performance review, a promotion case or a reference. Any cash reward is set by the employer, and payroll treats cash awards as taxable wages."}, {"q": "What is a good appreciation message to write on a certificate?", "a": "Name the action and its effect in one sentence. For example: for rebuilding the returns process and clearing the holiday backlog in nine days, so customers got refunds faster. That beats a general line about hard work because only one person could have earned it. Keep it under about 25 words so it fits on two lines."}, {"q": "What should I write for employee of the month?", "a": "Write the name, the month and one sentence that starts with for and names what the person did. Ask their closest colleague what changed because of them, keep the action and the result, and cut the adjectives. Read it aloud: if the line could describe anyone on the team, add one more detail until it could only describe the winner."}, {"q": "How is the employee of the month chosen?", "a": "In a fair program, nominations come from colleagues and managers with a short reason, and a small group judges them against published criteria such as customer impact, teamwork and reliability. The reason is recorded next to the name, and that note becomes the wording on the certificate. Manager-only picks with no written reason are where popularity complaints start."}, {"q": "Is employee of the month a good or bad idea?", "a": "It is a good idea when criteria are published, nominations carry evidence and it sits beside everyday thank-yous, so more than one person gets recognized. It turns bad when it is the only recognition, the same people keep winning, or visible work beats quiet work. In a team of 20, one winner a month means 19 people do not win, so fairness has to be designed in."}, {"q": "What to say when you get employee of the month?", "a": "Keep it short and share the credit: thank the person who nominated you, name one colleague who helped, and say what you enjoyed about the work. For example, thank you, this was a team month, and Priya covered my queue while I rebuilt the returns process. Then stop. A short, specific thank-you lands better than a speech."}, {"q": "Why should I nominate someone for employee of the month?", "a": "Nominating records good work that managers may never see, especially quiet work that prevents problems. A nomination with one concrete example also gives the certificate its wording, so the winner is honored for something real. If your program only hears from managers, it will keep rewarding the most visible people instead of the most deserving."}, {"q": "What size should an employee of the month certificate be?", "a": "Use US Letter, 8.5 by 11 inches, in landscape for standard frames and office printers. Print at actual size, 100 percent, with narrow margins so the border is not clipped. Heavy cardstock around 80 to 110 lb feels noticeably more formal than copy paper and holds up in a frame."}, {"q": "Can I make an employee of the month certificate in Word or PDF?", "a": "Yes. Type the six parts into the builder on this page and print, or choose Save as PDF in the print dialog to keep a PDF copy. If you prefer Word, copy the wording lines from this page into a landscape Word document, set narrow margins, and use a large name line with a simple double border."}, {"q": "Who should sign an employee of the month certificate?", "a": "The winner direct manager should sign it, and a second signature from a department head or owner adds weight in larger companies. Type the presenter name and title under the signature line so it stays readable later. A certificate signed by someone who knows the work means more than one signed only at the top."}, {"q": "Should the certificate include a photo of the employee?", "a": "A photo is optional. It helps on a wall display or a team announcement, and many designs leave a round photo space beside the name. Ask the employee first, use a recent work photo they like, and skip it if they prefer privacy. The certificate itself works perfectly well with name, month and achievement alone."}, {"q": "How do I announce the employee of the month winner?", "a": "Announce the name, the month and the specific reason together, in the team meeting and in writing the same day. Present the signed certificate in person where you can, and send a photo or PDF copy to remote teammates. Naming the reason in public teaches the whole team what good work looks like that month."}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HRToolsHub","url":"https://hrtoolshub.com/"}</script></head><body>
+<aside class="sidebar" aria-label="Site">
+<a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub<br>Hub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#builder" aria-current="page"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Award</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/></svg>Hours</a>
+</nav>
+<nav class="side-nav side-bottom"><button type="button" data-ask><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>Ask</button></nav>
+</aside>
+
+<main id="main"><div class="wrap">
+<div class="dashboard-top">
+<div class="greeting">
+<p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../pay-and-salary/">Pay &amp; Salary</a> &rsaquo; Employee of the Month Certificate</p>
+<p class="greet">Hello, <em>recognition maker</em></p>
+<p class="greeting-sub">Turn one good month of work into a certificate worth framing.</p>
+</div>
+<div class="top-tools">
+<div class="top-search"><form class="search" id="site-search" role="search">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="search-input" type="search" placeholder="Search pay tools and guides" aria-label="Search pay tools and guides" autocomplete="off">
+<button type="submit">Search</button></form>
+<div class="suggestions" id="suggestions" aria-label="Search suggestions"></div></div>
+<img class="avatar" src="../assets/hr-team-2.jpg" alt="HR team member" width="56" height="56">
+</div></div>
+
+<div class="hero-bento">
+<div class="featured-blob">
+<img src="../assets/hr-team-3.jpg" alt="Team celebrating an employee award at work" width="1200" height="800">
+<div class="featured-copy">
+<span class="eyebrow"><i></i>Recognition builder 2027</span>
+<h1>Employee of the Month Certificate</h1>
+<p class="answer">An employee of the month certificate is a recognition document that names one person, the month and year, and the specific work being honored. A strong certificate carries six parts: award title, employee name, month, one concrete achievement, company name and presenter signature. Build yours below, preview it live, then print it landscape on cardstock for framing or presentation.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Wording and print guidance checked 31 December 2026</p>
+<p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
+<div class="hero-actions"><a class="btn btn-primary" href="#builder">Build the certificate</a><a class="btn btn-glass" href="employee-of-the-month-certificate-one-example-guide.pdf" download>Free PDF example</a></div>
+</div>
+<div class="thumb-row"><img src="../assets/hr-team-1.jpg" alt="People at work" width="58" height="58"><img src="../assets/hr-team-2.jpg" alt="HR team at work" width="58" height="58"><img src="../assets/hr-team-4.jpg" alt="People celebrating together" width="58" height="58"><span>6 parts, 1 specific reason</span></div>
+</div>
+<div class="hero-side">
+<div class="pay-widget">
+<img src="../assets/hr-team-4.jpg" alt="" width="800" height="600">
+<div class="sun" aria-hidden="true"></div>
+<div class="pay-widget-copy"><small>This month winner</small>
+<strong id="hero-winner">Sarah Mitchell</strong>
+<span class="per"><span id="hero-month">January 2027</span> at <span id="hero-company">Northwind Retail</span></span><br>
+<span class="chip">Updates as you type</span></div>
+</div>
+<div class="next-card">
+<div class="next-head"><h3>Take it with you</h3><span class="tag" style="margin:0">Free PDF</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="People checking a certificate example" width="76" height="76">
+<div><strong>One filled example, one page</strong><span>A complete certificate with wording you can copy.</span></div></div>
+<a class="btn btn-primary" href="employee-of-the-month-certificate-one-example-guide.pdf" download>Download the free PDF</a>
+</div>
+</div>
+</div>
+
+<div class="stats" aria-label="Key certificate figures">
+<div class="stat"><strong>8.5 x 11 in</strong><span>US Letter landscape fits standard frames</span></div>
+<div class="stat"><strong>80 to 110 lb</strong><span>cardstock weight that feels formal</span></div>
+<div class="stat"><strong>6 parts</strong><span>title, name, month, achievement, company, signature</span></div>
+<div class="stat"><strong>25 words</strong><span>about the longest achievement line that fits well</span></div>
+</div>
+
+<nav class="shortcuts" aria-label="Contents">
+<a class="shortcut" href="#builder"><img src="../assets/hr-team-1.jpg" alt="Certificate builder" loading="lazy">Builder</a>
+<a class="shortcut" href="#wording"><img src="../assets/hr-team-2.jpg" alt="Certificate wording" loading="lazy">Wording</a>
+<a class="shortcut" href="#more-certificate-questions"><img src="../assets/hr-team-3.jpg" alt="More certificate questions" loading="lazy">More questions</a>
+<a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Questions" loading="lazy">Questions</a>
+</nav>
+
+<section class="section" id="builder">
+<div class="section-head"><div><span class="eyebrow"><i></i>Free tool</span>
+<h2 style="margin-top:14px">Employee of the month certificate template: build and print yours</h2>
+<p>Type the employee name, company, month, achievement and presenter. The certificate preview updates as you type, ready to print landscape or save as a PDF from the print dialog. Nothing you type is stored or sent anywhere.</p></div>
+<a class="btn btn-soft" href="employee-of-the-month-certificate-one-example-guide.pdf" download>Free PDF example</a></div>
+<div class="calc-shell" style="grid-template-columns:1fr">
+<div class="calc-card">
+<div class="calc-form"><h3>Your certificate details</h3>
+<p class="note">The achievement line does the real work: name one action and its result, starting with the word for. Keep it under about 25 words.</p>
+<div class="presets" aria-label="Examples">
+<button type="button" data-preset="0">Customer service</button>
+<button type="button" data-preset="1">Teamwork</button>
+<button type="button" data-preset="2">Sales result</button>
+</div>
+<div class="field"><label for="c-name">Employee name</label><div class="input-wrap"><input id="c-name" type="text" value="Sarah Mitchell" autocomplete="off" aria-describedby="c-error"></div></div>
+<div class="field"><label for="c-company">Company or team</label><div class="input-wrap"><input id="c-company" type="text" value="Northwind Retail" autocomplete="off"></div></div>
+<div class="field"><label for="c-month">Month and year</label><div class="input-wrap"><input id="c-month" type="text" value="January 2027" autocomplete="off"></div></div>
+<div class="field"><label for="c-achievement">Achievement, one specific sentence</label><div class="input-wrap"><textarea id="c-achievement" rows="3" style="width:100%;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff;font-family:inherit;resize:vertical">for rebuilding the holiday returns process and clearing the backlog in nine days, so customers got their refunds faster</textarea></div></div>
+<div class="field"><label for="c-presenter">Presenter name and title</label><div class="input-wrap"><input id="c-presenter" type="text" value="James Carter, Store Manager" autocomplete="off"></div></div>
+<p class="fineprint" id="c-error" role="alert" hidden style="color:#b91c1c;font-weight:700"></p>
+<p class="fineprint">Spell the name exactly as the employee writes it, and read it back letter by letter before printing. That is the line people photograph and keep.</p>
+<p style="margin-top:14px"><button class="btn btn-primary" type="button" id="c-print">Print the certificate</button> <button class="btn btn-soft" type="button" id="c-copy">Copy the wording</button></p>
+</div>
+<div id="cert-print-area"><div class="cert-preview" aria-live="polite">
+<div class="cert-company" id="p-company">Northwind Retail</div>
+<div class="cert-award">Employee of the Month</div>
+<div class="cert-month" id="p-month">January 2027</div>
+<p class="cert-presented">This certificate is proudly presented to</p>
+<div class="cert-name" id="p-name">Sarah Mitchell</div>
+<p class="cert-achievement" id="p-achievement">for rebuilding the holiday returns process and clearing the backlog in nine days, so customers got their refunds faster</p>
+<div class="cert-foot"><div class="cert-sig"><strong id="p-presenter">James Carter, Store Manager</strong><br>Presenter</div><div class="cert-seal">EMPLOYEE<br>OF THE<br>MONTH</div><div class="cert-sig"><strong id="p-date">January 2027</strong><br>Month of award</div></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<section class="section" id="wording">
+<div class="section-head"><div><span class="eyebrow"><i></i>Wording that sounds earned</span>
+<h2 style="margin-top:14px">Employee of the month certificate wording that sounds earned</h2>
+<p>Generic praise could describe anyone. Earned wording names what the person did and what changed because of it. Copy a line, change the details, and paste it into the builder above.</p></div></div>
+<img class="banner" src="../assets/hr-team-4.jpg" alt="Team applauding a colleague at work" loading="lazy">
+<div class="table-scroll"><table><thead><tr><th>Kind of work</th><th>Achievement line to copy and adapt</th></tr></thead><tbody>
+<tr><td>Customer service</td><td>for turning three of our hardest complaints into repeat customers this month</td></tr>
+<tr><td>Teamwork</td><td>for training two new colleagues while carrying a full workload of her own</td></tr>
+<tr class="hl"><td>Sales</td><td>for beating the monthly sales target by 18 percent and helping two teammates beat theirs</td></tr>
+<tr><td>Warehouse</td><td>for packing 1,200 orders this month without a single mis-shipment</td></tr>
+<tr><td>Office and admin</td><td>for keeping the whole office on schedule through our busiest month of the year</td></tr>
+<tr><td>Reliability</td><td>for covering every short-staffed shift this month and keeping service running</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">Change the numbers, the team and the month to fit your workplace. A line with a real number or a named result always reads as earned.</p>
+<div class="split" style="margin-top:18px">
+<div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People comparing award wording" loading="lazy">
+<h3>Certificate of recognition wording for a formal award</h3>
+<p>For a formal office, head the certificate Certificate of Recognition, then Employee of the Month with the month and year under it. Follow with proudly presented to, the name in large type, and the achievement sentence. Close with the company name, the date and the manager signature. The builder above follows that order, so the printed page already reads formally.</p>
+<h3>Employee appreciation certificate wording for everyday thanks</h3>
+<p>Appreciation wording is warmer and shorter, and it does not need a month. Thank the person for one named act: for staying late to help a new starter finish her first week with confidence. Use appreciation certificates between monthly awards, so recognition is not limited to one winner twelve times a year.</p></div>
+<div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Colleagues sharing credit at work" loading="lazy">
+<h3>Best employee of the month wording, and staff member of the month</h3>
+<p>Best Employee of the Month suits sales and field teams where results are ranked. Staff Member of the Month fits schools, care settings and support teams where employee sounds cold. The six parts stay the same whichever title you choose: title, name, month, achievement, company and signature.</p>
+<h3>Employee of the month plaque wording for a wall board</h3>
+<p>A plaque needs far fewer words than a certificate. One plate per month with the month, the name and a five-word reason is enough: January 2027, Sarah Mitchell, rebuilt the returns process. Keep the full achievement sentence on the certificate the winner takes home, and the short line on the wall where everyone walks past.</p></div>
+</div>
+</section>
+
+<section class="section" id="print">
+<div class="section-head"><div><span class="eyebrow"><i></i>Print checks</span>
+<h2 style="margin-top:14px">Free printable employee of the month certificate: size, paper, print checks</h2>
+<p>Three checks before you print save the reprint: size, paper and spelling. Work through them in order.</p></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Checking print settings" loading="lazy"><span class="tag">Size</span><h3>Print landscape at actual size</h3><p>Set US Letter, 8.5 by 11 inches, landscape, at 100 percent actual size with narrow margins. Fit-to-page shrinking is what clips certificate borders and makes the name look small in the frame.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Paper and desk supplies" loading="lazy"><span class="tag">Paper</span><h3>Cardstock beats copy paper</h3><p>Heavy cardstock around 80 to 110 lb feels formal, takes ink well and stays flat in a frame. Cream or white stock suits a gold and navy design. Test one sheet first if your printer struggles with thick stock.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Reviewing names before printing" loading="lazy"><span class="tag">Spelling</span><h3>Read the name letter by letter</h3><p>Check the employee name spelling, the month and the presenter title out loud before the final print. A misspelled name is the one error that turns a proud moment into an awkward one, and it is free to catch.</p></div>
+</div>
+<div class="map-panel" style="margin-top:18px"><h3>Employee of the month certificate PDF and Word format</h3>
+<p>To keep a PDF, press Print the certificate above and choose Save as PDF in the print dialog; the file matches the preview exactly. To edit in Word instead, copy the wording with the copy button, paste it into a landscape Word document with narrow margins, center the text, make the name the largest line and add a simple double border. Either route gives you the same six parts: title, name, month, achievement, company and signature.</p></div>
+</section>
+
+<section class="section" id="choosing">
+<div class="section-head"><div><span class="eyebrow"><i></i>Fair choosing</span>
+<h2 style="margin-top:14px">Employee of the month award: choose a winner people trust</h2>
+<p>The certificate is the easy part. Trust comes from how the winner is picked, and it is built before the first award, not after the first complaint.</p></div></div>
+<div class="split">
+<div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-2.jpg" alt="HR team setting award criteria" loading="lazy">
+<p>Publish two or three criteria and keep them all year: customer impact, teamwork and reliability work in most workplaces. Collect nominations from colleagues as well as managers, each with a short reason, by a fixed date such as the 25th. Judge the reasons against the criteria, record why the winner won, and use that recorded reason as the achievement line. When anyone asks how the winner was chosen, you can show the criteria and the reason.</p>
+<p>Rotate judges if you can, and look across shifts, sites and remote staff, not only the people who sit near the manager. Quiet work that prevents problems rarely gets nominated unless colleagues are asked directly, so ask them.</p></div>
+<div class="card prose" style="padding:34px"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Team discussing fair recognition" loading="lazy">
+<h3>What if the same person keeps winning?</h3>
+<p>Let them win when the evidence says so, but widen the lens: add a team award, recognize runners-up by name, and thank people specifically between monthly awards. Do not rotate the award so everyone gets a turn, because the team spots that at once and the certificate stops meaning anything. Fair criteria plus everyday thanks keep one strong winner from discouraging everyone else.</p></div>
+</div>
+</section>
+
+<section class="section" id="common-mistakes">
+<div class="section-head"><div><span class="eyebrow"><i></i>Avoid these</span>
+<h2 style="margin-top:14px">Common mistakes</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Blank certificate on a desk" loading="lazy"><span class="tag">Generic wording</span><h3>Writing hard worker and great attitude</h3><p>That line could describe anyone, so it honors no one. Replace traits with an action and a result: what they did, and what changed. One specific sentence is the whole difference between a keepsake and a formality.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="People reviewing a shortlist" loading="lazy"><span class="tag">No criteria</span><h3>Picking the winner with no written reason</h3><p>Without published criteria and a recorded reason, the award reads as a popularity contest, and visible work beats quiet work every month. Write the reason down; it becomes the certificate wording and your answer to questions.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Team working late at desks" loading="lazy"><span class="tag">Rotation</span><h3>Taking turns so everyone wins once</h3><p>Rotation feels kind and destroys the award. The team learns the real criterion is the calendar. Keep the standard, add team recognition and everyday thanks, and let the monthly certificate stay earned.</p></div>
+</div>
+</section>
+
+<section class="section" id="problems">
+<div class="section-head"><div><span class="eyebrow"><i></i>Real problems</span>
+<h2 style="margin-top:14px">Certificate problems people run into</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Employee reviewing an award" loading="lazy"><span class="tag">Popularity</span><h3>It feels like a popularity contest</h3><p>The fix is evidence: nominations with a concrete example, judged against published criteria, with the reason announced. When the reason is public and specific, even people who did not win can see why the winner did.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Remote colleagues on a call" loading="lazy"><span class="tag">Remote staff</span><h3>Remote and night-shift staff never win</h3><p>Managers nominate who they see. Open nominations to colleagues, ask shift leads directly, and judge written reasons rather than impressions. Present the certificate on the team call and post the PDF copy the same day.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Framed certificate on a wall" loading="lazy"><span class="tag">No reward</span><h3>A certificate alone feels thin</h3><p>Pair it with something tangible: a gift card, a team lunch, first pick of shifts or an hour off. The certificate documents the achievement; the small reward marks the moment. Either one alone works less well than both together.</p></div>
+</div>
+</section>
+
+<section class="section" id="more-certificate-questions">
+<div class="section-head"><div><span class="eyebrow"><i></i>More questions</span>
+<h2 style="margin-top:14px">More employee of the month questions</h2></div></div>
+<div class="bento"><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Team congratulating a colleague" loading="lazy"><span class="tag">On the certificate</span><h3>What should be on an employee of the month certificate?</h3><p>Six parts: award title, full name, month and year, one specific achievement, company name and presenter signature. Add team or role in a large company. Shorten the achievement line before dropping it, because that line proves the award was earned.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="HR team reviewing nominations" loading="lazy"><span class="tag">Qualifying</span><h3>What qualifies you for employee of the month?</h3><p>Specific work in that month: a result beaten, a customer rescued, a colleague trained, errors prevented. Fair programs publish two or three criteria, such as customer impact, teamwork and reliability, and judge every nomination against them.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Certificate and paperwork on a desk" loading="lazy"><span class="tag">Worth it</span><h3>Is getting employee of the month a big deal?</h3><p>Yes, when the reason is specific and the choice is trusted. A signed certificate naming a real achievement is kept, framed and mentioned in reviews. It fades when names rotate, wording is generic or nobody knows how the winner was picked.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="People celebrating at work" loading="lazy"><span class="tag">The reward</span><h3>What does employee of the month get you?</h3><p>A certificate, public recognition and sometimes a gift card, parking spot, team lunch or extra time off. The lasting value is the documented achievement for reviews and promotion cases. Cash awards are set by the employer and taxed as wages.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Writing a thank you note" loading="lazy"><span class="tag">Appreciation message</span><h3>What is a good appreciation message to write on a certificate?</h3><p>Name the action and its effect: for rebuilding the returns process and clearing the holiday backlog in nine days, so customers got refunds faster. One sentence, under about 25 words, that only this person could have earned.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Manager writing an award line" loading="lazy"><span class="tag">What to write</span><h3>What should I write for employee of the month?</h3><p>Name, month, and one sentence starting with for. Ask their closest colleague what changed because of them, keep action and result, cut adjectives. If the line could describe anyone, add one more detail.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Team discussing nominations" loading="lazy"><span class="tag">Choosing</span><h3>How is the employee of the month chosen?</h3><p>Nominations from colleagues and managers, each with a short reason, judged against published criteria. The recorded reason becomes the certificate wording. Manager-only picks with no written reason are where popularity complaints start.</p></div></div>
+</section>
+
+<section class="section" id="examples">
+<div class="section-head"><div><span class="eyebrow"><i></i>Worked examples</span>
+<h2 style="margin-top:14px">Three certificates written step by step</h2></div></div>
+<div class="grid g3">
+<div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Writing a customer service award" loading="lazy"><span class="tag">Customer service</span><h3>Sarah Mitchell, January 2027</h3><p>Step 1: ask her closest colleague what changed. Step 2: keep the action, rebuilt the returns process, and the result, backlog cleared in nine days. Step 3: start with for and cut adjectives. Step 4: add company, month and manager signature, then print on cardstock.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Writing a teamwork award" loading="lazy"><span class="tag">Teamwork</span><h3>David Osei, February 2027</h3><p>Step 1: note the evidence, two new starters trained. Step 2: add the cost he carried, his own full queue. Step 3: write for training two new colleagues while carrying a full workload. Step 4: sign as team lead and present it in the team meeting.</p></div>
+<div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Writing a sales award" loading="lazy"><span class="tag">Sales result</span><h3>Maria Gomez, March 2027</h3><p>Step 1: take the number from the sales report, 18 percent over target. Step 2: add how she helped others, two teammates over target too. Step 3: one sentence with both facts. Step 4: present with the gift card so the moment and the document match.</p></div>
+</div>
+</section>
+
+<section class="section" id="related">
+<div class="section-head"><div><span class="eyebrow"><i></i>Keep going</span>
+<h2 style="margin-top:14px">Related pages</h2></div></div>
+<div class="grid g2">
+<div class="card"><img src="../assets/hr-team-4.jpg" alt="Team building engagement at work" loading="lazy"><h3><a href="../employee-engagement-ideas/">Employee Engagement Ideas</a></h3><p>Practical ways to keep a team involved between monthly awards.</p></div>
+<div class="card"><img src="../assets/hr-team-1.jpg" alt="Reviewing sales performance together" loading="lazy"><h3><a href="../sales-performance-review-questions/">Sales Performance Review Questions</a></h3><p>Questions to review quota, pipeline and results fairly.</p></div>
+<div class="card"><img src="../assets/hr-team-2.jpg" alt="Writing performance review wording" loading="lazy"><h3><a href="../performance-review-phrases/">Performance Review Phrases</a></h3><p>Ready wording for strengths, growth areas and achievements.</p></div>
+<div class="card"><img src="../assets/hr-team-5.jpg" alt="Interview conversation at work" loading="lazy"><h3><a href="../questions-to-ask-interviewee/">Questions to Ask an Interviewee</a></h3><p>Interview questions that reveal how a candidate really works.</p></div>
+</div>
+</section>
+
+<section class="section" id="faq" style="padding-bottom:8px">
+<div class="section-head"><div><span class="eyebrow"><i></i>Questions</span>
+<h2 style="margin-top:14px">Frequently asked questions</h2></div></div>
+<div class="faq-grid">
+<div class="faq-side"><img src="../assets/hr-team-2.jpg" alt="HR team answering questions" loading="lazy">
+<div class="card"><h3>Sources</h3><p>Wording lines and print guidance written and checked on this page, 31 December 2026. Print size and paper: US Letter 8.5 by 11 inches landscape for standard frames, cardstock around 80 to 110 lb. This certificate is a workplace recognition document; it is not a qualification, licence or official credential, and any cash award is set and taxed by the employer as wages.</p>
+<p style="margin-top:14px"><a class="btn btn-primary" href="employee-of-the-month-certificate-one-example-guide.pdf" download>Download the free one example PDF</a></p></div></div>
+<div class="faq"><details><summary>What should be on an employee of the month certificate?</summary><p>Put six parts on it: the award title, the employee full name, the month and year, one specific achievement, the company name and the presenter signature. Add the team or role in a large company, and the date it was presented. If space is tight, shorten the achievement line before you drop it, because that line is what makes the award feel earned.</p></details><details><summary>What qualifies you for employee of the month?</summary><p>Qualifying work is specific and visible in that month: a result beaten, a customer problem solved, a colleague trained, errors prevented or a process improved. Good programs publish two or three criteria in advance, such as customer impact, teamwork and reliability, and judge nominations against them. Turning up and being liked is not enough on its own.</p></details><details><summary>Is getting employee of the month a big deal?</summary><p>It is a big deal when the reason is specific and the choice is trusted. A certificate that names a real achievement, signed by a manager and presented in front of the team, is something people keep and mention in reviews. It stops feeling like a big deal when the same names rotate, the wording is generic or nobody knows how the winner was chosen.</p></details><details><summary>What does employee of the month get you?</summary><p>Usually a certificate, public recognition and sometimes a small reward such as a gift card, a preferred parking spot, a team lunch or extra time off. The lasting value is the documented achievement: it can support a performance review, a promotion case or a reference. Any cash reward is set by the employer, and payroll treats cash awards as taxable wages.</p></details><details><summary>What is a good appreciation message to write on a certificate?</summary><p>Name the action and its effect in one sentence. For example: for rebuilding the returns process and clearing the holiday backlog in nine days, so customers got refunds faster. That beats a general line about hard work because only one person could have earned it. Keep it under about 25 words so it fits on two lines.</p></details><details><summary>What should I write for employee of the month?</summary><p>Write the name, the month and one sentence that starts with for and names what the person did. Ask their closest colleague what changed because of them, keep the action and the result, and cut the adjectives. Read it aloud: if the line could describe anyone on the team, add one more detail until it could only describe the winner.</p></details><details><summary>How is the employee of the month chosen?</summary><p>In a fair program, nominations come from colleagues and managers with a short reason, and a small group judges them against published criteria such as customer impact, teamwork and reliability. The reason is recorded next to the name, and that note becomes the wording on the certificate. Manager-only picks with no written reason are where popularity complaints start.</p></details><details><summary>Is employee of the month a good or bad idea?</summary><p>It is a good idea when criteria are published, nominations carry evidence and it sits beside everyday thank-yous, so more than one person gets recognized. It turns bad when it is the only recognition, the same people keep winning, or visible work beats quiet work. In a team of 20, one winner a month means 19 people do not win, so fairness has to be designed in.</p></details><details><summary>What to say when you get employee of the month?</summary><p>Keep it short and share the credit: thank the person who nominated you, name one colleague who helped, and say what you enjoyed about the work. For example, thank you, this was a team month, and Priya covered my queue while I rebuilt the returns process. Then stop. A short, specific thank-you lands better than a speech.</p></details><details><summary>Why should I nominate someone for employee of the month?</summary><p>Nominating records good work that managers may never see, especially quiet work that prevents problems. A nomination with one concrete example also gives the certificate its wording, so the winner is honored for something real. If your program only hears from managers, it will keep rewarding the most visible people instead of the most deserving.</p></details><details><summary>What size should an employee of the month certificate be?</summary><p>Use US Letter, 8.5 by 11 inches, in landscape for standard frames and office printers. Print at actual size, 100 percent, with narrow margins so the border is not clipped. Heavy cardstock around 80 to 110 lb feels noticeably more formal than copy paper and holds up in a frame.</p></details><details><summary>Can I make an employee of the month certificate in Word or PDF?</summary><p>Yes. Type the six parts into the builder on this page and print, or choose Save as PDF in the print dialog to keep a PDF copy. If you prefer Word, copy the wording lines from this page into a landscape Word document, set narrow margins, and use a large name line with a simple double border.</p></details><details><summary>Who should sign an employee of the month certificate?</summary><p>The winner direct manager should sign it, and a second signature from a department head or owner adds weight in larger companies. Type the presenter name and title under the signature line so it stays readable later. A certificate signed by someone who knows the work means more than one signed only at the top.</p></details><details><summary>Should the certificate include a photo of the employee?</summary><p>A photo is optional. It helps on a wall display or a team announcement, and many designs leave a round photo space beside the name. Ask the employee first, use a recent work photo they like, and skip it if they prefer privacy. The certificate itself works perfectly well with name, month and achievement alone.</p></details><details><summary>How do I announce the employee of the month winner?</summary><p>Announce the name, the month and the specific reason together, in the team meeting and in writing the same day. Present the signed certificate in person where you can, and send a photo or PDF copy to remote teammates. Naming the reason in public teaches the whole team what good work looks like that month.</p></details></div>
+</div>
+</section>
+</div></main>
+
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/raise-calculator/" style="color:#dbeafe">Raise Calculator</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+<nav class="mobile-nav" aria-label="Site">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#builder"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Award</a>
+<a href="#faq"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>FAQ</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+</nav>
+
+<button class="mascot-btn" type="button" data-ask aria-label="Ask the HRToolsHub guide">Ask guide</button>
+<div class="mascot-panel" role="dialog" aria-label="HRToolsHub page guide"><h3>Page guide</h3>
+<p class="note">Answers come only from this page. If the answer is not here, the guide will say so.</p>
+<div class="ans" id="mascot-ans">Ask a question about this page, or tap a suggestion.</div>
+<input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question">
+<p style="margin-top:14px"><button class="btn btn-primary" type="button" id="mascot-go" style="min-height:44px">Ask</button></p>
+<div><button class="chip-btn" type="button">What should be on an employee of the month certificate?</button><button class="chip-btn" type="button">What size should an employee of the month certificate be?</button><button class="chip-btn" type="button">How is the employee of the month chosen?</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.'))}else{prompt('Copy this link:',location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the direct answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel');
+document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>panel.classList.toggle('open')));
+function askMascot(q){const box=document.getElementById('mascot-ans');const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many']);const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2&&!stop.has(w));let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(f.q.toLowerCase().replace(/,/g,'').includes(w))s+=2;if(f.a.toLowerCase().replace(/,/g,'').includes(w))s+=1});if(s>score){score=s;best=f}});box.textContent=(best&&score>=4)?best.a:"I do not know that from this page. Please check the FAQ section below."}
+document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+const PAGES=[['Employee of the Month Certificate','#builder','This page'],['Certificate builder','#builder','Tool'],['Certificate wording','#wording','Guide'],['Print checks','#print','Guide'],['Choose a winner','#choosing','Guide'],['More certificate questions','#more-certificate-questions','Questions'],['Frequently asked questions','#faq','Questions'],['Employee Engagement Ideas','../employee-engagement-ideas/','Guide'],['Sales Performance Review Questions','../sales-performance-review-questions/','Guide'],['Performance Review Phrases','../performance-review-phrases/','Guide'],['Questions to Ask an Interviewee','../questions-to-ask-interviewee/','Guide']];
+const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
+function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
+sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
+document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try certificate, wording or questions.')});
+
+
+const PRESETS=[
+['Sarah Mitchell','Northwind Retail','January 2027','for rebuilding the holiday returns process and clearing the backlog in nine days, so customers got their refunds faster','James Carter, Store Manager'],
+['David Osei','Brightpath Logistics','February 2027','for training two new colleagues while carrying a full workload of his own','Amara Lewis, Team Lead'],
+['Maria Gomez','Summit Sales Group','March 2027','for beating the monthly sales target by 18 percent and helping two teammates beat theirs','Tom Becker, Sales Director']];
+const FIELDS=['c-name','c-company','c-month','c-achievement','c-presenter'];
+function val(id,fallback){const v=document.getElementById(id).value.trim();return v||fallback}
+function certUpdate(){
+document.getElementById('p-name').textContent=val('c-name','Employee Name');
+document.getElementById('p-company').textContent=val('c-company','Company Name');
+document.getElementById('p-month').textContent=val('c-month','Month 2027');
+document.getElementById('p-date').textContent=val('c-month','Month 2027');
+document.getElementById('p-achievement').textContent=val('c-achievement','for outstanding work this month');
+document.getElementById('p-presenter').textContent=val('c-presenter','Presenter Name, Title');
+document.getElementById('hero-winner').textContent=val('c-name','Employee Name');
+document.getElementById('hero-month').textContent=val('c-month','Month 2027');
+document.getElementById('hero-company').textContent=val('c-company','Company Name');
+const missing=[];if(!document.getElementById('c-name').value.trim())missing.push('employee name');if(!document.getElementById('c-company').value.trim())missing.push('company');if(!document.getElementById('c-month').value.trim())missing.push('month');
+const err=document.getElementById('c-error');
+if(missing.length){err.textContent='Add the '+missing.join(', ')+' before printing, or the certificate will show placeholder text.';err.hidden=false}else{err.textContent='';err.hidden=true}
+}
+FIELDS.forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(b=>b.classList.remove('active'));certUpdate()}));
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=PRESETS[+b.dataset.preset];FIELDS.forEach((id,i)=>document.getElementById(id).value=v[i]);document.querySelectorAll('[data-preset]').forEach(x=>x.classList.toggle('active',x===b));certUpdate()}));
+document.getElementById('c-print').addEventListener('click',()=>{certUpdate();document.body.classList.add('printing-cert');window.print()});
+window.addEventListener('afterprint',()=>document.body.classList.remove('printing-cert'));
+document.getElementById('c-copy').addEventListener('click',()=>{
+const text=val('c-company','Company Name')+'\nEmployee of the Month, '+val('c-month','Month 2027')+'\nThis certificate is proudly presented to '+val('c-name','Employee Name')+'\n'+val('c-achievement','for outstanding work this month')+'\nPresented by '+val('c-presenter','Presenter Name, Title');
+if(navigator.clipboard){navigator.clipboard.writeText(text).then(()=>showToast('Wording copied.'))}else{prompt('Copy this wording:',text)}});
+certUpdate();
+</script>
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
+</script>
+</body></html>
