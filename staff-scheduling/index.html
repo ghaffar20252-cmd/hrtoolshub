@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staff Scheduling 2027: Methods, Tools and Fair Rotas</title><meta name="description" content="Staff scheduling guide for 2027: fixed, rotating, flexible and demand driven methods, fair shift patterns, verified tools and a free weekly rota builder.">
+<link rel="canonical" href="https://hrtoolshub.com/staff-scheduling/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Staff Scheduling 2027: Methods, Tools and Fair Rotas", "description": "Staff scheduling guide for 2027: fixed, rotating, flexible and demand driven methods, fair shift patterns, verified tools and a free weekly rota builder.", "url": "https://hrtoolshub.com/staff-scheduling/", "inLanguage": "en-US", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "HRToolsHub"}, "publisher": {"@type": "Organization", "name": "HRToolsHub"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Staff Scheduling", "item": "https://hrtoolshub.com/staff-scheduling/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does staff scheduling mean?", "acceptedAnswer": {"@type": "Answer", "text": "Staff scheduling means assigning employees to specific shifts, days, roles and locations so the right number of people with the right skills are working at each hour. It also covers availability, time off, swaps, reminders and the hours that later feed payroll."}}, {"@type": "Question", "name": "What are the main staff scheduling methods?", "acceptedAnswer": {"@type": "Answer", "text": "The four common methods are fixed scheduling with repeating shifts, rotating scheduling that cycles people through shifts, flexible scheduling built around availability, and demand driven scheduling matched to forecast customer volume. Many teams combine them, for example a fixed core with flexible cover for peaks."}}, {"@type": "Question", "name": "How far in advance should a schedule be published?", "acceptedAnswer": {"@type": "Answer", "text": "Publish as early as your operation allows and keep a fixed publication day. Some state and city predictive scheduling laws require advance notice for covered employers, often 14 days, so check the rule where you operate. Earlier notice usually means fewer swap requests and fewer surprises."}}, {"@type": "Question", "name": "Is there a federal law on how schedules must be set?", "acceptedAnswer": {"@type": "Answer", "text": "The U.S. Department of Labor states the Fair Labor Standards Act has no provisions on scheduling employees apart from certain child labor rules. Federal law mainly governs pay for hours worked, while some states and cities add advance notice, rest and predictability pay rules."}}, {"@type": "Question", "name": "When does overtime apply to scheduled hours?", "acceptedAnswer": {"@type": "Answer", "text": "For covered nonexempt employees, federal overtime is due at not less than time and one half the regular rate for hours worked over 40 in a workweek. Hours cannot be averaged over two weeks to avoid overtime, and state rules may be stricter."}}, {"@type": "Question", "name": "What is a fair way to share weekend and night shifts?", "acceptedAnswer": {"@type": "Answer", "text": "Count them. Track weekend, night, holiday and closing shifts per person over a rolling period, rotate unpopular shifts by a written rule, and let people see the counts. Fairness that is visible causes far fewer arguments than fairness that is only promised."}}, {"@type": "Question", "name": "What is a clopening and why avoid it?", "acceptedAnswer": {"@type": "Answer", "text": "A clopening is when the same employee closes late at night and opens early the next morning. It cuts rest, raises error and absence risk, and some local scheduling laws require a minimum rest gap or extra pay. Avoid it in the rota unless the employee truly volunteers and rules allow it."}}, {"@type": "Question", "name": "How many staff do I need per shift?", "acceptedAnswer": {"@type": "Answer", "text": "Start from demand by hour, such as orders, patients, calls or footfall, then add cover for breaks, absence and training. The builder on this page turns staff needed per shift, shifts per day and shift length into weekly labor hours and an estimated cost."}}, {"@type": "Question", "name": "What is the difference between staff scheduling and workforce management?", "acceptedAnswer": {"@type": "Answer", "text": "Staff scheduling is the rota itself: who works when. Workforce management is wider and can include forecasting demand, time and attendance, absence, compliance checks and payroll export. Scheduling tools often sit inside a workforce management suite."}}, {"@type": "Question", "name": "Are there free staff scheduling apps?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Homebase, Sling, Connecteam and 7shifts publish free plans with user, location or feature limits, checked on 31 December 2026. Check whether the free plan includes the time clock, availability and swap approvals you need before moving your team."}}, {"@type": "Question", "name": "Which staff scheduling tool fits a small team?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your limit. A single location with up to 10 employees can start on Homebase Basic at no cost, Sling free covers up to 30 users for scheduling and messaging, and teams already on Microsoft Teams can use Shifts with a Teams license. Compare limits, not slogans."}}, {"@type": "Question", "name": "How do shift swaps work without chaos?", "acceptedAnswer": {"@type": "Answer", "text": "Use one route: the employee requests a swap or offers the shift, a qualified teammate accepts, and a manager approves before the rota changes. Rules should check skills, rest gaps, weekly hours and overtime before approval, not after payroll runs."}}, {"@type": "Question", "name": "How do I stop one call out from breaking the day?", "acceptedAnswer": {"@type": "Answer", "text": "Schedule a small buffer above the bare minimum on critical shifts, keep a standby or on call list that people agreed to, cross train for key roles, and use open shifts that qualified staff can claim fast. A rota staffed for a perfect day fails on a normal day."}}, {"@type": "Question", "name": "Does staff scheduling software handle payroll?", "acceptedAnswer": {"@type": "Answer", "text": "Some tools export approved hours to payroll providers, some sell payroll as an add on, and some only produce timesheets. Ask exactly which payroll system connects, who files taxes, and how overtime, tips and break deductions are handled."}}, {"@type": "Question", "name": "How do I calculate weekly labor cost from a rota?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply scheduled labor hours by the hourly rate for a first estimate, then add overtime premiums, payroll taxes, benefits and any predictability pay your location requires. The builder on this page shows the straight time estimate and flags hours over 40 per employee."}}]}]}</script>
+<style>:root{--white:#fff;--ice:#f4f8ff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--green:#10b981;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--shadow-soft:12px 12px 30px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.88);--radius:28px;--max:1320px;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.skip{position:absolute;left:16px;top:-60px;z-index:120;background:var(--navy);color:#fff;padding:10px 14px;border-radius:10px}
+.skip:focus{top:12px}
+.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0;letter-spacing:-.02em}
+h2{font-family:Fraunces,Georgia,serif;font-size:clamp(30px,3.6vw,44px);font-weight:600;margin:16px 0 14px;max-width:900px}
+h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:20px;font-weight:700;margin-bottom:8px}
+p{margin:0 0 14px}
+.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.eyebrow.light{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4);color:#fff}
+.chip{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.22)}
+.btn-secondary{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+.btn-glass{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.text-link{color:var(--blue);font-weight:700;white-space:nowrap}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin-bottom:14px}
+.icon-btn{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.95);background:var(--card);color:var(--navy);display:grid;place-items:center;box-shadow:var(--shadow-soft)}
+/* Sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:90;background:rgba(255,253,249,.86);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:14px 14px 34px rgba(174,156,128,.22),-10px -10px 26px rgba(255,255,255,.9);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:13px;text-align:center;line-height:1.1;margin-bottom:12px}
+.side-logo:hover{text-decoration:none}
+.side-logo svg{width:34px;height:24px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700}
+.side-nav a:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* Dashboard top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.crumbs{margin:8px 0 0;color:#68758a;font-size:15px}
+.crumbs a{color:#68758a;font-weight:600}
+.top-tools{display:flex;align-items:center;gap:14px}
+.top-search{position:relative;width:min(430px,38vw)}
+.search{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search input::placeholder{color:#94a3b8}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 24px 50px rgba(11,42,91,.16);padding:8px;display:none;z-index:60}
+.suggestions.open{display:block}
+.suggestions button{width:100%;text-align:left;border:0;background:#fff;padding:11px 13px;border-radius:12px;color:var(--navy);display:flex;justify-content:space-between;gap:16px;font-weight:600}
+.suggestions button:hover{background:var(--ice)}
+.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+.hamburger{display:none}
+/* Hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:640px;overflow:hidden;border-radius:34% 66% 30% 70% / 11% 16% 13% 15%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.92) 0%,rgba(11,42,91,.66) 48%,rgba(11,42,91,.08) 82%)}
+.featured-copy{position:relative;z-index:2;max-width:680px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(46px,5.4vw,74px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px}
+.answer{font-size:17.5px;line-height:1.65;color:#eaf2ff;max-width:600px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.14);color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.28)}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:40px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{width:42px;height:42px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:800}
+.hero-side{display:grid;gap:24px}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 22% 26% 20% 24%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.20);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.10),rgba(11,42,91,.74))}
+.sun{position:absolute;z-index:2;right:42px;top:36px;width:76px;height:76px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:34px;right:34px;bottom:32px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.02em;color:#dbeafe}
+.pay-widget-copy strong{display:block;font-family:Fraunces,Georgia,serif;font-size:54px;line-height:1.02;margin:8px 0 4px}
+.pay-widget-copy span{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 11px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:18px}
+.next-title{font-family:Fraunces,Georgia,serif;font-size:25px;margin:0}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:28px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #eee4d3}
+.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:Fraunces,Georgia,serif;font-size:36px;line-height:1;color:var(--navy)}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:var(--shadow-soft);transition:transform .18s var(--ease)}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.shortcut .icon-box{margin:0 auto 12px}
+/* Sections */
+.section{padding:72px 0 8px}
+.section.soft .wrap{background:rgba(255,253,249,.55);border:1px solid rgba(255,255,255,.8);border-radius:38px;padding:44px;box-shadow:var(--shadow-soft)}
+.section p{max-width:980px;font-size:16.5px}
+.sec-img{width:100%;height:250px;object-fit:cover;border-radius:28px;margin:6px 0 24px;box-shadow:0 18px 40px rgba(112,91,65,.18);display:block}
+.grid,.grid3{display:grid;gap:18px;margin-top:24px}
+.grid>* ,.grid3>*{min-width:0}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3,.grid3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-soft);transition:transform .18s var(--ease),box-shadow .18s var(--ease);height:100%}
+.card:hover{transform:translateY(-4px)}
+.card p{font-size:15px;margin:0}
+#does .card{position:relative;padding-top:64px;counter-increment:feat}
+#does .grid{counter-reset:feat}
+#does .card::before{counter-increment:none;content:counter(feat,decimal-leading-zero);position:absolute;top:22px;left:26px;font-family:Fraunces,Georgia,serif;font-size:26px;color:var(--sky);font-weight:600}
+#does .card:nth-child(1){background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.platform-card h3{font-family:Fraunces,Georgia,serif;font-size:26px}
+.disclosure{margin-top:20px;border-left:6px solid var(--green);background:linear-gradient(145deg,#ecfdf5,#fffdf9)}
+.note{font-size:14px;color:var(--muted)}
+.scroll-hint{display:none;font-size:14px;font-weight:700;color:var(--blue)}
+/* Premium table */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:26px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.95);margin-top:24px;background:#fff}
+.table-scroll:focus-visible{outline-offset:4px}
+table{width:100%;min-width:1180px;border-collapse:separate;border-spacing:0;background:#fff}
+th{background:linear-gradient(120deg,var(--navy),#164e8f);color:#fff;text-align:left;padding:16px 18px;font-family:"Plus Jakarta Sans",sans-serif;font-size:14px;letter-spacing:.01em}
+th:first-child{border-top-left-radius:26px}
+th:last-child{border-top-right-radius:26px}
+td{padding:16px 18px;border-bottom:1px solid #eef2f7;vertical-align:top;font-size:15px}
+tbody tr:nth-child(even) td{background:#f8fbff}
+tbody tr:hover td{background:#eff6ff}
+td strong{color:var(--navy);font-family:"Plus Jakarta Sans",sans-serif;font-size:17px}
+td a{display:inline-flex;padding:6px 12px;border-radius:999px;background:var(--pale);font-weight:700;font-size:13px;white-space:nowrap}
+td a:hover{background:#bfdbfe;text-decoration:none}
+#choose table{min-width:720px}
+/* Quote */
+.quote-sec{padding-top:56px}
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.20)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.96),rgba(255,253,249,.62) 58%,rgba(255,253,249,.06))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy h3{font-family:Fraunces,Georgia,serif;font-size:clamp(32px,3.4vw,44px);line-height:1.08;margin:8px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:36px;box-shadow:var(--shadow);overflow:hidden}
+.serif-h{font-family:Fraunces,Georgia,serif;font-size:32px;font-weight:600}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:28px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+/* Related + FAQ */
+.related-card{padding:18px;display:flex;flex-direction:column}
+.card-img{width:100%;height:170px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.related-card h3 a{color:var(--navy)}
+.related-card h3 a:hover{color:var(--blue)}
+.faq{max-width:920px;display:grid;gap:12px;margin-top:8px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 24px;box-shadow:var(--shadow-soft)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px;font-family:"Plus Jakarta Sans",sans-serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:26px;line-height:1;flex:0 0 auto}
+.faq details[open] summary::after{content:"\2013"}
+.faq details p{padding:0 0 22px;margin:0}
+/* Footer compressed navy */
+footer{background:linear-gradient(160deg,#08224d,var(--navy) 55%,#123f86);color:#bfdbfe;padding:46px 0 0;margin-top:80px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1.2fr 1.2fr;gap:32px;padding-bottom:30px}
+.logo{display:flex;align-items:center;gap:11px;color:#fff;font-family:"Plus Jakarta Sans",sans-serif;font-size:21px;font-weight:800}
+.logo:hover{text-decoration:none}
+.logo-mark{width:40px;height:40px;border-radius:13px;background:var(--blue);display:grid;place-items:center;color:#fff}
+.logo span:last-child{color:var(--sky)}
+footer p{font-size:14px;margin-top:14px;max-width:340px}
+footer h3{color:#fff;font-size:15px;margin-bottom:12px}
+footer .footer-grid a:not(.logo){display:block;padding:4px 0;font-size:14px;color:#bfdbfe}
+footer .footer-grid a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* Ask guide */
+.mascot-btn{position:fixed;right:22px;bottom:22px;z-index:95;border:0;border-radius:999px;background:linear-gradient(120deg,var(--navy),var(--blue));color:#fff;font-weight:800;padding:15px 26px;box-shadow:0 18px 38px rgba(11,42,91,.32)}
+.mascot-panel{position:fixed;right:22px;bottom:86px;z-index:96;width:min(380px,calc(100vw - 32px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:28px;box-shadow:0 28px 60px rgba(11,42,91,.24);padding:24px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel .ans{background:var(--ice);border-radius:16px;padding:14px 16px;margin:14px 0;color:var(--navy);font-size:15px}
+.mascot-panel input{width:100%;border:1px solid #cbd5e1;border-radius:14px;padding:13px 15px;color:var(--navy)}
+.chip-row{display:grid;gap:8px;margin-top:16px}
+.chip-btn{text-align:left;border:1px solid #bfdbfe;background:#fff;color:var(--navy);border-radius:999px;padding:9px 14px;font-size:13px;font-weight:600}
+.chip-btn:hover{background:var(--ice)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:110;background:var(--navy);color:#fff;border-radius:999px;padding:12px 18px;box-shadow:0 18px 40px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s var(--ease);font-weight:600;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.mobile-nav{display:none}
+.reveal{transition:opacity .55s var(--ease),transform .55s var(--ease)}
+body.js .reveal{transform:translateY(10px)}
+body.js .reveal.visible{transform:none}
+@media(max-width:1080px){
+.hero-bento{grid-template-columns:1fr}
+.hero-side{grid-template-columns:1fr 1fr}
+.featured-blob{min-height:580px}
+.g3,.grid3{grid-template-columns:repeat(2,1fr)}
+.footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media(max-width:900px){
+body{padding-left:0;padding-bottom:84px}
+.sidebar{display:none}
+.sidebar.open{display:flex;left:14px;top:14px;bottom:96px}
+.wrap{width:calc(100% - 28px)}
+.dashboard-top{display:block;padding-top:26px}
+.top-tools{margin-top:20px}
+.top-search{flex:1 1 auto;width:auto;min-width:0}.hamburger{flex:0 0 auto}
+.hamburger{display:grid}
+.featured-blob{min-height:620px;border-radius:36px}
+.featured-copy{padding:42px 30px 120px}
+.featured-copy h1{font-size:48px}
+.thumb-row{left:30px;bottom:28px}
+.hero-side{grid-template-columns:1fr}
+.pay-widget{min-height:310px;border-radius:38px}
+.shortcuts{grid-template-columns:repeat(2,1fr)}
+.inspiration{grid-template-columns:1fr}
+.section{padding:52px 0 4px}
+.section.soft .wrap{padding:30px 22px;border-radius:30px}
+.scroll-hint{display:block}
+.mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:94;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 18px 40px rgba(112,91,65,.24);padding:8px}
+.mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+.mobile-nav a:hover{text-decoration:none}
+.mobile-nav a.active{background:var(--pale);color:var(--blue)}
+.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+.mascot-btn{bottom:96px;right:16px;padding:11px 19px;font-size:14px}
+.mascot-panel{bottom:158px;right:16px}
+}
+@media(max-width:640px){
+.g2,.g3,.grid3{grid-template-columns:1fr}
+.stats{grid-template-columns:repeat(2,1fr)}
+.stat:nth-child(3){border-left:0}
+.stat:nth-child(n+3){border-top:1px solid #eee4d3}
+.search{border-radius:24px;padding-left:16px}
+.search button{padding-inline:15px}
+.avatar{display:none}
+.featured-copy h1{font-size:42px}
+.answer{font-size:16px}
+.btn-row .btn{flex:1}
+.sec-img{height:200px}
+.quote-copy{padding:30px 24px}
+.footer-grid{grid-template-columns:1fr 1fr}
+.footer-grid>div:first-child{grid-column:1/-1}
+table{min-width:780px}
+#choose table{min-width:640px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body.js .reveal{opacity:1;transform:none}.btn,.card,.shortcut{transition:none}}
+@media print{
+body{padding:0;background:#fff}
+.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.top-tools,.shortcuts,.toast{display:none!important}
+.featured-blob{border-radius:24px;min-height:0;box-shadow:none}
+.section.soft .wrap{box-shadow:none}
+footer{border-radius:0}
+}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+
+.builder{display:grid;grid-template-columns:1fr 1fr;gap:18px}.builder label{display:block;font-weight:600;margin:12px 0 6px}.builder input,.builder textarea,.builder select{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:#fff}.builder .err{color:#b91c1c;font-weight:600;min-height:1.4em}.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0}.result-grid div{background:#eff6ff;border-radius:12px;padding:14px}.result-grid strong{display:block;font-size:24px}.rota{overflow-x:auto}.rota table{min-width:760px}@media(max-width:800px){.builder{grid-template-columns:1fr}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h5M10 13h5M10 17h5"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 2.7-5 6-5s6 2 6 5M16 5.5a3 3 0 0 1 0 5.5M18 15.3c1.8.7 3 2.2 3 4.7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 6l6 6-6 6"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m4 11 8-7 8 7v9H4z"/><path d="M9 20v-6h6v6"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h13v16H5z"/><path d="M8 4v16M11 8h4"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/></symbol>
+</svg>
+<aside class="sidebar" id="sidebar" aria-label="HRToolsHub navigation">
+<a class="side-logo" href="../" aria-label="HRToolsHub home"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 8c6-6 12 6 18 0s12 6 16 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M3 17c6-6 12 6 18 0s12 6 16 0" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/></svg>HRToolsHub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon"><use href="#i-home"/></svg>Home</a>
+<a href="../8-hour-shift-calculator/"><svg class="icon"><use href="#i-calc"/></svg>Tools</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon"><use href="#i-book"/></svg>Guides</a>
+<a href="../event-workforce-management-software/"><svg class="icon"><use href="#i-briefcase"/></svg>Services</a>
+<a class="active" href="./" aria-current="page"><svg class="icon"><use href="#i-clock"/></svg>Scheduling</a>
+</nav>
+<nav class="side-nav side-bottom"><a href="#faq"><svg class="icon"><use href="#i-users"/></svg>Help</a></nav>
+</aside>
+<main id="main">
+<section class="wrap" id="top">
+<div class="dashboard-top"><div class="greeting"><p class="greet">Hello, Scheduler</p>
+<p class="crumbs"><a href="../">Home</a> &rsaquo; HR Basics &amp; Tools &rsaquo; <span>Staff Scheduling</span></p></div>
+<div class="top-tools"><div class="searchbox top-search"><form class="search" id="heroSearch" role="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="searchInput" type="search" autocomplete="off" placeholder="Search this guide" aria-label="Search this guide"><button type="submit">Search</button></form><div class="suggestions" id="suggestions" role="listbox" aria-label="Search suggestions"></div></div>
+<button class="icon-btn hamburger" type="button" aria-label="Open navigation" aria-expanded="false" data-menu><svg class="icon"><use href="#i-menu"/></svg></button>
+<img class="avatar" src="../assets/hr-team-2.jpg" alt="HR team member in a bright office"></div></div>
+<div class="hero-bento"><article class="featured-blob"><img src="../assets/hr-team-4.jpg" alt="Team planning a weekly staff rota in a bright office"><div class="featured-copy">
+<span class="eyebrow light"><i></i>HR software guide, 2027</span>
+<h1>Staff Scheduling</h1>
+<p class="answer">Staff scheduling is planning who works which shift, when and where, around demand, skills, availability and labor rules. A good rota covers busy hours without overstaffing quiet ones, shares unpopular shifts fairly, publishes early enough for people to plan, and leaves a clear route for swaps and time off. This guide compares methods and tools and includes a weekly builder.</p>
+<p class="note" style="color:#dbeafe;margin-top:14px">By the HRToolsHub team &middot; Updated 31 December 2026 &middot; Tool facts checked 31 December 2026</p>
+<div class="toolbar" role="group" aria-label="Page tools"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></div>
+<div class="btn-row"><a class="btn btn-glass" href="#builder">Build a weekly rota <svg class="icon"><use href="#i-arrow"/></svg></a><a class="btn btn-glass" href="#tools">Compare tools</a><a class="btn btn-glass" href="staff-scheduling-one-example-rota.pdf" download>Free PDF example rota</a></div>
+</div><div class="thumb-row" aria-hidden="true"><img src="../assets/hr-team-1.jpg" alt=""><img src="../assets/hr-team-3.jpg" alt=""><img src="../assets/hr-team-5.jpg" alt=""><span>+</span></div></article>
+<div class="hero-side"><article class="pay-widget"><img src="../assets/hr-team-5.jpg" alt=""><div class="sun" aria-hidden="true"></div><div class="pay-widget-copy"><small>2027 GUIDE AT A GLANCE</small><strong>6 tools</strong><div>Named tools compared by fit and published facts</div><span>Checked 31 December 2026, no ratings</span></div></article>
+<article class="next-card"><div class="next-head"><h2 class="next-title">Fair rota, clear rules</h2><a class="text-link" href="#fairness">Fairness checks &rarr;</a></div><div class="next-row"><img src="../assets/hr-team-3.jpg" alt="Managers checking a fair weekly rota"><div><strong>Count weekends and nights</strong><span>Publish early, approve swaps in one place</span><span>No affiliate links on this page</span></div></div></article></div></div>
+<div class="stats" aria-label="Guide at a glance"><div class="stat"><strong>4</strong><span>core scheduling methods</span></div><div class="stat"><strong>6</strong><span>named tools compared</span></div><div class="stat"><strong>7</strong><span>days in the rota builder</span></div><div class="stat"><strong>15</strong><span>questions answered in the FAQ</span></div></div>
+<div class="shortcuts" aria-label="Quick access"><a class="shortcut" href="#methods"><img src="../assets/hr-team-1.jpg" alt="Scheduling methods" loading="lazy">Methods</a><a class="shortcut" href="#builder"><img src="../assets/hr-team-2.jpg" alt="Weekly rota builder" loading="lazy">Rota builder</a><a class="shortcut" href="#tools"><img src="../assets/hr-team-3.jpg" alt="Compare scheduling tools" loading="lazy">Compare tools</a><a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Frequently asked questions" loading="lazy">FAQ</a></div>
+<nav class="card" id="toc" aria-label="On this page" style="margin-top:24px"><h2 class="next-title">On this page</h2><p style="margin-top:12px"><a href="#methods">Scheduling methods</a> &middot; <a href="#builder">Weekly rota builder</a> &middot; <a href="#patterns">Shift patterns</a> &middot; <a href="#fairness">Fairness and rules</a> &middot; <a href="#tools">Tools compared</a> &middot; <a href="#mistakes">Common mistakes</a> &middot; <a href="#questions">Questions managers ask</a> &middot; <a href="#related">Related pages</a> &middot; <a href="#faq">FAQ</a> &middot; <a href="staff-scheduling-one-example-rota.pdf" download>Free PDF example rota</a></p></nav>
+</section>
+
+<section class="section" id="methods"><div class="wrap"><span class="eyebrow"><i></i>Methods</span><h2>Staff scheduling methods compared</h2><img class="sec-img" src="../assets/hr-team-1.jpg" alt="Managers comparing staff scheduling methods" loading="lazy">
+<p>Most rotas use one of four methods, or a mix. Choose by how steady demand is and how much choice staff can safely have. A method that fits a quiet office will break in a restaurant on a Friday night.</p>
+<div class="grid g3"><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Fixed scheduling" loading="lazy"><h3>Fixed scheduling</h3><p>Same shifts on the same days each week. Predictable for childcare, classes and second jobs, and easy to administer. Watch out: unpopular hours can stick to the same people, and demand spikes need a cover plan.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Rotating scheduling" loading="lazy"><h3>Rotating scheduling</h3><p>People cycle through day, evening, night or weekend shifts on a set pattern. It shares unpopular hours visibly. Watch out: changing sleep times is hard, so rotate forward where possible and protect rest days.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Flexible scheduling" loading="lazy"><h3>Flexible scheduling</h3><p>Staff give availability or claim open shifts inside coverage rules set by the manager. It fits variable availability and part time teams. Watch out: without minimum staffing and skill rules, popular shifts fill and hard shifts stay empty.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Demand driven scheduling" loading="lazy"><h3>Demand driven scheduling</h3><p>Shifts follow forecast volume from sales, bookings, calls or footfall. It matches labor to busy hours in retail, hospitality and logistics. Watch out: it needs honest forecast data and enough notice, or it becomes last minute scheduling.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Open shift and self scheduling" loading="lazy"><h3>Open shift and self scheduling</h3><p>The manager posts needed shifts and qualified staff claim them, with approval. It cuts phone tag and gives people choice. Watch out: set maximum hours, rest gaps and skill requirements before shifts open.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Hybrid core and cover" loading="lazy"><h3>Hybrid core and cover</h3><p>A fixed core team covers base demand and a flexible pool covers peaks, absence and events. Many small teams land here. Watch out: cover staff still need fair notice and a fair share of good shifts.</p></div></div>
+</div></section>
+
+<section class="section soft" id="builder"><div class="wrap"><span class="eyebrow"><i></i>Free tool</span><h2>Weekly schedule builder and labor cost estimator</h2><img class="sec-img" src="../assets/hr-team-2.jpg" alt="Building a weekly staff schedule" loading="lazy">
+<p>Enter your team, shifts and hours. The builder rotates assignments across the week, checks coverage against the staff you need, and estimates labor hours and straight time cost. It is a planning estimate, not payroll: overtime premiums, taxes, benefits and local predictability pay are not included.</p>
+<div class="card"><div class="builder">
+<div>
+<label for="names">Employee names, one per line</label><textarea id="names" rows="7">Alex
+Blake
+Casey
+Devon
+Emerson
+Finley</textarea>
+<label for="days">Days open per week (1 to 7)</label><input id="days" type="number" min="1" max="7" step="1" value="7">
+<label for="shifts">Shifts per day (1 to 3)</label><input id="shifts" type="number" min="1" max="3" step="1" value="2">
+</div><div>
+<label for="needed">Staff needed per shift</label><input id="needed" type="number" min="1" max="20" step="1" value="2">
+<label for="hours">Hours per shift</label><input id="hours" type="number" min="1" max="16" step="0.5" value="8">
+<label for="rate">Average hourly rate in dollars</label><input id="rate" type="number" min="0" max="500" step="0.25" value="18">
+<label for="maxhours">Maximum hours per employee per week</label><input id="maxhours" type="number" min="1" max="80" step="1" value="40">
+</div></div>
+<p class="err" id="builder-error" role="alert"></p>
+<div class="btn-row"><button class="btn btn-primary" type="button" id="build-btn">Build rota and estimate cost</button><button class="btn btn-secondary" type="button" id="example-btn">Load worked example</button></div>
+<div id="builder-result" aria-live="polite"></div>
+</div>
+<p class="note">Worked example check: 6 employees, 7 days, 2 shifts per day, 2 staff per shift, 8 hours per shift gives 28 shift slots, 224 labor hours, and at $18 per hour an estimated straight time cost of $4,032 before overtime premiums and payroll costs.</p>
+</div></section>
+
+<section class="section" id="patterns"><div class="wrap"><span class="eyebrow"><i></i>Shift patterns</span><h2>Common shift patterns and where they fit</h2><img class="sec-img" src="../assets/hr-team-3.jpg" alt="Reviewing common shift patterns" loading="lazy">
+<p class="scroll-hint">Swipe the table sideways on a phone to see fit and watch outs.</p>
+<div class="table-scroll premium" tabindex="0" aria-label="Shift patterns table, scrollable"><table><thead><tr><th>Pattern</th><th>How it works</th><th>Fits</th><th>Watch out for</th></tr></thead><tbody>
+<tr><td><strong>Five 8 hour days</strong></td><td>40 hours across five days, same start time</td><td>Offices, clinics, steady daytime demand</td><td>Weekend or evening cover still needs a separate plan</td></tr>
+<tr><td><strong>Four 10 hour days</strong></td><td>40 hours across four longer days</td><td>Teams that value a weekday off, longer coverage days</td><td>Fatigue late in the day and daily overtime rules in some states</td></tr>
+<tr><td><strong>Rotating days and nights</strong></td><td>Blocks of day shifts, then evening or night shifts, then rest days</td><td>24 hour operations such as care, security and production</td><td>Sleep disruption, especially fast backward rotation</td></tr>
+<tr><td><strong>2-2-3 pattern</strong></td><td>Two days on, two off, three on, then the pattern flips the next week</td><td>12 hour shift operations that need every other weekend off</td><td>Long shifts and weeks that alternate between fewer and more hours</td></tr>
+<tr><td><strong>Split shifts</strong></td><td>One day split into two work blocks with a gap, such as lunch and dinner service</td><td>Restaurants and transit with two daily peaks</td><td>Long unpaid gaps, travel twice a day, and split shift pay rules in some places</td></tr>
+<tr><td><strong>Staggered starts</strong></td><td>Start times spread every 30 or 60 minutes to follow the demand curve</td><td>Contact centers, retail and hospitality peaks</td><td>Break coverage and handover quality at each changeover</td></tr>
+</tbody></table></div>
+<p>Pattern names vary by industry. Before adopting any pattern, test it against rest gaps, weekly hours, weekend counts and the actual people who must live on it.</p>
+</div></section>
+
+<section class="section soft" id="fairness"><div class="wrap"><span class="eyebrow"><i></i>Fairness and rules</span><h2>Fair scheduling rules that prevent arguments</h2><img class="sec-img" src="../assets/hr-team-5.jpg" alt="Team agreeing fair scheduling rules" loading="lazy">
+<div class="grid g3"><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Publish on a fixed day" loading="lazy"><h3>Publish on a fixed day</h3><p>Pick a publication day and lead time and keep them. Late rotas force last minute childcare, transport and second job changes, and they create the swap requests managers then complain about.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Count the unpopular shifts" loading="lazy"><h3>Count the unpopular shifts</h3><p>Track weekends, nights, holidays and closes per person over a rolling period. If the counts are uneven, fix the next rota. Visible counts end most favoritism arguments.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Protect rest between shifts" loading="lazy"><h3>Protect rest between shifts</h3><p>Avoid clopenings where someone closes late and opens early. Set a minimum rest gap in your rules and check it before publishing, not after someone calls out exhausted.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="One swap route, with approval" loading="lazy"><h3>One swap route, with approval</h3><p>Requests, offers and swaps go through one channel, a qualified teammate accepts, and a manager approves. Side deals in group chats create double bookings and missing cover.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Collect availability first" loading="lazy"><h3>Collect availability first</h3><p>Time off and availability deadlines come before the rota is built. Building first and collecting conflicts after guarantees rework and resentment.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Staff for a normal day" loading="lazy"><h3>Staff for a normal day</h3><p>A rota with zero buffer breaks on the first call out. Cross train key roles, keep an agreed standby list, and add cover on critical shifts.</p></div></div>
+<h3>Hours, overtime and predictive scheduling in general</h3>
+<p>The U.S. Department of Labor states the Fair Labor Standards Act has no provisions regarding the scheduling of employees, with the exception of certain child labor provisions. Federal law mainly governs pay: covered nonexempt employees must receive overtime at not less than time and one half their regular rate for hours worked over 40 in a workweek, a workweek is a fixed period of 168 hours, and averaging hours over two weeks is not permitted. Some states and cities add predictive scheduling or fair workweek rules for covered employers, which can require advance notice, consent or premium pay for late changes, and minimum rest between shifts. Coverage and amounts vary by place and industry, so check the official rule where you operate. This page is general information, not legal advice.</p>
+<p>Official sources: <a href="https://www.dol.gov/agencies/whd/flsa/faq" rel="noopener">U.S. Department of Labor, FLSA questions and answers</a> and <a href="https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay" rel="noopener">Fact Sheet 23, Overtime Pay Requirements of the FLSA</a>, checked 31 December 2026.</p>
+</div></section>
+
+<section class="section" id="tools"><div class="wrap"><span class="eyebrow"><i></i>Tools checked 31 December 2026</span><h2>Staff scheduling tools compared for 2027</h2><img class="sec-img" src="../assets/hr-team-1.jpg" alt="Comparing staff scheduling tools" loading="lazy">
+<p>Six named tools are compared by fit and vendor published facts, not ranked. This page carries no affiliate links and no ratings. Prices and limits were checked on 31 December 2026 from the linked vendor source for each row. Where vendor pages disagreed or pricing varied by billing or region, the table says to confirm instead of guessing. Prices change, so confirm current pricing with the vendor before buying.</p>
+<p class="scroll-hint">Swipe the table sideways on a phone to see free plans, time clock and sources.</p>
+<div class="table-scroll premium" tabindex="0" aria-label="Scheduling tools comparison table, scrollable"><table><thead><tr><th>Tool</th><th>Best fit</th><th>Published entry price</th><th>Free plan</th><th>Time clock</th><th>Watch out for</th><th>Source</th></tr></thead><tbody><tr><td><strong>Homebase</strong></td><td>Single location hourly teams that want scheduling and a time clock</td><td>Basic free for 1 location, up to 10 employees. Essentials $30 per location per month, unlimited employees</td><td>Free Basic plan</td><td>Yes, on free plan</td><td>Availability management starts on paid plans; free plan stops at 10 employees and 1 location</td><td><a href="https://www.joinhomebase.com/pricing" rel="noopener">Homebase pricing</a></td></tr><tr><td><strong>When I Work</strong></td><td>Shift based teams that want auto scheduling and swaps</td><td>Essentials $2.50 per user per month for a single location; multi location pricing is higher, confirm on the vendor page</td><td>No free plan listed; 14 day trial</td><td>Time and attendance options vary by plan, confirm before buying</td><td>Per user pricing grows with headcount; confirm time clock inclusion for your plan</td><td><a href="https://wheniwork.com/pricing" rel="noopener">When I Work pricing</a></td></tr><tr><td><strong>Sling</strong></td><td>Small teams that need a free rota and messaging first</td><td>Free for up to 30 users. Premium $2 per user per month billed monthly, or $1.70 billed annually</td><td>Free up to 30 users</td><td>Not on free plan; Premium adds mobile time tracking</td><td>Free plan has no time clock and stops at 30 users; Toast accounts have different plans</td><td><a href="https://support.toasttab.com/en/article/Sling-Pricing" rel="noopener">Sling pricing help</a></td></tr><tr><td><strong>Connecteam</strong></td><td>Deskless and field teams that need scheduling plus communication</td><td>Operations Basic $29 per month for the first 30 users billed yearly, or $35 billed monthly</td><td>Small Business plan free for up to 10 users</td><td>Yes, GPS time clock on Operations plans</td><td>Scheduling sits in the Operations hub; check which hub and tier your features need</td><td><a href="https://v2.connecteam.com/pricing/" rel="noopener">Connecteam pricing</a></td></tr><tr><td><strong>7shifts</strong></td><td>Restaurants that need scheduling with tip and labor tools</td><td>Free Comp plan for basic scheduling at a single location; paid plan pricing varies by plan and billing, confirm current price with the vendor</td><td>Free Comp plan</td><td>Basic time clocking listed on free plan materials, confirm limits</td><td>Built for restaurants, so non restaurant teams may pay for features they do not need; confirm free plan employee limit</td><td><a href="https://www.7shifts.com/restaurant-employee-scheduling-software/" rel="noopener">7shifts scheduling</a></td></tr><tr><td><strong>Microsoft Teams Shifts</strong></td><td>Teams already using Microsoft Teams for frontline work</td><td>Included with Teams; users must have a Teams license, no separate Shifts price shown</td><td>Included with a Teams license</td><td>Time clock can be enabled in Shifts settings</td><td>Best when your team already lives in Teams; check payroll and workforce system sync needs</td><td><a href="https://support.microsoft.com/en-us/teams/shifts/get-started-in-shifts" rel="noopener">Microsoft Shifts guide</a></td></tr></tbody></table></div>
+<div class="card disclosure"><h3>Disclosure</h3><p>HRToolsHub does not sell scheduling software and shows no paid rankings here. Test any tool on one real week of your rota: import staff, collect availability, publish, handle a call out and a swap, then export hours before you commit.</p></div>
+</div></section>
+
+<section class="section soft" id="mistakes"><div class="wrap"><span class="eyebrow"><i></i>Mistakes</span><h2>Common staff scheduling mistakes</h2><img class="sec-img" src="../assets/hr-team-3.jpg" alt="Fixing common scheduling mistakes" loading="lazy">
+<div class="grid g3"><div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Publishing too late" loading="lazy"><h3>Publishing too late</h3><p>A rota released a few days ahead forces staff to rearrange childcare, transport and second jobs. Set a fixed publication day and protect it.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Same people, worst shifts" loading="lazy"><h3>Same people, worst shifts</h3><p>If the same names always get nights, weekends and closes, morale and retention suffer even when the rota is legal. Count and rotate.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Clopenings and short rest" loading="lazy"><h3>Clopenings and short rest</h3><p>Closing late then opening early cuts sleep and raises absence and error risk. Check rest gaps before publishing.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="No buffer for call outs" loading="lazy"><h3>No buffer for call outs</h3><p>Staffing to the exact minimum means one absence breaks the day. Add cover on critical shifts and cross train.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Availability collected after building" loading="lazy"><h3>Availability collected after building</h3><p>Building first and asking later guarantees conflicts. Set time off and availability deadlines before the rota starts.</p></div><div class="card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Spreadsheet and group chat chaos" loading="lazy"><h3>Spreadsheet and group chat chaos</h3><p>Version confusion, missed messages and side swaps create double bookings. One published rota and one swap route fix most of it.</p></div></div>
+</div></section>
+<section class="section" id="questions"><div class="wrap"><span class="eyebrow"><i></i>Questions</span><h2>Questions managers ask about staff scheduling</h2><img class="sec-img" src="../assets/hr-team-2.jpg" alt="Managers asking scheduling questions" loading="lazy"><div class="grid g3"><div class="card"><h3>What is the best staff scheduling app?</h3><p>There is no single best app. Match the tool to your constraint: free plan limit, number of locations, restaurant features, deskless communication, or whether your team already lives in Microsoft Teams. The comparison table below uses vendor published facts checked on 31 December 2026, with no ratings and no paid rank.</p></div><div class="card"><h3>How do I build a weekly staff schedule step by step?</h3><p>Forecast demand by day and hour, collect availability and time off, set staff needed per shift, assign qualified people while counting weekends and nights, check rest gaps and weekly hours, then publish on a fixed day with one clear swap route.</p></div><div class="card"><h3>Fixed or rotating shifts: which is fairer?</h3><p>Fixed shifts are predictable and easy to plan life around, but the same people can get stuck with unpopular hours. Rotating shifts share nights and weekends more evenly, yet changing sleep patterns is harder on people. Many teams fix the core pattern and rotate only the unpopular slots.</p></div></div></div></section><section class="section soft" id="more-questions"><div class="wrap"><span class="eyebrow"><i></i>Questions</span><h2>More questions people ask</h2><img class="sec-img" src="../assets/hr-team-2.jpg" alt="Managers asking scheduling questions" loading="lazy"><div class="grid g3"><div class="card"><h3>What features should scheduling software have?</h3><p>Look for availability and time off requests, open shift claiming, manager approved swaps, overtime and conflict alerts, a time clock that matches the rota, labor cost views, and a clean export to payroll or your point of sale system.</p></div><div class="card"><h3>How much does staff scheduling software cost?</h3><p>Pricing models include free plans with limits, per user per month, per location per month, and flat fees for a set number of users. In the table below, entry prices checked on 31 December 2026 range from free plans to per user and per location plans. Confirm current pricing with the vendor.</p></div><div class="card"><h3>Can employees choose their own shifts?</h3><p>Yes, with guardrails. Post open shifts with the skills and coverage you need, let qualified staff claim them, and keep manager approval for swaps. Self scheduling works best when minimum staffing, rest rules and maximum hours are set in advance.</p></div><div class="card"><h3>Why do employees hate their schedule?</h3><p>Common reasons are late publication, last minute changes, unfair weekend or night counts, clopenings with little rest, and hours that swing too much to plan income or childcare. Fix the cause in the rota rules, not only in the app.</p></div></div></div></section>
+<section class="section" id="related"><div class="wrap"><span class="eyebrow"><i></i>Keep reading</span><h2>Related pages</h2><img class="sec-img" src="../assets/hr-team-4.jpg" alt="Related HR scheduling guides" loading="lazy"><div class="grid g2"><div class="card related-card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Event Workforce Management Software" loading="lazy"><h3><a href="../event-workforce-management-software/">Event Workforce Management Software</a></h3><p>Compare tools for temporary event crews, check in and payroll export.</p><p><a class="text-link" href="../event-workforce-management-software/">Read the guide &rarr;</a></p></div><div class="card related-card"><img class="card-img" src="../assets/hr-team-2.jpg" alt="1st Shift" loading="lazy"><h3><a href="../1st-shift/">1st Shift</a></h3><p>What first shift means, typical hours and how it compares with other shifts.</p><p><a class="text-link" href="../1st-shift/">Read the guide &rarr;</a></p></div><div class="card related-card"><img class="card-img" src="../assets/hr-team-3.jpg" alt="8 Hour Shift Calculator" loading="lazy"><h3><a href="../8-hour-shift-calculator/">8 Hour Shift Calculator</a></h3><p>Work out end times, breaks and pay for an 8 hour shift.</p><p><a class="text-link" href="../8-hour-shift-calculator/">Read the guide &rarr;</a></p></div><div class="card related-card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="How Many Hours Is Part Time" loading="lazy"><h3><a href="../how-many-hours-is-part-time/">How Many Hours Is Part Time</a></h3><p>Part time hour thresholds, benefits and scheduling implications.</p><p><a class="text-link" href="../how-many-hours-is-part-time/">Read the guide &rarr;</a></p></div></div></div></section>
+<section class="section soft" id="faq"><div class="wrap"><span class="eyebrow"><i></i>FAQ</span><h2>Frequently asked questions</h2><img class="sec-img" src="../assets/hr-team-5.jpg" alt="Answers to staff scheduling questions" loading="lazy"><div class="faq"><details><summary>What does staff scheduling mean?</summary><p>Staff scheduling means assigning employees to specific shifts, days, roles and locations so the right number of people with the right skills are working at each hour. It also covers availability, time off, swaps, reminders and the hours that later feed payroll.</p></details><details><summary>What are the main staff scheduling methods?</summary><p>The four common methods are fixed scheduling with repeating shifts, rotating scheduling that cycles people through shifts, flexible scheduling built around availability, and demand driven scheduling matched to forecast customer volume. Many teams combine them, for example a fixed core with flexible cover for peaks.</p></details><details><summary>How far in advance should a schedule be published?</summary><p>Publish as early as your operation allows and keep a fixed publication day. Some state and city predictive scheduling laws require advance notice for covered employers, often 14 days, so check the rule where you operate. Earlier notice usually means fewer swap requests and fewer surprises.</p></details><details><summary>Is there a federal law on how schedules must be set?</summary><p>The U.S. Department of Labor states the Fair Labor Standards Act has no provisions on scheduling employees apart from certain child labor rules. Federal law mainly governs pay for hours worked, while some states and cities add advance notice, rest and predictability pay rules.</p></details><details><summary>When does overtime apply to scheduled hours?</summary><p>For covered nonexempt employees, federal overtime is due at not less than time and one half the regular rate for hours worked over 40 in a workweek. Hours cannot be averaged over two weeks to avoid overtime, and state rules may be stricter.</p></details><details><summary>What is a fair way to share weekend and night shifts?</summary><p>Count them. Track weekend, night, holiday and closing shifts per person over a rolling period, rotate unpopular shifts by a written rule, and let people see the counts. Fairness that is visible causes far fewer arguments than fairness that is only promised.</p></details><details><summary>What is a clopening and why avoid it?</summary><p>A clopening is when the same employee closes late at night and opens early the next morning. It cuts rest, raises error and absence risk, and some local scheduling laws require a minimum rest gap or extra pay. Avoid it in the rota unless the employee truly volunteers and rules allow it.</p></details><details><summary>How many staff do I need per shift?</summary><p>Start from demand by hour, such as orders, patients, calls or footfall, then add cover for breaks, absence and training. The builder on this page turns staff needed per shift, shifts per day and shift length into weekly labor hours and an estimated cost.</p></details><details><summary>What is the difference between staff scheduling and workforce management?</summary><p>Staff scheduling is the rota itself: who works when. Workforce management is wider and can include forecasting demand, time and attendance, absence, compliance checks and payroll export. Scheduling tools often sit inside a workforce management suite.</p></details><details><summary>Are there free staff scheduling apps?</summary><p>Yes. Homebase, Sling, Connecteam and 7shifts publish free plans with user, location or feature limits, checked on 31 December 2026. Check whether the free plan includes the time clock, availability and swap approvals you need before moving your team.</p></details><details><summary>Which staff scheduling tool fits a small team?</summary><p>It depends on your limit. A single location with up to 10 employees can start on Homebase Basic at no cost, Sling free covers up to 30 users for scheduling and messaging, and teams already on Microsoft Teams can use Shifts with a Teams license. Compare limits, not slogans.</p></details><details><summary>How do shift swaps work without chaos?</summary><p>Use one route: the employee requests a swap or offers the shift, a qualified teammate accepts, and a manager approves before the rota changes. Rules should check skills, rest gaps, weekly hours and overtime before approval, not after payroll runs.</p></details><details><summary>How do I stop one call out from breaking the day?</summary><p>Schedule a small buffer above the bare minimum on critical shifts, keep a standby or on call list that people agreed to, cross train for key roles, and use open shifts that qualified staff can claim fast. A rota staffed for a perfect day fails on a normal day.</p></details><details><summary>Does staff scheduling software handle payroll?</summary><p>Some tools export approved hours to payroll providers, some sell payroll as an add on, and some only produce timesheets. Ask exactly which payroll system connects, who files taxes, and how overtime, tips and break deductions are handled.</p></details><details><summary>How do I calculate weekly labor cost from a rota?</summary><p>Multiply scheduled labor hours by the hourly rate for a first estimate, then add overtime premiums, payroll taxes, benefits and any predictability pay your location requires. The builder on this page shows the straight time estimate and flags hours over 40 per employee.</p></details></div>
+<p class="note" style="margin-top:18px">By the HRToolsHub team. Updated 31 December 2026. General information only, not legal, tax or payroll advice. Check official sources for your location and industry.</p>
+</div></section>
+</main>
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="../staff-scheduling/" style="color:#dbeafe">Staff Scheduling</a><br><a href="../event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a><br><a href="../8-hour-shift-calculator/" style="color:#dbeafe">8 Hour Shift Calculator</a><br><a href="../how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="../about/" style="color:#dbeafe">About</a><br><a href="../contact/" style="color:#dbeafe">Contact</a><br><a href="../privacy/" style="color:#dbeafe">Privacy</a><br><a href="../terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+<nav class="mobile-nav" aria-label="Mobile navigation"><a href="../"><svg class="icon"><use href="#i-home"/></svg>Home</a><a href="#builder"><svg class="icon"><use href="#i-calc"/></svg>Builder</a><a href="#tools"><svg class="icon"><use href="#i-briefcase"/></svg>Tools</a><a href="#faq"><svg class="icon"><use href="#i-book"/></svg>FAQ</a><a href="#top" class="active"><svg class="icon"><use href="#i-users"/></svg>Guide</a></nav>
+<button class="mascot-btn" type="button" aria-label="Ask the HRToolsHub guide" aria-expanded="false">Ask</button>
+<div class="mascot-panel" role="dialog" aria-label="HRToolsHub page guide"><h3>Page guide</h3><p class="note">Answers come only from this page. If the answer is not here, the guide will say so.</p><div class="ans" id="mascot-ans">Ask a question about this page, or tap a suggestion.</div><input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question"><div class="btn-row"><button class="btn btn-primary" type="button" id="mascot-go">Ask</button></div><div class="chip-row"><button class="chip-btn" type="button">What does staff scheduling mean?</button><button class="chip-btn" type="button">Are there free staff scheduling apps?</button><button class="chip-btn" type="button">When does overtime apply to scheduled hours?</button></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="application/json" id="faq-data">[{"q": "What does staff scheduling mean?", "a": "Staff scheduling means assigning employees to specific shifts, days, roles and locations so the right number of people with the right skills are working at each hour. It also covers availability, time off, swaps, reminders and the hours that later feed payroll."}, {"q": "What are the main staff scheduling methods?", "a": "The four common methods are fixed scheduling with repeating shifts, rotating scheduling that cycles people through shifts, flexible scheduling built around availability, and demand driven scheduling matched to forecast customer volume. Many teams combine them, for example a fixed core with flexible cover for peaks."}, {"q": "How far in advance should a schedule be published?", "a": "Publish as early as your operation allows and keep a fixed publication day. Some state and city predictive scheduling laws require advance notice for covered employers, often 14 days, so check the rule where you operate. Earlier notice usually means fewer swap requests and fewer surprises."}, {"q": "Is there a federal law on how schedules must be set?", "a": "The U.S. Department of Labor states the Fair Labor Standards Act has no provisions on scheduling employees apart from certain child labor rules. Federal law mainly governs pay for hours worked, while some states and cities add advance notice, rest and predictability pay rules."}, {"q": "When does overtime apply to scheduled hours?", "a": "For covered nonexempt employees, federal overtime is due at not less than time and one half the regular rate for hours worked over 40 in a workweek. Hours cannot be averaged over two weeks to avoid overtime, and state rules may be stricter."}, {"q": "What is a fair way to share weekend and night shifts?", "a": "Count them. Track weekend, night, holiday and closing shifts per person over a rolling period, rotate unpopular shifts by a written rule, and let people see the counts. Fairness that is visible causes far fewer arguments than fairness that is only promised."}, {"q": "What is a clopening and why avoid it?", "a": "A clopening is when the same employee closes late at night and opens early the next morning. It cuts rest, raises error and absence risk, and some local scheduling laws require a minimum rest gap or extra pay. Avoid it in the rota unless the employee truly volunteers and rules allow it."}, {"q": "How many staff do I need per shift?", "a": "Start from demand by hour, such as orders, patients, calls or footfall, then add cover for breaks, absence and training. The builder on this page turns staff needed per shift, shifts per day and shift length into weekly labor hours and an estimated cost."}, {"q": "What is the difference between staff scheduling and workforce management?", "a": "Staff scheduling is the rota itself: who works when. Workforce management is wider and can include forecasting demand, time and attendance, absence, compliance checks and payroll export. Scheduling tools often sit inside a workforce management suite."}, {"q": "Are there free staff scheduling apps?", "a": "Yes. Homebase, Sling, Connecteam and 7shifts publish free plans with user, location or feature limits, checked on 31 December 2026. Check whether the free plan includes the time clock, availability and swap approvals you need before moving your team."}, {"q": "Which staff scheduling tool fits a small team?", "a": "It depends on your limit. A single location with up to 10 employees can start on Homebase Basic at no cost, Sling free covers up to 30 users for scheduling and messaging, and teams already on Microsoft Teams can use Shifts with a Teams license. Compare limits, not slogans."}, {"q": "How do shift swaps work without chaos?", "a": "Use one route: the employee requests a swap or offers the shift, a qualified teammate accepts, and a manager approves before the rota changes. Rules should check skills, rest gaps, weekly hours and overtime before approval, not after payroll runs."}, {"q": "How do I stop one call out from breaking the day?", "a": "Schedule a small buffer above the bare minimum on critical shifts, keep a standby or on call list that people agreed to, cross train for key roles, and use open shifts that qualified staff can claim fast. A rota staffed for a perfect day fails on a normal day."}, {"q": "Does staff scheduling software handle payroll?", "a": "Some tools export approved hours to payroll providers, some sell payroll as an add on, and some only produce timesheets. Ask exactly which payroll system connects, who files taxes, and how overtime, tips and break deductions are handled."}, {"q": "How do I calculate weekly labor cost from a rota?", "a": "Multiply scheduled labor hours by the hourly rate for a first estimate, then add overtime premiums, payroll taxes, benefits and any predictability pay your location requires. The builder on this page shows the straight time estimate and flags hours over 40 per employee."}]</script>
+
+<script>document.body.classList.add('js');
+const toast=document.getElementById('toast');let toastTimer;
+function showToast(msg){toast.textContent=msg;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),3200)}
+const menuBtn=document.querySelector('[data-menu]'),sidebar=document.getElementById('sidebar');
+menuBtn?.addEventListener('click',()=>{const open=sidebar.classList.toggle('open');menuBtn.setAttribute('aria-expanded',open)});
+sidebar?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{sidebar.classList.remove('open');menuBtn?.setAttribute('aria-expanded','false')}));
+const PAGES=[{title:'Scheduling methods',href:'#methods',tag:'fixed rotating flexible demand'},{title:'Weekly rota builder',href:'#builder',tag:'labor hours cost coverage'},{title:'Shift patterns',href:'#patterns',tag:'2-2-3 split staggered'},{title:'Fairness and rules',href:'#fairness',tag:'overtime predictive scheduling rest'},{title:'Tools compared',href:'#tools',tag:'Homebase When I Work Sling Connecteam 7shifts Microsoft'},{title:'Common mistakes',href:'#mistakes',tag:'clopening late rota call out'},{title:'Frequently asked questions',href:'#faq',tag:'15 answers'},{title:'Event Workforce Management Software',href:'../event-workforce-management-software/',tag:'Related'},{title:'8 Hour Shift Calculator',href:'../8-hour-shift-calculator/',tag:'Tool'},{title:'How Many Hours Is Part Time',href:'../how-many-hours-is-part-time/',tag:'Guide'}];
+const searchInput=document.getElementById('searchInput'),suggestions=document.getElementById('suggestions');
+function renderSuggestions(q){const list=PAGES.filter(p=>!q||(p.title+' '+p.tag).toLowerCase().includes(q.toLowerCase())).slice(0,6);suggestions.innerHTML=list.length?list.map(p=>`<button type="button" data-href="${p.href}">${p.title}<small>${p.tag}</small></button>`).join(''):'<button type="button">No match in this guide<small>Try rota, overtime or tools</small></button>';suggestions.classList.add('open');suggestions.querySelectorAll('[data-href]').forEach(b=>b.addEventListener('click',()=>{location.href=b.dataset.href;suggestions.classList.remove('open')}))}
+searchInput?.addEventListener('focus',()=>renderSuggestions(searchInput.value.trim()));
+searchInput?.addEventListener('input',()=>renderSuggestions(searchInput.value.trim()));
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))suggestions?.classList.remove('open')});
+document.getElementById('heroSearch')?.addEventListener('submit',e=>{e.preventDefault();const q=searchInput.value.trim().toLowerCase();const hit=PAGES.find(p=>(p.title+' '+p.tag).toLowerCase().includes(q));if(hit){location.href=hit.href;suggestions.classList.remove('open')}else{showToast('No match in this guide. Try rota, overtime or tools.')}});
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.')).catch(()=>showToast(location.href))}else{showToast(location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer')?.innerText||document.querySelector('h1').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the short answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel'),mascotBtn=document.querySelector('.mascot-btn');
+mascotBtn?.addEventListener('click',()=>{const open=panel.classList.toggle('open');mascotBtn.setAttribute('aria-expanded',open);if(open)document.getElementById('mascot-q').focus()});
+function askMascot(q){const box=document.getElementById('mascot-ans');const refuse='I do not know that from this page. Please check the FAQ section or the sources listed on this page.';
+ const norm=t=>t.toLowerCase().replace(/[^a-z0-9 ]/g,'').replace(/\s+/g,' ').trim();
+ const exact=FAQDATA.find(f=>norm(f.q)===norm(q));if(exact){box.textContent=exact.a;return}
+ const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','should','when','why']);
+ const words=norm(q).split(' ').filter(w=>w.length>2&&!stop.has(w));
+ const qnums=q.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[];
+ let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(norm(f.q).includes(w))s+=2;if(norm(f.a).includes(w))s+=1});if(s>score){score=s;best=f}});
+ if(!best||score<5){box.textContent=refuse;return}
+ const fnums=(best.q+' '+best.a).replace(/,/g,'').match(/\d+(\.\d+)?/g)||[];
+ if(qnums.length&&!qnums.every(n=>fnums.includes(n))){box.textContent=refuse;return}
+ box.textContent=best.a}
+document.getElementById('mascot-go')?.addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q')?.addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+document.querySelectorAll('.faq summary').forEach(s=>s.addEventListener('click',()=>{document.querySelectorAll('.faq details[open]').forEach(o=>{if(o!==s.parentElement)o.open=false})}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.section .wrap,.inspiration').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+
+// Weekly rota builder
+function buildRota(){
+ const err=document.getElementById('builder-error'),out=document.getElementById('builder-result');
+ const names=document.getElementById('names').value.split('\n').map(s=>s.trim()).filter(Boolean);
+ const days=+document.getElementById('days').value,shifts=+document.getElementById('shifts').value,needed=+document.getElementById('needed').value,hours=+document.getElementById('hours').value,rate=+document.getElementById('rate').value,maxh=+document.getElementById('maxhours').value;
+ const fail=m=>{err.textContent=m;out.innerHTML='';return};
+ err.textContent='';
+ if(names.length<1||names.length>30)return fail('Enter between 1 and 30 employee names, one per line.');
+ if(new Set(names.map(n=>n.toLowerCase())).size!==names.length)return fail('Employee names must be unique so coverage counts stay clear.');
+ if(!Number.isInteger(days)||days<1||days>7)return fail('Days open must be a whole number from 1 to 7.');
+ if(!Number.isInteger(shifts)||shifts<1||shifts>3)return fail('Shifts per day must be a whole number from 1 to 3.');
+ if(!Number.isInteger(needed)||needed<1||needed>20)return fail('Staff needed per shift must be a whole number from 1 to 20.');
+ if(!(hours>=1&&hours<=16))return fail('Hours per shift must be between 1 and 16.');
+ if(!(rate>=0&&rate<=500))return fail('Hourly rate must be between 0 and 500 dollars.');
+ if(!(maxh>=1&&maxh<=80))return fail('Maximum weekly hours must be between 1 and 80.');
+ const dayNames=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+ const shiftNames=['Shift 1','Shift 2','Shift 3'];
+ const counts={};names.forEach(n=>counts[n]=0);
+ let cursor=0,slots=0,uncovered=0,rows='';
+ for(let d=0;d<days;d++){
+   let cells='';
+   for(let s=0;s<shifts;s++){
+     const assigned=[];
+     for(let k=0;k<needed;k++){
+       slots++;
+       let placed=false;
+       for(let t=0;t<names.length;t++){
+         const cand=names[(cursor+t)%names.length];
+         if(assigned.includes(cand))continue;
+         if((counts[cand]+1)*hours>maxh)continue;
+         assigned.push(cand);counts[cand]++;cursor=(cursor+t+1)%names.length;placed=true;break;
+       }
+       if(!placed)uncovered++;
+     }
+     cells+=`<td>${assigned.length?assigned.join(', '):'Uncovered'}<br><small>${assigned.length} of ${needed} covered</small></td>`;
+   }
+   rows+=`<tr><td><strong>${dayNames[d]}</strong></td>${cells}</tr>`;
+ }
+ const covered=slots-uncovered,laborHours=covered*hours,cost=laborHours*rate;
+ const over=names.filter(n=>counts[n]*hours>40);
+ const perPerson=names.map(n=>`${n}: ${(counts[n]*hours).toFixed(1)} hours`).join(' &middot; ');
+ out.innerHTML=`<div class="result-grid"><div><span>Shift slots needed</span><strong>${slots}</strong></div><div><span>Slots covered</span><strong>${covered}</strong></div><div><span>Uncovered slots</span><strong>${uncovered}</strong></div><div><span>Labor hours</span><strong>${laborHours.toFixed(1)}</strong></div><div><span>Estimated straight time cost</span><strong>$${cost.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}</strong></div></div>
+ <p>${uncovered?'<strong>Coverage warning:</strong> '+uncovered+' slot(s) could not be filled within your maximum weekly hours. Add staff, raise the maximum, or reduce coverage.':'<strong>Coverage complete:</strong> every slot is filled within your maximum weekly hours.'}</p>
+ <p>Hours per employee: ${perPerson}.</p>
+ ${over.length?'<p><strong>Overtime check:</strong> '+over.join(', ')+' exceed(s) 40 scheduled hours. Federal overtime premium may apply for covered nonexempt staff; it is not included in the estimate.</p>':'<p>No employee exceeds 40 scheduled hours in this rota.</p>'}
+ <div class="rota table-scroll premium" tabindex="0" aria-label="Generated weekly rota, scrollable"><table><thead><tr><th>Day</th>${shiftNames.slice(0,shifts).map(s=>'<th>'+s+'</th>').join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+document.getElementById('build-btn')?.addEventListener('click',buildRota);
+document.getElementById('example-btn')?.addEventListener('click',()=>{
+ document.getElementById('names').value='Alex\nBlake\nCasey\nDevon\nEmerson\nFinley';
+ document.getElementById('days').value=7;document.getElementById('shifts').value=2;document.getElementById('needed').value=2;document.getElementById('hours').value=8;document.getElementById('rate').value=18;document.getElementById('maxhours').value=40;buildRota();});
+buildRota();
+</script>
+</body></html>

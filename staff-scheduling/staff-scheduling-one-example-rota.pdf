@@ -1,0 +1,56 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1822 >>
+stream
+BT /F1 17 Tf 56 760 Td (Staff Scheduling: One Example Rota) Tj ET
+BT /F1 11 Tf 56 728 Td (HRToolsHub team. Updated 31 December 2026.) Tj ET
+BT /F1 11 Tf 56 709 Td () Tj ET
+BT /F1 11 Tf 56 690 Td (Worked example: 6 employees, 7 days, 2 shifts per day,) Tj ET
+BT /F1 11 Tf 56 671 Td (2 staff per shift, 8 hours per shift, $18 per hour.) Tj ET
+BT /F1 11 Tf 56 652 Td (Shift slots: 7 x 2 x 2 = 28. Labor hours: 28 x 8 = 224.) Tj ET
+BT /F1 11 Tf 56 633 Td (Estimated straight time cost: 224 x $18 = $4,032.) Tj ET
+BT /F1 11 Tf 56 614 Td (Overtime premiums, taxes and benefits are not included.) Tj ET
+BT /F1 11 Tf 56 595 Td () Tj ET
+BT /F1 11 Tf 56 576 Td (Day        Shift 1          Shift 2) Tj ET
+BT /F1 11 Tf 56 557 Td (Monday     Alex, Blake      Casey, Devon) Tj ET
+BT /F1 11 Tf 56 538 Td (Tuesday    Emerson, Finley  Alex, Blake) Tj ET
+BT /F1 11 Tf 56 519 Td (Wednesday  Casey, Devon     Emerson, Finley) Tj ET
+BT /F1 11 Tf 56 500 Td (Thursday   Alex, Blake      Casey, Devon) Tj ET
+BT /F1 11 Tf 56 481 Td (Friday     Emerson, Finley  Alex, Blake) Tj ET
+BT /F1 11 Tf 56 462 Td (Saturday   Casey, Devon     Emerson, Finley) Tj ET
+BT /F1 11 Tf 56 443 Td (Sunday     Alex, Blake      Casey, Devon) Tj ET
+BT /F1 11 Tf 56 424 Td () Tj ET
+BT /F1 11 Tf 56 405 Td (Hours check: Alex 40, Blake 40, Casey 40, Devon 40,) Tj ET
+BT /F1 11 Tf 56 386 Td (Emerson 32, Finley 32. Total 224 hours.) Tj ET
+BT /F1 11 Tf 56 367 Td (Note: this simple rotation is not automatically fair.) Tj ET
+BT /F1 11 Tf 56 348 Td (Count weekends and nights over several weeks and rotate) Tj ET
+BT /F1 11 Tf 56 329 Td (unpopular shifts by a written rule. Publish early, protect) Tj ET
+BT /F1 11 Tf 56 310 Td (rest between shifts, and use one approved swap route.) Tj ET
+BT /F1 11 Tf 56 291 Td (General information only, not legal or payroll advice.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002114 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2184
+%%EOF

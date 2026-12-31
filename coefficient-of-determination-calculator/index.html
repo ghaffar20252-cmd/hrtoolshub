@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coefficient of Determination Calculator 2027 | R-Squared</title><meta name="description" content="Enter paired x and y values to get R squared, correlation r, slope, intercept and a scatter chart, with the formula and a worked example.">
+<link rel="canonical" href="https://hrtoolshub.com/coefficient-of-determination-calculator/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--ice:#f4f8ff;--green:#10b981;--amber:#f59e0b;--coral:#f97316;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(32px,4vw,46px)}
+h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:20px;font-weight:700}
+p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.25)}
+.btn-glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-soft{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+/* sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:70;background:rgba(255,253,249,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:'Plus Jakarta Sans';font-weight:800;font-size:12px;text-align:center;line-height:1.15;margin-bottom:10px}
+.side-logo svg{width:36px;height:26px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a,.side-nav button{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700;border:0;background:transparent;width:100%}
+.side-nav a:hover,.side-nav button:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted)}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.greet em{font-style:italic;color:var(--blue)}
+.greeting-sub{margin:8px 0 0;color:#68758a;font-size:17px}
+.top-tools{display:flex;align-items:center;gap:14px;flex:0 1 560px;justify-content:flex-end}
+.top-search{position:relative;flex:1 1 auto;min-width:0;max-width:440px}
+.search{display:flex;width:100%;min-width:0;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 18px 45px rgba(11,42,91,.14);padding:8px;display:none;z-index:20}
+.suggestions.open{display:block}
+.suggestions a{display:flex;justify-content:space-between;gap:16px;padding:11px 13px;border-radius:12px;color:var(--navy);font-weight:600}
+.suggestions a:hover{background:var(--ice);text-decoration:none}.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+/* hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:600px;overflow:hidden;border-radius:34% 66% 30% 70% / 13% 18% 15% 17%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.9) 0%,rgba(11,42,91,.62) 46%,rgba(11,42,91,.06) 80%)}
+.featured-copy{position:relative;z-index:2;max-width:640px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy .eyebrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(50px,5.6vw,80px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px;letter-spacing:-.02em}
+.answer{font-size:18px;line-height:1.6;color:#eaf2ff;max-width:560px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:38px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.hero-side{display:grid;gap:24px;align-content:stretch}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 24% 28% 22% 26%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.2);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(11,42,91,.75))}
+.sun{position:absolute;z-index:2;right:72px;top:44px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:36px;right:36px;bottom:34px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.04em;color:#dbeafe;text-transform:uppercase;font-size:12px}
+.pay-widget-copy strong{display:block;font-family:'Plus Jakarta Sans';font-size:52px;line-height:1.05;letter-spacing:-.04em;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.pay-widget-copy .per{font-size:17px;color:#dbeafe}
+.pay-widget-copy .chip{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}
+.next-head h3{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover;flex:0 0 auto}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.next-card .btn{margin-top:18px;width:100%}
+/* stats + shortcuts */
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #efe7d8}.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:'Plus Jakarta Sans';font-size:30px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:12px 12px 28px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.9);transition:transform .18s}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin:0 auto 12px}
+/* sections */
+.section{padding:72px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:30px}
+.section-head p{max-width:640px;margin-top:12px;font-size:17px}
+.banner{width:100%;height:230px;object-fit:cover;border-radius:30px;box-shadow:0 0 0 8px rgba(255,255,255,.6),16px 18px 40px rgba(112,91,65,.18);margin-bottom:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:12px 12px 30px rgba(174,156,128,.15),-8px -8px 22px rgba(255,255,255,.88);min-width:0}
+.card>img{width:100%;height:168px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.card h3{margin-bottom:8px}.card p{font-size:15px;margin:0}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .card{padding:20px;grid-column:span 2}.bento .featured,.bento .wide{grid-column:span 3;background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.tag{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+/* calculator */
+.calc-shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.calc-card{background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.calc-form{padding:34px}.calc-form h3{font-size:26px;margin-bottom:8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.presets button{border:1px solid #dbeafe;background:var(--ice);color:var(--navy);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px}
+.presets button:hover,.presets button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.field{margin-top:20px}.field label{display:block;color:var(--navy);font-weight:700;font-size:14px;margin-bottom:8px}
+.input-wrap{display:flex;align-items:center;border:1px solid #d8cfbd;border-radius:14px;background:#fff;overflow:hidden}
+.input-wrap span{padding-left:16px;color:var(--muted);font-weight:700}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+.fineprint{font-size:13px;color:var(--muted);margin-top:16px}
+.results{background:linear-gradient(155deg,var(--navy),var(--blue) 62%,#0284c7);color:#dbeafe;padding:34px;display:flex;flex-direction:column}
+.results .label{font-size:14px;font-weight:700;color:#bfdbfe}
+.net{font-family:'Plus Jakarta Sans';font-size:clamp(44px,5vw,60px);line-height:1;color:#fff;font-weight:800;letter-spacing:-.04em;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.breakdown{margin-top:20px}
+.breakdown div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.breakdown strong{color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.bar-row{display:grid;grid-template-columns:92px 1fr 84px;gap:12px;align-items:center;margin:10px 0;font-size:13px}
+.bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
+.bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #f0e9db;font-size:15px;font-variant-numeric:tabular-nums}
+th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:14px}
+tr.hl td{background:#eff6ff;color:var(--navy)}
+td strong{color:var(--blue)}
+.note{font-size:14px;color:var(--muted)}
+/* two col prose */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
+/* quote + panel */
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.95),rgba(255,253,249,.6) 58%,rgba(255,253,249,.05))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy .big{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;color:var(--navy);margin:18px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.map-panel h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:24px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+.mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
+.mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
+.faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 22px;box-shadow:8px 8px 22px rgba(174,156,128,.12)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"-"}
+.faq details p{padding:0 0 20px;margin:0}
+/* footer */
+footer{background:var(--navy);color:#bfdbfe;padding:44px 0 0;margin-top:72px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px}
+footer .logo{color:#fff;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:800}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#dbeafe}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* ask guide */
+.mascot-btn{position:fixed;right:20px;bottom:20px;z-index:65;height:58px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;border:3px solid #fff;box-shadow:0 14px 32px rgba(11,42,91,.3);font-weight:800}
+.mascot-panel{position:fixed;right:20px;bottom:90px;z-index:65;width:min(370px,calc(100vw - 40px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:26px;box-shadow:0 24px 55px rgba(11,42,91,.25);padding:22px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+.mascot-panel .ans{background:var(--ice);border-radius:14px;padding:13px 15px;margin:14px 0;min-height:54px;font-size:15px}
+.mascot-panel input{width:100%;padding:12px 14px;border:1px solid #d8cfbd;border-radius:12px;color:var(--navy);background:#fff}
+.chip-btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border:1px solid #dbeafe;border-radius:999px;background:#fff;cursor:pointer;font-size:13px;color:var(--navy);font-weight:600}
+.mobile-nav{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+ body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
+ .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
+ .featured-blob{min-height:560px;border-radius:34px}.featured-copy{padding:42px 28px 118px}.featured-copy h1{font-size:50px}.answer{font-size:17px}.thumb-row{left:28px;bottom:26px}
+ .hero-side{grid-template-columns:1fr}.pay-widget{min-height:310px;border-radius:38px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid #efe7d8}
+ .shortcuts{grid-template-columns:repeat(2,1fr)}.section{padding:52px 0 4px}.section-head{display:block}
+ .calc-card{grid-template-columns:1fr}.calc-form,.results{padding:26px}
+ .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
+ .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
+ .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+ .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+}
+@media print{.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.toolbar,.top-tools,.shortcuts{display:none}body{padding:0;background:#fff}}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+
+.select-wrap select{width:100%;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+
+textarea{width:100%;min-height:96px;border:1px solid var(--border);border-radius:16px;padding:14px;font:inherit;color:var(--navy);background:#fff;resize:vertical}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:760px){.calc-grid{grid-template-columns:1fr}}
+canvas#scatter{width:100%;height:auto;background:#fff;border:1px solid var(--border);border-radius:18px}
+.rel-band{height:120px;border-radius:18px;margin-bottom:16px}
+table{border-collapse:collapse;width:100%}th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--border)}th{color:var(--navy)}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Coefficient of Determination Calculator 2027 | R-Squared", "description": "Enter paired x and y values to get R squared, correlation r, slope, intercept and a scatter chart, with the formula and a worked example.", "url": "https://hrtoolshub.com/coefficient-of-determination-calculator/", "inLanguage": "en-US", "dateModified": "2026-12-31", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "Coefficient of Determination Calculator", "item": "https://hrtoolshub.com/coefficient-of-determination-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate the coefficient of determination?", "acceptedAnswer": {"@type": "Answer", "text": "Fit a straight line to paired x and y values, then divide SSR, the regression sum of squares, by SST, the total sum of squares. In simple linear regression you can also square the Pearson correlation r. For the example on this page, SSR is 25.6 and SST is 29.2, so R2 is 0.8767."}}, {"@type": "Question", "name": "What is the formula to calculate R2?", "acceptedAnswer": {"@type": "Answer", "text": "R2 equals SSR divided by SST, which also equals 1 minus SSE divided by SST. SSR is the variation the fitted line accounts for, SSE is the leftover error variation, and SST is the total variation in y around its mean. In simple linear regression, R2 also equals r squared."}}, {"@type": "Question", "name": "How do I find the coefficient of determination with the correlation coefficient?", "acceptedAnswer": {"@type": "Answer", "text": "Square r. If the correlation coefficient r is 0.9, then R2 is 0.81, meaning 81 percent of the variation in y is accounted for by the linear relationship with x. If r is negative, squaring removes the sign, so check the slope for direction."}}, {"@type": "Question", "name": "How to calculate the coefficient of determination in Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Put x values in one column and y values in the next, then use =RSQ(y range, x range). Excel takes the known y values first and the known x values second. The result matches squaring =CORREL(y range, x range) for a straight line fit."}}, {"@type": "Question", "name": "Is R2 of 0.75 good?", "acceptedAnswer": {"@type": "Answer", "text": "An R2 of 0.75 means 75 percent of the variation in y is accounted for by x, which is a strong fit in many settings. There is no universal pass mark: studies of human behaviour often see much lower values, while exact physical systems expect values close to 1."}}, {"@type": "Question", "name": "Is an R2 value of 0.9 good?", "acceptedAnswer": {"@type": "Answer", "text": "An R2 of 0.9 means 90 percent of the variation in y is accounted for by the model, a very strong linear fit. Still plot the points: one outlier or a curved pattern can produce a high R2 while the straight line is the wrong shape."}}, {"@type": "Question", "name": "What does an R2 value of 0.95 mean?", "acceptedAnswer": {"@type": "Answer", "text": "An R2 of 0.95 means 95 percent of the variation in y is accounted for by the linear relationship with x, and 5 percent is left unexplained. It does not mean 95 percent of points sit on the line, and it does not prove that x causes y."}}, {"@type": "Question", "name": "What is a good R2 value?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the field and how noisy the data is. As a rough guide, below 0.3 is weak, 0.3 to 0.5 is modest, 0.5 to 0.7 is moderate, 0.7 to 0.9 is strong and above 0.9 is very strong. Compare with typical values in your subject before judging."}}, {"@type": "Question", "name": "Can R2 be negative?", "acceptedAnswer": {"@type": "Answer", "text": "Not for a least squares straight line with an intercept fitted to the same data, where R2 stays between 0 and 1. A negative R2 can appear when predictions come from another model or new data and do worse than simply predicting the mean of y."}}, {"@type": "Question", "name": "What is the difference between r and R2?", "acceptedAnswer": {"@type": "Answer", "text": "The correlation coefficient r runs from minus 1 to 1 and shows strength plus direction. R2 runs from 0 to 1 in simple linear regression and shows the share of variation in y accounted for by x. R2 is r squared, so r of 0.5 gives R2 of only 0.25."}}, {"@type": "Question", "name": "How many data points do I need?", "acceptedAnswer": {"@type": "Answer", "text": "You need at least 2 pairs to draw a line, but 2 points always give R2 of 1, which tells you nothing. Use as many genuine pairs as you have, and treat small samples with care because one point can swing the result."}}, {"@type": "Question", "name": "Why does the calculator reject my data?", "acceptedAnswer": {"@type": "Answer", "text": "The x and y lists must have the same number of values, every entry must be a number, and neither list can be all the same value. If all x values match, no slope exists. If all y values match, SST is zero and R2 is undefined."}}, {"@type": "Question", "name": "How do I find R2 on a TI-84?", "acceptedAnswer": {"@type": "Answer", "text": "Enter x values in L1 and y values in L2, turn on diagnostics, then run LinReg(ax+b) from the STAT CALC menu. The output shows r and r squared. The r squared value is the coefficient of determination for that straight line."}}, {"@type": "Question", "name": "Does a high R2 prove causation?", "acceptedAnswer": {"@type": "Answer", "text": "No. R2 measures how closely points follow a straight line, not why they do. A third factor can drive both x and y. Association is not causation, however high the R2 value is."}}, {"@type": "Question", "name": "Can I download a worked example as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The free one example PDF on this page works x 2, 4, 6, 8, 10 against y 3, 6, 5, 8, 10 step by step, from the means and sums of squares to R2 of 0.8767 and its interpretation."}}]}]}</script>
+<script type="application/json" id="faq-data">[{"q": "How do I calculate the coefficient of determination?", "a": "Fit a straight line to paired x and y values, then divide SSR, the regression sum of squares, by SST, the total sum of squares. In simple linear regression you can also square the Pearson correlation r. For the example on this page, SSR is 25.6 and SST is 29.2, so R2 is 0.8767."}, {"q": "What is the formula to calculate R2?", "a": "R2 equals SSR divided by SST, which also equals 1 minus SSE divided by SST. SSR is the variation the fitted line accounts for, SSE is the leftover error variation, and SST is the total variation in y around its mean. In simple linear regression, R2 also equals r squared."}, {"q": "How do I find the coefficient of determination with the correlation coefficient?", "a": "Square r. If the correlation coefficient r is 0.9, then R2 is 0.81, meaning 81 percent of the variation in y is accounted for by the linear relationship with x. If r is negative, squaring removes the sign, so check the slope for direction."}, {"q": "How to calculate the coefficient of determination in Excel?", "a": "Put x values in one column and y values in the next, then use =RSQ(y range, x range). Excel takes the known y values first and the known x values second. The result matches squaring =CORREL(y range, x range) for a straight line fit."}, {"q": "Is R2 of 0.75 good?", "a": "An R2 of 0.75 means 75 percent of the variation in y is accounted for by x, which is a strong fit in many settings. There is no universal pass mark: studies of human behaviour often see much lower values, while exact physical systems expect values close to 1."}, {"q": "Is an R2 value of 0.9 good?", "a": "An R2 of 0.9 means 90 percent of the variation in y is accounted for by the model, a very strong linear fit. Still plot the points: one outlier or a curved pattern can produce a high R2 while the straight line is the wrong shape."}, {"q": "What does an R2 value of 0.95 mean?", "a": "An R2 of 0.95 means 95 percent of the variation in y is accounted for by the linear relationship with x, and 5 percent is left unexplained. It does not mean 95 percent of points sit on the line, and it does not prove that x causes y."}, {"q": "What is a good R2 value?", "a": "It depends on the field and how noisy the data is. As a rough guide, below 0.3 is weak, 0.3 to 0.5 is modest, 0.5 to 0.7 is moderate, 0.7 to 0.9 is strong and above 0.9 is very strong. Compare with typical values in your subject before judging."}, {"q": "Can R2 be negative?", "a": "Not for a least squares straight line with an intercept fitted to the same data, where R2 stays between 0 and 1. A negative R2 can appear when predictions come from another model or new data and do worse than simply predicting the mean of y."}, {"q": "What is the difference between r and R2?", "a": "The correlation coefficient r runs from minus 1 to 1 and shows strength plus direction. R2 runs from 0 to 1 in simple linear regression and shows the share of variation in y accounted for by x. R2 is r squared, so r of 0.5 gives R2 of only 0.25."}, {"q": "How many data points do I need?", "a": "You need at least 2 pairs to draw a line, but 2 points always give R2 of 1, which tells you nothing. Use as many genuine pairs as you have, and treat small samples with care because one point can swing the result."}, {"q": "Why does the calculator reject my data?", "a": "The x and y lists must have the same number of values, every entry must be a number, and neither list can be all the same value. If all x values match, no slope exists. If all y values match, SST is zero and R2 is undefined."}, {"q": "How do I find R2 on a TI-84?", "a": "Enter x values in L1 and y values in L2, turn on diagnostics, then run LinReg(ax+b) from the STAT CALC menu. The output shows r and r squared. The r squared value is the coefficient of determination for that straight line."}, {"q": "Does a high R2 prove causation?", "a": "No. R2 measures how closely points follow a straight line, not why they do. A third factor can drive both x and y. Association is not causation, however high the R2 value is."}, {"q": "Can I download a worked example as a PDF?", "a": "Yes. The free one example PDF on this page works x 2, 4, 6, 8, 10 against y 3, 6, 5, 8, 10 step by step, from the means and sums of squares to R2 of 0.8767 and its interpretation."}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HRToolsHub","url":"https://hrtoolshub.com/"}</script></head><body>
+<aside class="sidebar" aria-label="Site">
+<a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub<br>Hub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator" aria-current="page"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/></svg>Hours</a>
+</nav>
+<nav class="side-nav side-bottom"><button type="button" data-ask><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>Ask</button></nav>
+</aside>
+
+
+<main id="main"><div class="wrap">
+<div class="dashboard-top"><div class="greeting">
+<p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../pay-and-salary/">Pay &amp; Salary</a> &rsaquo; Coefficient of Determination Calculator</p>
+<p class="greet">Hello, <em>fit checker</em></p>
+<p class="greeting-sub">See how much of the movement in y follows a straight line with x.</p></div>
+<div class="top-tools"><div class="top-search"><form class="search" id="site-search" role="search">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="search-input" type="search" placeholder="Search pay tools and guides" aria-label="Search pay tools and guides" autocomplete="off">
+<button type="submit">Search</button></form><div class="suggestions" id="suggestions" aria-label="Search suggestions"></div></div></div></div>
+
+<div class="hero-bento"><div class="featured-blob">
+<img src="../assets/hr-team-3.jpg" alt="Team reviewing figures and charts at a desk" width="1200" height="800">
+<div class="featured-copy"><span class="eyebrow"><i></i>Statistics calculator 2027</span>
+<h1>Coefficient of Determination Calculator</h1>
+<p class="answer">A coefficient of determination calculator finds R squared for x and y data: square the correlation r, or divide SSR by SST. Paste your pairs to get R2 as a decimal and percent, plus the regression line and scatter chart. For x 2, 4, 6, 8, 10 and y 3, 6, 5, 8, 10, R2 is 0.8767, so 87.67 percent of y variation is accounted for by x.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Figures checked 31 December 2026</p>
+<p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
+<div class="hero-actions"><a class="btn btn-primary" href="#calculator">Use the calculator</a><a class="btn btn-glass" href="coefficient-of-determination-one-example-guide.pdf" download>Free PDF example</a></div>
+</div><div class="thumb-row"><span>R2 = SSR / SST = r squared</span></div></div>
+<div class="hero-side"><div class="pay-widget">
+<img src="../assets/hr-team-4.jpg" alt="" width="800" height="600"><div class="sun" aria-hidden="true"></div>
+<div class="pay-widget-copy"><small>Your R squared</small><strong id="hero-r2">0.8767</strong>
+<span class="per"><span id="hero-r2pct">87.67%</span> of the variation in y accounted for by x</span><br>
+<span class="chip">Updates as you type</span></div></div>
+<div class="next-card"><div class="next-head"><h3>Take it with you</h3><span class="tag" style="margin:0">Free PDF</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="People checking a worked example" width="76" height="76">
+<div><strong>One worked example, one page</strong><span>x 2, 4, 6, 8, 10 against y 3, 6, 5, 8, 10, worked step by step.</span></div></div>
+<a class="btn btn-primary" href="coefficient-of-determination-one-example-guide.pdf" download>Download the free PDF</a></div>
+</div></div>
+
+<div class="stats" aria-label="Key R squared figures">
+<div class="stat"><strong>0.8767</strong><span>R2 for the worked example pairs</span></div>
+<div class="stat"><strong>87.67%</strong><span>of y variation accounted for by x</span></div>
+<div class="stat"><strong>0.9363</strong><span>correlation r, squared to get R2</span></div>
+<div class="stat"><strong>y = 0.8x + 1.6</strong><span>regression line for the example</span></div></div>
+
+<nav class="shortcuts" aria-label="Contents">
+<a class="shortcut" href="#calculator">Calculator</a>
+<a class="shortcut" href="#formula">Formula</a>
+<a class="shortcut" href="#interpretation">Interpretation</a>
+<a class="shortcut" href="#more-questions">More questions</a>
+<a class="shortcut" href="#worked-example">Worked example</a>
+<a class="shortcut" href="#faq">Questions</a></nav>
+
+<section class="section" id="calculator">
+<div class="section-head"><div><span class="eyebrow"><i></i>Free tool</span>
+<h2 style="margin-top:14px">R squared calculator: paired x and y values</h2>
+<p>Paste your x values in the first box and the matching y values in the second, separated by commas, spaces or new lines. The order matters: the first y belongs with the first x. You get R2, the correlation r, the regression line and a scatter chart.</p></div>
+<a class="btn btn-soft" href="coefficient-of-determination-one-example-guide.pdf" download>Free PDF example</a></div>
+<div class="calc-shell" style="grid-template-columns:1fr"><div class="calc-card">
+<div class="calc-form"><h3>Your paired data</h3>
+<p class="note">Formulas: R2 = SSR / SST = 1 - SSE / SST. In simple linear regression R2 also equals r squared. Slope = Sxy / Sxx and intercept = mean of y minus slope times mean of x.</p>
+<div class="presets" aria-label="Examples">
+<button type="button" data-preset="2, 4, 6, 8, 10|3, 6, 5, 8, 10">Worked example</button>
+<button type="button" data-preset="1, 2, 3, 4, 5|2, 4, 6, 8, 10">Perfect line</button>
+<button type="button" data-preset="1, 2, 3, 4, 5|10, 8, 7, 5, 3">Negative trend</button>
+<button type="button" data-preset="1, 2, 3, 4, 5, 6|5, 3, 6, 4, 7, 5">Weak fit</button>
+</div>
+<div class="calc-grid">
+<div class="field"><label for="t-x">X values (predictor)</label><textarea id="t-x" aria-describedby="t-error">2, 4, 6, 8, 10</textarea></div>
+<div class="field"><label for="t-y">Y values (response)</label><textarea id="t-y" aria-describedby="t-error">3, 6, 5, 8, 10</textarea></div>
+</div>
+<p class="note" id="t-error" role="alert" hidden></p>
+<div class="results" aria-live="polite">
+<div class="net"><small>Coefficient of determination R2</small><strong id="t-r2">0.8767</strong><span id="t-r2pct">87.67% of the variation in y accounted for by x</span></div>
+<div class="breakdown">
+<div><span>Correlation r</span><strong id="t-r">0.9363</strong></div>
+<div><span>Regression line</span><strong id="t-line">y = 0.8x + 1.6</strong></div>
+<div><span>Slope</span><strong id="t-slope">0.8</strong></div>
+<div><span>Intercept</span><strong id="t-intercept">1.6</strong></div>
+<div><span>Pairs (n)</span><strong id="t-n">5</strong></div>
+<div><span>SSR (explained)</span><strong id="t-ssr">25.6</strong></div>
+<div><span>SSE (leftover error)</span><strong id="t-sse">3.6</strong></div>
+<div><span>SST (total)</span><strong id="t-sst">29.2</strong></div>
+</div>
+<p id="t-summary" style="margin-top:16px"></p>
+<canvas id="scatter" width="880" height="520" role="img" aria-label="Scatter chart of your x and y points with the fitted regression line"></canvas>
+<p class="note">Dots are your data pairs. The line is the least squares regression line. Points hugging the line give R2 close to 1. A wide cloud gives R2 close to 0.</p>
+</div></div></div></div></section>
+
+<section class="section" id="formula">
+<div class="section-head"><div><span class="eyebrow"><i></i>Formula</span>
+<h2 style="margin-top:14px">Coefficient of determination formula: SSR, SST and r squared</h2>
+<p>Three sums of squares split the total variation in y into the part the line accounts for and the part left over. Their ratio is R2.</p></div></div>
+<img class="banner" src="../assets/hr-team-1.jpg" alt="People comparing figures together" loading="lazy" style="width:100%;border-radius:24px;margin-bottom:22px">
+<div class="grid g3">
+<div class="card"><h3>R2 from sums of squares</h3><p><strong>R2 = SSR / SST = 1 - SSE / SST.</strong> SST is the total sum of squares, the variation of y around its mean. SSR is the regression sum of squares, the variation the fitted line accounts for. SSE is the error sum of squares, the leftover variation around the line. For a fitted line with an intercept, SST = SSR + SSE.</p></div>
+<div class="card"><h3>R2 in regression</h3><p>Fit the line y = slope times x plus intercept first. Slope = Sxy / Sxx and intercept = mean of y minus slope times mean of x. Predicted values from that line give SSR and SSE. R2 then says what share of the y variation the line accounts for, from 0 for no linear fit to 1 for points exactly on the line.</p></div>
+<div class="card"><h3>R squared in Excel</h3><p>Use <strong>=RSQ(y range, x range)</strong>, y first, or square the correlation with =CORREL(y range, x range). For the worked example both return 0.8767. =SLOPE(y range, x range) returns 0.8 and =INTERCEPT(y range, x range) returns 1.6.</p></div>
+</div></section>
+
+<section class="section" id="interpretation">
+<div class="section-head"><div><span class="eyebrow"><i></i>Interpretation</span>
+<h2 style="margin-top:14px">Coefficient of determination interpretation</h2>
+<p>Read R2 as a percentage of variation accounted for. Multiply by 100: R2 of 0.64 means 64 percent of the variation in y aligns with the linear trend in x, and 36 percent is left to other factors and noise.</p></div></div>
+<div class="table-scroll"><table>
+<thead><tr><th>R2</th><th>Variation in y accounted for</th><th>Plain reading</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>0%</td><td>The line is flat. x tells you nothing linear about y.</td></tr>
+<tr><td>0.25</td><td>25%</td><td>Modest. This is r of 0.5 squared, so a fair correlation still leaves most variation unexplained.</td></tr>
+<tr><td>0.5</td><td>50%</td><td>Moderate. Half the variation follows the line, half does not.</td></tr>
+<tr><td>0.75</td><td>75%</td><td>Strong in most people and business data.</td></tr>
+<tr><td>0.9</td><td>90%</td><td>Very strong. Check the chart for one outlier doing the work.</td></tr>
+<tr><td>0.95</td><td>95%</td><td>Very tight fit. Still not proof that x causes y.</td></tr>
+<tr><td>1</td><td>100%</td><td>Every point sits exactly on the line.</td></tr>
+</tbody></table></div>
+<p class="note" style="margin-top:14px">There is no universal good R2. Penn State statistics teaching notes that social science data on human behaviour often struggles to pass 25 to 30 percent, while engineers working with exact systems may reject 30 percent. Compare with typical values in your field.</p>
+</section>
+
+<section class="section" id="common-mistakes">
+<div class="section-head"><div><span class="eyebrow"><i></i>Watch outs</span>
+<h2 style="margin-top:14px">Common mistakes</h2></div></div>
+<div class="grid g3">
+<div class="card"><h3>Reading R2 as causation</h3><p>A high R2 shows points follow a line. It cannot show x causes y. Training hours and sales can both rise in a busy season without one causing the other.</p></div>
+<div class="card"><h3>Losing the direction</h3><p>Squaring removes the sign. r of 0.9 and r of minus 0.9 both give R2 of 0.81. Always report the slope or r beside R2 so readers know whether y rises or falls with x.</p></div>
+<div class="card"><h3>Calling it points on the line</h3><p>R2 of 0.8767 does not mean 87.67 percent of points lie on the line. In the worked example no point sits exactly on y = 0.8x + 1.6, yet 87.67 percent of the variation is accounted for.</p></div>
+<div class="card"><h3>Trusting one number over the chart</h3><p>Curved data and single outliers can both produce a high R2 for a straight line that fits badly. Look at the scatter chart and the leftover pattern before using the line to predict.</p></div>
+<div class="card"><h3>Adding predictors to inflate R2</h3><p>In multiple regression, adding more predictors never lowers plain R2 on the same data, even if they add nothing real. Use adjusted R2 when comparing models with different numbers of predictors.</p></div>
+<div class="card"><h3>Expecting negative R2 here</h3><p>A least squares line with an intercept fitted to its own data gives R2 between 0 and 1. Negative values come from predictions judged on other data or from models without that fit, where results can be worse than predicting the mean.</p></div>
+</div></section>
+
+<section class="section" id="problems">
+<div class="section-head"><div><span class="eyebrow"><i></i>Real problems</span>
+<h2 style="margin-top:14px">R squared problems people run into</h2></div></div>
+<img class="banner" src="../assets/hr-team-2.jpg" alt="HR team discussing results" loading="lazy" style="width:100%;border-radius:24px;margin-bottom:22px">
+<div class="grid g3">
+<div class="card"><h3>High R2, tiny effect</h3><p>R2 can be 0.95 while the slope is so small that changing x barely moves y. Report the slope in real units beside R2, for example extra sales per training hour, before acting on the result.</p></div>
+<div class="card"><h3>Lists that do not match</h3><p>Excel returns an error when the y and x ranges differ in length, and a divide by zero error when a range has no variation. This calculator says which list to fix instead of showing a wrong number.</p></div>
+<div class="card"><h3>Two points, perfect score</h3><p>Any 2 pairs make a perfect line and R2 of 1. That is arithmetic, not evidence. Collect more pairs before claiming a relationship, especially for pay, sales or performance decisions.</p></div>
+</div></section>
+
+<section class="section" id="more-questions">
+<div class="section-head"><div><span class="eyebrow"><i></i>Questions</span>
+<h2 style="margin-top:14px">More R squared questions</h2></div></div>
+<div class="bento"><div class="card"><h3>Is R2 of 0.75 good?</h3><p>It means 75 percent of the variation in y is accounted for by x. That is strong in most people data, such as training hours against sales, and ordinary in exact lab data. Judge it against typical values in your field, not a universal cutoff.</p></div><div class="card"><h3>Is an R2 value of 0.9 good?</h3><p>Yes, 90 percent of the variation in y is accounted for by the line. Before celebrating, look at the scatter chart: a single far away point can lift R2 while the rest of the points show no pattern at all.</p></div><div class="card"><h3>What does an R2 value of 0.95 mean?</h3><p>95 percent of the variation in y is accounted for by x and 5 percent is unexplained. It is not a 95 percent accuracy score, not the share of points on the line, and not proof of cause and effect.</p></div><div class="card"><h3>How do I calculate the coefficient of determination in Excel?</h3><p>Use =RSQ(y range, x range), with y first. Squaring =CORREL(y range, x range) gives the same number for a straight line. Mismatched ranges return an error, just as this calculator asks you to fix the lists.</p></div><div class="card"><h3>How do I find it with the correlation coefficient?</h3><p>Square r. A correlation of 0.9363 in the worked example squares to R2 of 0.8767. A correlation of minus 0.9363 would give the same R2, with a downward slope instead of an upward one.</p></div><div class="card"><h3>How do I find R2 on a TI-84 calculator?</h3><p>Put x in L1 and y in L2, switch diagnostics on, then run LinReg(ax+b). Read r squared from the output. That is the coefficient of determination for the fitted straight line.</p></div><div class="card"><h3>Is CV percent the same as R2?</h3><p>No. CV percent, the coefficient of variation, compares a standard deviation with a mean for one set of values. R2 compares two paired variables and the fit of a line. They answer different questions, so do not swap them.</p></div></div></section>
+
+<section class="section" id="worked-example" style="padding-top:0">
+<div class="section-head"><div><span class="eyebrow"><i></i>Solved example</span>
+<h2 style="margin-top:14px">Coefficient of determination solved example</h2>
+<p>x values 2, 4, 6, 8, 10 with y values 3, 6, 5, 8, 10. Think training hours against units sold if you want a workplace picture. Every step below can be checked by hand.</p></div></div>
+<div class="table-scroll"><table>
+<thead><tr><th>Step</th><th>Working</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td>Means</td><td>Mean of x = 30 / 5. Mean of y = 32 / 5.</td><td>x mean 6, y mean 6.4</td></tr>
+<tr><td>Sums</td><td>Sxy = 32, Sxx = 40, Syy = 29.2 from deviations around the means.</td><td>Sxy 32, Sxx 40, SST 29.2</td></tr>
+<tr><td>Line</td><td>Slope = 32 / 40 = 0.8. Intercept = 6.4 - 0.8 x 6 = 1.6.</td><td>y = 0.8x + 1.6</td></tr>
+<tr><td>Predicted y</td><td>3.2, 4.8, 6.4, 8.0, 9.6 against actual 3, 6, 5, 8, 10.</td><td>Leftovers -0.2, 1.2, -1.4, 0, 0.4</td></tr>
+<tr><td>Sums of squares</td><td>SSE = 0.04 + 1.44 + 1.96 + 0 + 0.16 = 3.6. SSR = SST - SSE.</td><td>SSE 3.6, SSR 25.6, SST 29.2</td></tr>
+<tr><td>R2</td><td>R2 = SSR / SST = 25.6 / 29.2. Also r = 32 / square root of (40 x 29.2) = 0.9363, and 0.9363 squared = 0.8767.</td><td>R2 0.8767, or 87.67%</td></tr>
+</tbody></table></div>
+<p style="margin-top:14px">Interpretation: 87.67 percent of the variation in y is accounted for by the linear relationship with x, and 12.33 percent is left unexplained. The slope says each extra unit of x goes with 0.8 more units of y in this sample.</p>
+<p style="margin-top:14px"><a class="btn btn-primary" href="coefficient-of-determination-one-example-guide.pdf" download>Download the free one example PDF</a></p>
+</section>
+
+<section class="section" id="related-pages">
+<div class="section-head"><div><span class="eyebrow"><i></i>Keep going</span>
+<h2 style="margin-top:14px">Related pages</h2></div></div>
+<div class="grid g3">
+<div class="card"><div class="rel-band" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)"></div><h3><a href="../raise-calculator/">Raise Calculator</a></h3><p>Turn a percent, flat amount or new pay offer into new salary, hourly pay and the paycheck bump.</p></div>
+<div class="card"><div class="rel-band" style="background:linear-gradient(135deg,#0b2a5b,#10b981)"></div><h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a></h3><p>Convert annual salary to an hourly rate using your real paid hours per week.</p></div>
+<div class="card"><div class="rel-band" style="background:linear-gradient(135deg,#f59e0b,#f97316)"></div><h3><a href="../sales-performance-review-questions/">Sales Performance Review Questions</a></h3><p>Questions for reviewing sales results, targets and next steps with your team.</p></div>
+<div class="card"><div class="rel-band" style="background:linear-gradient(135deg,#164e8f,#38bdf8)"></div><h3><a href="../pay-and-salary/">Pay and Salary Hub</a></h3><p>All HRToolsHub pay calculators and guides in one place.</p></div>
+</div></section>
+
+<section class="section" id="faq" style="padding-bottom:8px">
+<div class="section-head"><div><span class="eyebrow"><i></i>FAQ</span>
+<h2 style="margin-top:14px">Frequently asked questions</h2></div></div>
+<div class="faq-grid"><div class="faq-side"><div class="card">
+<h3>Sources</h3>
+<p><a href="https://online.stat.psu.edu/stat462/node/95/">Penn State STAT 462: The Coefficient of Determination, r-squared</a> for SSR, SSE, SST and interpretation.</p>
+<p><a href="https://openbooks.macewan.ca/introstats/chapter/13-6-coefficient-of-determination/">MacEwan University, Introduction to Applied Statistics: The Coefficient of Determination</a> for R2 equals r squared equals SSR over SST.</p>
+<p><a href="https://stats.libretexts.org/Courses/Red_Rocks_Community_College/Introduction_to_Statistics_(RRCC)/09%3A_Bivariate_Data_Correlation_and_Regression/9.03%3A_Calculating_r/9.3.01%3A_Interpretation_of_r-squared">Statistics LibreTexts: Interpretation of r-squared</a> for plain language interpretation.</p>
+<h3 style="margin-top:18px">Page guide</h3>
+<p>Tap Ask guide at the bottom right and ask about R2, the formula or the worked example. Answers come only from this page.</p>
+</div></div>
+<div class="faq"><details><summary>How do I calculate the coefficient of determination?</summary><p>Fit a straight line to paired x and y values, then divide SSR, the regression sum of squares, by SST, the total sum of squares. In simple linear regression you can also square the Pearson correlation r. For the example on this page, SSR is 25.6 and SST is 29.2, so R2 is 0.8767.</p></details><details><summary>What is the formula to calculate R2?</summary><p>R2 equals SSR divided by SST, which also equals 1 minus SSE divided by SST. SSR is the variation the fitted line accounts for, SSE is the leftover error variation, and SST is the total variation in y around its mean. In simple linear regression, R2 also equals r squared.</p></details><details><summary>How do I find the coefficient of determination with the correlation coefficient?</summary><p>Square r. If the correlation coefficient r is 0.9, then R2 is 0.81, meaning 81 percent of the variation in y is accounted for by the linear relationship with x. If r is negative, squaring removes the sign, so check the slope for direction.</p></details><details><summary>How to calculate the coefficient of determination in Excel?</summary><p>Put x values in one column and y values in the next, then use =RSQ(y range, x range). Excel takes the known y values first and the known x values second. The result matches squaring =CORREL(y range, x range) for a straight line fit.</p></details><details><summary>Is R2 of 0.75 good?</summary><p>An R2 of 0.75 means 75 percent of the variation in y is accounted for by x, which is a strong fit in many settings. There is no universal pass mark: studies of human behaviour often see much lower values, while exact physical systems expect values close to 1.</p></details><details><summary>Is an R2 value of 0.9 good?</summary><p>An R2 of 0.9 means 90 percent of the variation in y is accounted for by the model, a very strong linear fit. Still plot the points: one outlier or a curved pattern can produce a high R2 while the straight line is the wrong shape.</p></details><details><summary>What does an R2 value of 0.95 mean?</summary><p>An R2 of 0.95 means 95 percent of the variation in y is accounted for by the linear relationship with x, and 5 percent is left unexplained. It does not mean 95 percent of points sit on the line, and it does not prove that x causes y.</p></details><details><summary>What is a good R2 value?</summary><p>It depends on the field and how noisy the data is. As a rough guide, below 0.3 is weak, 0.3 to 0.5 is modest, 0.5 to 0.7 is moderate, 0.7 to 0.9 is strong and above 0.9 is very strong. Compare with typical values in your subject before judging.</p></details><details><summary>Can R2 be negative?</summary><p>Not for a least squares straight line with an intercept fitted to the same data, where R2 stays between 0 and 1. A negative R2 can appear when predictions come from another model or new data and do worse than simply predicting the mean of y.</p></details><details><summary>What is the difference between r and R2?</summary><p>The correlation coefficient r runs from minus 1 to 1 and shows strength plus direction. R2 runs from 0 to 1 in simple linear regression and shows the share of variation in y accounted for by x. R2 is r squared, so r of 0.5 gives R2 of only 0.25.</p></details><details><summary>How many data points do I need?</summary><p>You need at least 2 pairs to draw a line, but 2 points always give R2 of 1, which tells you nothing. Use as many genuine pairs as you have, and treat small samples with care because one point can swing the result.</p></details><details><summary>Why does the calculator reject my data?</summary><p>The x and y lists must have the same number of values, every entry must be a number, and neither list can be all the same value. If all x values match, no slope exists. If all y values match, SST is zero and R2 is undefined.</p></details><details><summary>How do I find R2 on a TI-84?</summary><p>Enter x values in L1 and y values in L2, turn on diagnostics, then run LinReg(ax+b) from the STAT CALC menu. The output shows r and r squared. The r squared value is the coefficient of determination for that straight line.</p></details><details><summary>Does a high R2 prove causation?</summary><p>No. R2 measures how closely points follow a straight line, not why they do. A third factor can drive both x and y. Association is not causation, however high the R2 value is.</p></details><details><summary>Can I download a worked example as a PDF?</summary><p>Yes. The free one example PDF on this page works x 2, 4, 6, 8, 10 against y 3, 6, 5, 8, 10 step by step, from the means and sums of squares to R2 of 0.8767 and its interpretation.</p></details></div></div></section>
+</div></main>
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/raise-calculator/" style="color:#dbeafe">Raise Calculator</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+
+<nav class="mobile-nav" aria-label="Site">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="#faq"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>FAQ</a>
+<a href="../salary-to-hourly-calculator/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hourly</a>
+</nav>
+
+<button class="mascot-btn" type="button" data-ask aria-label="Ask the HRToolsHub guide">Ask guide</button>
+<div class="mascot-panel" role="dialog" aria-label="HRToolsHub page guide"><h3>Page guide</h3>
+<p class="note">Answers come only from this page. If the answer is not here, the guide will say so.</p>
+<div class="ans" id="mascot-ans">Ask a question about this page, or tap a suggestion.</div>
+<input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question">
+<p style="margin-top:14px"><button class="btn btn-primary" type="button" id="mascot-go" style="min-height:44px">Ask</button></p>
+<div><button class="chip-btn" type="button">How do I calculate the coefficient of determination?</button><button class="chip-btn" type="button">Is an R2 value of 0.9 good?</button><button class="chip-btn" type="button">What does an R2 value of 0.95 mean?</button></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.'))}else{prompt('Copy this link:',location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the direct answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel');
+document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>panel.classList.toggle('open')));
+function askMascot(q){const box=document.getElementById('mascot-ans');const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many']);const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2&&!stop.has(w));let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(f.q.toLowerCase().replace(/,/g,'').includes(w))s+=2;if(f.a.toLowerCase().replace(/,/g,'').includes(w))s+=1});if(s>score){score=s;best=f}});box.textContent=(best&&score>=4)?best.a:"I do not know that from this page. Please check the FAQ section below."}
+document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+const PAGES=[['Coefficient of Determination Calculator','#calculator','This page'],['R squared formula','#formula','Guide'],['R2 interpretation','#interpretation','Guide'],['More R squared questions','#more-questions','Questions'],['Worked example','#worked-example','Example'],['Frequently asked questions','#faq','Questions'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['Raise Calculator','../raise-calculator/','Tool'],['Salary to Hourly Calculator','../salary-to-hourly-calculator/','Tool'],['Sales Performance Review Questions','../sales-performance-review-questions/','Guide'],['HRToolsHub Home','../','Home']];
+const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
+function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
+sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
+document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try R squared, formula or questions.')});
+</script>
+<script>
+function parseList(id){var raw=document.getElementById(id).value.trim();if(!raw)return[];return raw.split(/[\s,;]+/).filter(function(t){return t!==''}).map(Number)}
+function fmtN(v,d){return Number(v.toFixed(d===undefined?4:d)).toString()}
+function clearCalc(msg){var e=document.getElementById('t-error');e.textContent=msg;e.hidden=false;
+['t-r2','t-r','t-line','t-slope','t-intercept','t-n','t-ssr','t-sse','t-sst','hero-r2'].forEach(function(id){document.getElementById(id).textContent='n/a'});
+document.getElementById('t-r2pct').textContent='Fix the data to see the result';
+document.getElementById('hero-r2pct').textContent='n/a';
+document.getElementById('t-summary').textContent='Fix the inputs above to see your result.';
+var c=document.getElementById('scatter');c.getContext('2d').clearRect(0,0,c.width,c.height)}
+function drawScatter(xs,ys,slope,intercept){var c=document.getElementById('scatter'),g=c.getContext('2d');var W=c.width,H=c.height,pad=56;
+g.clearRect(0,0,W,H);g.fillStyle='#ffffff';g.fillRect(0,0,W,H);
+var xmin=Math.min.apply(null,xs),xmax=Math.max.apply(null,xs),ymin=Math.min.apply(null,ys),ymax=Math.max.apply(null,ys);
+var xspan=(xmax-xmin)||1,yspan=(ymax-ymin)||1;xmin-=xspan*0.12;xmax+=xspan*0.12;ymin-=yspan*0.15;ymax+=yspan*0.15;
+function X(v){return pad+(v-xmin)/(xmax-xmin)*(W-pad*1.4)}
+function Y(v){return H-pad-(v-ymin)/(ymax-ymin)*(H-pad*1.6)}
+g.strokeStyle='#cbd5e1';g.lineWidth=1;g.beginPath();g.moveTo(pad,24);g.lineTo(pad,H-pad);g.lineTo(W-24,H-pad);g.stroke();
+g.fillStyle='#475569';g.font='15px Inter, sans-serif';g.fillText('x',W-34,H-pad+26);g.fillText('y',pad-24,32);
+g.fillText(fmtN(xmin,2),pad-12,H-pad+24);g.fillText(fmtN(xmax,2),W-70,H-pad+24);
+g.fillText(fmtN(ymax,2),8,34);g.fillText(fmtN(ymin,2),8,H-pad);
+g.strokeStyle='#f97316';g.lineWidth=3;g.beginPath();g.moveTo(X(xmin),Y(slope*xmin+intercept));g.lineTo(X(xmax),Y(slope*xmax+intercept));g.stroke();
+g.fillStyle='#1d4ed8';xs.forEach(function(x,i){g.beginPath();g.arc(X(x),Y(ys[i]),7,0,Math.PI*2);g.fill()})}
+function toolCalc(){var xs=parseList('t-x'),ys=parseList('t-y');var errors=[];
+if(xs.some(function(v){return !isFinite(v)})||ys.some(function(v){return !isFinite(v)}))errors.push('Every entry must be a number. Remove words or symbols from the lists.');
+if(xs.length!==ys.length)errors.push('The x and y lists must have the same number of values. You entered '+xs.length+' x values and '+ys.length+' y values.');
+if(xs.length<2||ys.length<2)errors.push('Enter at least 2 pairs of x and y values.');
+if(errors.length){clearCalc(errors.join(' '));return}
+var n=xs.length,mx=xs.reduce(function(a,b){return a+b},0)/n,my=ys.reduce(function(a,b){return a+b},0)/n;
+var sxx=0,syy=0,sxy=0;for(var i=0;i<n;i++){sxx+=(xs[i]-mx)*(xs[i]-mx);syy+=(ys[i]-my)*(ys[i]-my);sxy+=(xs[i]-mx)*(ys[i]-my)}
+if(sxx===0){clearCalc('All x values are the same, so no slope or regression line exists. Enter x values that vary.');return}
+if(syy===0){clearCalc('All y values are the same, so SST is zero and R2 is undefined. Enter y values that vary.');return}
+var e=document.getElementById('t-error');e.textContent='';e.hidden=true;
+var slope=sxy/sxx,intercept=my-slope*mx,r=sxy/Math.sqrt(sxx*syy),r2=r*r;
+var sst=syy,ssr=slope*sxy,sse=sst-ssr;if(Math.abs(sse)<1e-12)sse=0;
+var pct=r2*100;
+document.getElementById('t-r2').textContent=r2.toFixed(4);
+document.getElementById('t-r2pct').textContent=pct.toFixed(2)+'% of the variation in y accounted for by x';
+document.getElementById('hero-r2').textContent=r2.toFixed(4);
+document.getElementById('hero-r2pct').textContent=pct.toFixed(2)+'%';
+document.getElementById('t-r').textContent=r.toFixed(4);
+document.getElementById('t-line').textContent='y = '+fmtN(slope)+'x '+(intercept<0?'- '+fmtN(Math.abs(intercept)):'+ '+fmtN(intercept));
+document.getElementById('t-slope').textContent=fmtN(slope);
+document.getElementById('t-intercept').textContent=fmtN(intercept);
+document.getElementById('t-n').textContent=n;
+document.getElementById('t-ssr').textContent=fmtN(ssr);
+document.getElementById('t-sse').textContent=fmtN(sse);
+document.getElementById('t-sst').textContent=fmtN(sst);
+var strength=r2>=0.9?'a very strong':r2>=0.7?'a strong':r2>=0.5?'a moderate':r2>=0.3?'a modest':'a weak';
+var dir=slope>0?'rises':slope<0?'falls':'does not change';
+document.getElementById('t-summary').textContent='R2 is '+r2.toFixed(4)+', so '+pct.toFixed(2)+' percent of the variation in y is accounted for by the linear relationship with x, and '+(100-pct).toFixed(2)+' percent is left unexplained. That is '+strength+' linear fit. The correlation r is '+r.toFixed(4)+' and y '+dir+' as x increases, by '+fmtN(Math.abs(slope))+' units of y per unit of x.'+(n===2?' With only 2 pairs R2 is always 1, so collect more pairs before claiming a relationship.':'');
+drawScatter(xs,ys,slope,intercept)}
+['t-x','t-y'].forEach(function(id){document.getElementById(id).addEventListener('input',toolCalc)});
+document.querySelectorAll('[data-preset]').forEach(function(b){b.addEventListener('click',function(){var p=b.getAttribute('data-preset').split('|');document.getElementById('t-x').value=p[0];document.getElementById('t-y').value=p[1];toolCalc()})});
+toolCalc();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
+</script>
+</body></html>

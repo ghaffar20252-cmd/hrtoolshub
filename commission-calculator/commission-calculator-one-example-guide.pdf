@@ -1,0 +1,48 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1141 >>
+stream
+BT /F1 20 Tf 56 760 Td (Commission Calculator - One Worked Example) Tj ET
+BT /F1 12 Tf 56 724 Td (HRToolsHub - Figures checked 31 December 2026) Tj ET
+BT /F1 12 Tf 56 704 Td () Tj ET
+BT /F1 12 Tf 56 684 Td (Example: a $50,000 sale at a 10 percent commission rate.) Tj ET
+BT /F1 12 Tf 56 664 Td () Tj ET
+BT /F1 12 Tf 56 644 Td (Step 1: Turn the rate into a decimal. 10 percent is 0.10.) Tj ET
+BT /F1 12 Tf 56 624 Td (Step 2: Multiply the sale amount by the rate. $50,000 x 0.10 = $5,000.) Tj ET
+BT /F1 12 Tf 56 604 Td (Step 3: That $5,000 is the gross commission, before any split,) Tj ET
+BT /F1 12 Tf 56 584 Td (draws, fees or tax withholding.) Tj ET
+BT /F1 12 Tf 56 564 Td (Step 4: Net revenue for the seller is $50,000 - $5,000 = $45,000.) Tj ET
+BT /F1 12 Tf 56 544 Td () Tj ET
+BT /F1 12 Tf 56 524 Td (Formula: commission = sale amount x commission rate / 100.) Tj ET
+BT /F1 12 Tf 56 504 Td (Total pay = base salary + your commission.) Tj ET
+BT /F1 12 Tf 56 484 Td (Effective rate = your commission / sale amount x 100.) Tj ET
+BT /F1 12 Tf 56 464 Td () Tj ET
+BT /F1 12 Tf 56 444 Td (Estimate only, not tax, legal or payroll advice.) Tj ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001434 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1504
+%%EOF

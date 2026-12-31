@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2101 >>
+stream
+BT /F2 16 Tf 56 790 Td (Coefficient of Determination: One Worked Example) Tj ET
+BT /F1 11 Tf 56 765 Td (HRToolsHub - free one example guide - 2027) Tj ET
+BT /F1 12 Tf 56 725 Td (Data pairs: x = 2, 4, 6, 8, 10 and y = 3, 6, 5, 8, 10.) Tj ET
+BT /F1 12 Tf 56 704 Td (Think training hours \(x\) against units sold \(y\).) Tj ET
+BT /F2 13 Tf 56 663 Td (Step 1 - Means) Tj ET
+BT /F1 12 Tf 56 641 Td (Mean of x = 30 / 5 = 6. Mean of y = 32 / 5 = 6.4.) Tj ET
+BT /F2 13 Tf 56 620 Td (Step 2 - Sums around the means) Tj ET
+BT /F1 12 Tf 56 598 Td (Sxy = 32, Sxx = 40, Syy = SST = 29.2.) Tj ET
+BT /F2 13 Tf 56 577 Td (Step 3 - Regression line) Tj ET
+BT /F1 12 Tf 56 555 Td (Slope = Sxy / Sxx = 32 / 40 = 0.8.) Tj ET
+BT /F1 12 Tf 56 534 Td (Intercept = 6.4 - 0.8 x 6 = 1.6. Line: y = 0.8x + 1.6.) Tj ET
+BT /F2 13 Tf 56 513 Td (Step 4 - Predicted values and leftovers) Tj ET
+BT /F1 12 Tf 56 491 Td (Predicted y: 3.2, 4.8, 6.4, 8.0, 9.6.) Tj ET
+BT /F1 12 Tf 56 470 Td (Leftovers \(actual minus predicted\): -0.2, 1.2, -1.4, 0, 0.4.) Tj ET
+BT /F2 13 Tf 56 449 Td (Step 5 - Sums of squares) Tj ET
+BT /F1 12 Tf 56 427 Td (SSE = 0.04 + 1.44 + 1.96 + 0 + 0.16 = 3.6.) Tj ET
+BT /F1 12 Tf 56 406 Td (SSR = SST - SSE = 29.2 - 3.6 = 25.6.) Tj ET
+BT /F2 13 Tf 56 385 Td (Step 6 - R squared) Tj ET
+BT /F1 12 Tf 56 363 Td (R2 = SSR / SST = 25.6 / 29.2 = 0.8767.) Tj ET
+BT /F1 12 Tf 56 342 Td (Check: r = 32 / sqrt\(40 x 29.2\) = 0.9363, and 0.9363 squared = 0.8767.) Tj ET
+BT /F1 12 Tf 56 301 Td (Interpretation: 87.67 percent of the variation in y is accounted for) Tj ET
+BT /F1 12 Tf 56 280 Td (by the linear relationship with x. 12.33 percent is left unexplained.) Tj ET
+BT /F1 12 Tf 56 259 Td (The slope says each extra unit of x goes with 0.8 more units of y) Tj ET
+BT /F1 12 Tf 56 238 Td (in this sample. R2 alone does not prove that x causes y.) Tj ET
+BT /F1 12 Tf 56 197 Td (Excel check: =RSQ\(y range, x range\) returns 0.8767.) Tj ET
+BT /F1 10 Tf 56 176 Td (Sources: Penn State STAT 462; MacEwan University Introduction to) Tj ET
+BT /F1 10 Tf 56 157 Td (Applied Statistics, chapter 13.6. By the HRToolsHub team.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002404 00000 n 
+0000002474 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2549
+%%EOF

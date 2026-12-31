@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1267 >>
+stream
+BT /F2 16 Tf 56 770 Td (HRToolsHub - One Worked Example) Tj ET
+BT /F2 14 Tf 56 745 Td (If I Leave at 6am, What Time Will I Arrive?) Tj ET
+BT /F1 11 Tf 56 702 Td (Example: 100 miles at an average 60 mph, with one 20 minute stop,) Tj ET
+BT /F1 11 Tf 56 682 Td (leaving at 6:00am, no time zone change.) Tj ET
+BT /F2 12 Tf 56 642 Td (Step 1: Moving time = distance / average speed) Tj ET
+BT /F1 11 Tf 56 621 Td (100 miles / 60 mph = 1.667 hours = 1 hour 40 minutes.) Tj ET
+BT /F2 12 Tf 56 581 Td (Step 2: Add stops) Tj ET
+BT /F1 11 Tf 56 560 Td (1 hour 40 minutes + 20 minutes = 2 hours total trip time.) Tj ET
+BT /F2 12 Tf 56 520 Td (Step 3: Add total trip time to departure) Tj ET
+BT /F1 11 Tf 56 499 Td (6:00am + 2 hours = 8:00am.) Tj ET
+BT /F2 13 Tf 56 459 Td (Arrival: 8:00am the same day.) Tj ET
+BT /F1 11 Tf 56 417 Td (Formula: arrival = departure + trip time + stops + time zone change.) Tj ET
+BT /F1 11 Tf 56 397 Td (Use your real average speed while moving, not the speed limit.) Tj ET
+BT /F1 11 Tf 56 377 Td (Add buffer for traffic, parking and walking in when being late matters.) Tj ET
+BT /F1 10 Tf 56 337 Td (By the HRToolsHub team. Figures checked 31 December 2026.) Tj ET
+BT /F1 10 Tf 56 318 Td (Estimates only. Check live traffic before you leave.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001570 00000 n 
+0000001640 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1715
+%%EOF
