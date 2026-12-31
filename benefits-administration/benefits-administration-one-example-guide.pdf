@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2020 >>
+stream
+BT /F2 16 Tf 56 760 Td (Benefits Administration: One Worked Example) Tj ET
+BT /F1 11 Tf 56 734 Td (HRToolsHub - figures checked 31 December 2026) Tj ET
+BT /F2 13 Tf 56 698 Td (The example) Tj ET
+BT /F1 11 Tf 56 672 Td (80 employees, 6 benefit plans, 0.25 admin hours per employee per month.) Tj ET
+BT /F1 11 Tf 56 654 Td (80 x 0.25 = 20 admin hours a month.) Tj ET
+BT /F1 11 Tf 56 636 Td (20 x 12 = 240 admin hours a year.) Tj ET
+BT /F1 11 Tf 56 618 Td (240 / 6 = 40 hours per plan a year.) Tj ET
+BT /F1 11 Tf 56 600 Td (240 / 52 = about 4.6 hours a week.) Tj ET
+BT /F2 13 Tf 56 564 Td (Formula) Tj ET
+BT /F1 11 Tf 56 538 Td (Employees x admin hours per employee per month x 12 = admin hours a year.) Tj ET
+BT /F1 11 Tf 56 520 Td (Use your own peak figure for open enrollment weeks and plan cover.) Tj ET
+BT /F2 13 Tf 56 484 Td (Lines that switch on duties) Tj ET
+BT /F1 11 Tf 56 458 Td (COBRA generally applies to private sector group health plans of employers) Tj ET
+BT /F1 11 Tf 56 440 Td (with at least 20 employees on more than 50 percent of typical business) Tj ET
+BT /F1 11 Tf 56 422 Td (days in the previous calendar year \(Department of Labor\).) Tj ET
+BT /F1 11 Tf 56 404 Td (Affordable Care Act applicable large employer: an average of at least 50) Tj ET
+BT /F1 11 Tf 56 386 Td (full-time employees including full-time equivalents in the prior calendar) Tj ET
+BT /F1 11 Tf 56 368 Td (year \(Internal Revenue Service\). Full time is generally at least 30 hours) Tj ET
+BT /F1 11 Tf 56 350 Td (of service a week or 130 hours a month.) Tj ET
+BT /F2 13 Tf 56 314 Td (Monthly habits) Tj ET
+BT /F1 11 Tf 56 288 Td (Reconcile deductions against elections each pay period.) Tj ET
+BT /F1 11 Tf 56 270 Td (Reconcile carrier bills monthly and remove terminations.) Tj ET
+BT /F1 11 Tf 56 252 Td (Calendar summary plan description, COBRA notices and reporting dates) Tj ET
+BT /F1 11 Tf 56 234 Td (with a named owner for each.) Tj ET
+BT /F1 10 Tf 56 198 Td (General information only, not legal, tax or payroll advice.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002323 00000 n 
+0000002393 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2468
+%%EOF

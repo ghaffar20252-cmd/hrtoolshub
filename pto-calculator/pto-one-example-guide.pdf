@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1335 >>
+stream
+BT /F1 20 Tf 56 760 Td 26 TL (HRToolsHub - PTO Calculator: One Worked Example) Tj /F1 12 Tf T* (Paid Time Off accrual, 120 hours a year paid biweekly) Tj T* () Tj T* (Example: 15 days of Paid Time Off a year, 8 hours a day,) Tj T* (paid every two weeks \(biweekly, 26 periods a year\).) Tj T* () Tj T* (Step 1: Annual hours = 15 days x 8 hours = 120 hours.) Tj T* (Step 2: Accrual per period = 120 / 26 = 4.62 hours.) Tj T* (        Exact rate: 4.6154 hours. Keep the exact rate) Tj T* (        for balances; 4.62 x 26 = 120.12 hours.) Tj T* (Step 3: After 10 periods, earned = 4.6154 x 10) Tj T* (        = 46.15 hours, or 5.77 days at 8 hours a day.) Tj T* (Step 4: With a 24 hour starting balance and 16 hours) Tj T* (        used, projected balance = 24 + 46.15 - 16) Tj T* (        = 54.15 hours, or 6.77 days.) Tj T* () Tj T* (Check: per 40 hours worked, accrual is 120 / 2,080 x 40) Tj T* (= 2.31 hours. Per hour worked it is 0.0577 hours.) Tj T* () Tj T* (Formulas: accrual per period = annual hours / periods) Tj T* (per year. Balance = current balance + accrual x periods) Tj T* (- hours used. Days = hours / hours per day.) Tj T* () Tj T* (Estimate only. Caps, carryover and payout rules are set) Tj T* (by your written policy and state law. Figures checked) Tj T* (31 December 2026. hrtoolshub.com/pto-calculator/) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1698
+%%EOF

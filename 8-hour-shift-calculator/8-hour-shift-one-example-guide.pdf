@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2564 >>
+stream
+BT
+/F2 16 Tf 56 750 Td (8 Hour Shift Calculator: One Worked Example) Tj -56 -750 Td
+/F1 10 Tf 56 727 Td (By the HRToolsHub team. Gross pay before tax. Checked 31 December 2026.) Tj -56 -727 Td
+/F1 10 Tf 56 710 Td () Tj -56 -710 Td
+/F1 11 Tf 56 693 Td (Example: $20 an hour, 8 hour scheduled shift, 30 minute unpaid lunch,) Tj -56 -693 Td
+/F1 11 Tf 56 675 Td (5 shifts a week, overtime threshold 40 paid hours a week.) Tj -56 -675 Td
+/F1 10 Tf 56 657 Td () Tj -56 -657 Td
+/F2 12 Tf 56 640 Td (Step 1: Paid hours per shift) Tj -56 -640 Td
+/F1 11 Tf 56 621 Td (8 shift hours minus 0.5 unpaid lunch hours equals 7.5 paid hours.) Tj -56 -621 Td
+/F1 10 Tf 56 603 Td () Tj -56 -603 Td
+/F2 12 Tf 56 586 Td (Step 2: Gross pay per shift) Tj -56 -586 Td
+/F1 11 Tf 56 567 Td (7.5 paid hours times $20.00 equals $150.00 gross per shift.) Tj -56 -567 Td
+/F1 11 Tf 56 549 Td (One shift a day means gross pay per day is also $150.00.) Tj -56 -549 Td
+/F1 10 Tf 56 531 Td () Tj -56 -531 Td
+/F2 12 Tf 56 514 Td (Step 3: Weekly, biweekly, monthly and yearly pay) Tj -56 -514 Td
+/F1 11 Tf 56 495 Td (Paid hours per week: 7.5 times 5 shifts equals 37.5 hours.) Tj -56 -495 Td
+/F1 11 Tf 56 477 Td (Weekly gross pay: $150.00 times 5 equals $750.00.) Tj -56 -477 Td
+/F1 11 Tf 56 459 Td (Biweekly gross pay: $750.00 times 2 equals $1,500.00.) Tj -56 -459 Td
+/F1 11 Tf 56 441 Td (Monthly gross pay: $750.00 times 52 divided by 12 equals $3,250.00.) Tj -56 -441 Td
+/F1 11 Tf 56 423 Td (Yearly gross pay: $750.00 times 52 equals $39,000.00.) Tj -56 -423 Td
+/F1 10 Tf 56 405 Td () Tj -56 -405 Td
+/F2 12 Tf 56 388 Td (Step 4: Overtime check) Tj -56 -388 Td
+/F1 11 Tf 56 369 Td (37.5 paid hours is below the 40 hour threshold, so overtime is 0 hours.) Tj -56 -369 Td
+/F1 11 Tf 56 351 Td (A sixth shift would make 45 paid hours: 40 hours at $20 plus) Tj -56 -351 Td
+/F1 11 Tf 56 333 Td (5 overtime hours at $30 equals $950.00 gross for that week.) Tj -56 -333 Td
+/F1 10 Tf 56 315 Td () Tj -56 -315 Td
+/F1 11 Tf 56 298 Td (Note: if your 8 hours are paid work plus unpaid lunch on top,) Tj -56 -298 Td
+/F1 11 Tf 56 280 Td (you are on site 8.5 hours and paid for 8 hours, which is $160.00) Tj -56 -280 Td
+/F1 11 Tf 56 262 Td (per shift at $20 an hour. Federal overtime for covered nonexempt) Tj -56 -262 Td
+/F1 11 Tf 56 244 Td (workers starts after 40 hours in a workweek \(U.S. Department of) Tj -56 -244 Td
+/F1 11 Tf 56 226 Td (Labor, Fair Labor Standards Act guidance, checked 31 Dec 2026\).) Tj -56 -226 Td
+/F1 10 Tf 56 208 Td (Estimates only, not legal, tax or payroll advice.) Tj -56 -208 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002867 00000 n 
+0000002937 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3012
+%%EOF

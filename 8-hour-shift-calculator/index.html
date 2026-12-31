@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8 Hour Shift Calculator 2027: Pay, Breaks and Overtime</title><meta name="description" content="Work out gross pay for an 8 hour shift with unpaid lunch, shifts per week and overtime at time and a half. Formula, end times and a free PDF example.">
+<link rel="canonical" href="https://hrtoolshub.com/8-hour-shift-calculator/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--white:#fff;--cream:#f6f1e9;--card:#fffdf9;--blue:#1d4ed8;--navy:#0b2a5b;--sky:#38bdf8;--pale:#e0eeff;--ice:#f4f8ff;--green:#10b981;--amber:#f59e0b;--coral:#f97316;--slate:#475569;--muted:#64748b;--border:#e7dfd2;--shadow:14px 14px 34px rgba(174,156,128,.18),-10px -10px 26px rgba(255,255,255,.9);--radius:28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding-left:112px;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--slate);background:var(--cream);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+button,input{font:inherit}button{cursor:pointer}:focus-visible{outline:3px solid rgba(56,189,248,.6);outline-offset:3px}
+.wrap{width:min(1320px,calc(100% - 48px));margin-inline:auto}
+h1,h2,h3{color:var(--navy);line-height:1.12;margin:0}
+h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;font-size:clamp(32px,4vw,46px)}
+h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;font-size:20px;font-weight:700}
+p{margin:0 0 14px}.icon{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #cfe2ff;background:rgba(255,255,255,.85);border-radius:999px;color:var(--blue);font-size:13px;font-weight:700}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);display:block}
+.btn{min-height:50px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 22px;border-radius:999px;border:1px solid transparent;font-weight:700;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;box-shadow:0 12px 26px rgba(29,78,216,.25)}
+.btn-glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.65);color:#fff;backdrop-filter:blur(10px)}
+.btn-soft{background:#fff;color:var(--blue);border-color:#bfdbfe;box-shadow:0 8px 22px rgba(11,42,91,.07)}
+/* sidebar */
+.sidebar{position:fixed;left:18px;top:18px;bottom:18px;width:76px;z-index:70;background:rgba(255,253,249,.85);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.95);border-radius:34px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;padding:18px 10px;gap:12px}
+.side-logo{color:var(--blue);font-family:'Plus Jakarta Sans';font-weight:800;font-size:12px;text-align:center;line-height:1.15;margin-bottom:10px}
+.side-logo svg{width:36px;height:26px;display:block;margin:0 auto 4px}
+.side-nav{display:grid;gap:10px;width:100%}
+.side-nav a,.side-nav button{display:grid;justify-items:center;gap:5px;padding:12px 4px;border-radius:22px;color:#52627a;font-size:11px;font-weight:700;border:0;background:transparent;width:100%}
+.side-nav a:hover,.side-nav button:hover{background:#eef5ff;color:var(--blue);text-decoration:none}
+.side-nav a.active{background:linear-gradient(160deg,#164e8f,var(--navy));color:#fff;box-shadow:0 14px 26px rgba(11,42,91,.24)}
+.side-bottom{margin-top:auto}
+/* top */
+.dashboard-top{padding:34px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 6px}.crumbs a{color:var(--muted)}
+.greet{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4vw,50px);font-weight:600;color:var(--navy);line-height:1.05;margin:0}
+.greet em{font-style:italic;color:var(--blue)}
+.greeting-sub{margin:8px 0 0;color:#68758a;font-size:17px}
+.top-tools{display:flex;align-items:center;gap:14px;flex:0 1 560px;justify-content:flex-end}
+.top-search{position:relative;flex:1 1 auto;min-width:0;max-width:440px}
+.search{display:flex;width:100%;min-width:0;align-items:center;gap:12px;background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:7px 7px 7px 20px;box-shadow:10px 10px 26px rgba(174,156,128,.18),-8px -8px 22px rgba(255,255,255,.9)}
+.search .icon{color:var(--blue)}
+.search input{flex:1;min-width:0;border:0;outline:0;color:var(--navy);font-size:16px;background:transparent}
+.search button{border:0;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;padding:12px 20px}
+.suggestions{position:absolute;left:0;right:0;top:calc(100% + 10px);background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:0 18px 45px rgba(11,42,91,.14);padding:8px;display:none;z-index:20}
+.suggestions.open{display:block}
+.suggestions a{display:flex;justify-content:space-between;gap:16px;padding:11px 13px;border-radius:12px;color:var(--navy);font-weight:600}
+.suggestions a:hover{background:var(--ice);text-decoration:none}.suggestions small{color:var(--muted);font-weight:500}
+.avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 12px 26px rgba(11,42,91,.18)}
+/* hero bento */
+.hero-bento{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.featured-blob{position:relative;min-height:600px;overflow:hidden;border-radius:34% 66% 30% 70% / 13% 18% 15% 17%;box-shadow:0 0 0 10px rgba(255,255,255,.68),22px 26px 55px rgba(112,91,65,.22);background:var(--navy)}
+.featured-blob>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.featured-blob::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,35,78,.9) 0%,rgba(11,42,91,.62) 46%,rgba(11,42,91,.06) 80%)}
+.featured-copy{position:relative;z-index:2;max-width:640px;padding:64px 64px 120px;color:#dbeafe}
+.featured-copy .eyebrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.35);color:#fff}
+.featured-copy h1{font-family:Fraunces,Georgia,serif;font-size:clamp(50px,5.6vw,80px);line-height:.98;color:#fff;font-weight:600;margin:22px 0 18px;letter-spacing:-.02em}
+.answer{font-size:18px;line-height:1.6;color:#eaf2ff;max-width:560px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.toolbar button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700;backdrop-filter:blur(8px)}
+.toolbar button:hover{background:rgba(255,255,255,.3)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.thumb-row{position:absolute;z-index:3;left:64px;bottom:38px;display:flex;align-items:center;gap:10px}
+.thumb-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 10px 22px rgba(0,0,0,.22)}
+.thumb-row span{background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px}
+.hero-side{display:grid;gap:24px;align-content:stretch}
+.pay-widget{position:relative;min-height:340px;overflow:hidden;border-radius:48% 52% 42% 58% / 24% 28% 22% 26%;box-shadow:0 0 0 9px rgba(255,255,255,.68),20px 24px 48px rgba(112,91,65,.2);color:#fff;background:linear-gradient(160deg,#0ea5e9,#1d4ed8 58%,#0b2a5b)}
+.pay-widget img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
+.pay-widget::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(11,42,91,.75))}
+.sun{position:absolute;z-index:2;right:72px;top:44px;width:80px;height:80px;border-radius:50%;background:radial-gradient(circle,#fff7cc 0 28%,#fde68a 42%,rgba(253,230,138,0) 72%)}
+.pay-widget-copy{position:absolute;z-index:3;left:36px;right:36px;bottom:34px}
+.pay-widget-copy small{font-weight:800;letter-spacing:.04em;color:#dbeafe;text-transform:uppercase;font-size:12px}
+.pay-widget-copy strong{display:block;font-family:'Plus Jakarta Sans';font-size:52px;line-height:1.05;letter-spacing:-.04em;margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.pay-widget-copy .per{font-size:17px;color:#dbeafe}
+.pay-widget-copy .chip{display:inline-flex;margin-top:14px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.next-card{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:34px;padding:26px;box-shadow:var(--shadow)}
+.next-head{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:16px}
+.next-head h3{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:600}
+.next-row{display:flex;gap:16px;align-items:center}
+.next-row img{width:76px;height:76px;border-radius:22px;object-fit:cover;flex:0 0 auto}
+.next-row strong{color:var(--navy);display:block;line-height:1.3}
+.next-row span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.next-card .btn{margin-top:18px;width:100%}
+/* stats + shortcuts */
+.stats{margin-top:26px;background:rgba(255,253,249,.92);border:1px solid rgba(255,255,255,.95);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden}
+.stat{padding:22px 24px;border-left:1px solid #efe7d8}.stat:first-child{border-left:0}
+.stat strong{display:block;font-family:'Plus Jakarta Sans';font-size:30px;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:7px;font-size:14px;color:var(--muted)}
+.shortcuts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.shortcut{background:rgba(255,253,249,.94);border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:22px;text-align:center;font-weight:800;color:var(--navy);box-shadow:12px 12px 28px rgba(174,156,128,.16),-8px -8px 22px rgba(255,255,255,.9);transition:transform .18s}
+.shortcut:hover{transform:translateY(-4px);text-decoration:none;color:var(--blue)}
+.icon-box{width:52px;height:52px;border-radius:50%;background:var(--pale);color:var(--blue);display:grid;place-items:center;margin:0 auto 12px}
+/* sections */
+.section{padding:72px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:30px}
+.section-head p{max-width:640px;margin-top:12px;font-size:17px}
+.banner{width:100%;height:230px;object-fit:cover;border-radius:30px;box-shadow:0 0 0 8px rgba(255,255,255,.6),16px 18px 40px rgba(112,91,65,.18);margin-bottom:26px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:var(--radius);padding:26px;box-shadow:12px 12px 30px rgba(174,156,128,.15),-8px -8px 22px rgba(255,255,255,.88);min-width:0}
+.card>img{width:100%;height:168px;object-fit:cover;border-radius:20px;margin-bottom:20px}
+.card h3{margin-bottom:8px}.card p{font-size:15px;margin:0}
+.grid{display:grid;gap:20px}.grid>*{min-width:0}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.bento .card{padding:20px;grid-column:span 2}.bento .featured,.bento .wide{grid-column:span 3;background:linear-gradient(145deg,#eff6ff,#fffdf9)}
+.tag{display:inline-flex;padding:5px 10px;border-radius:999px;background:var(--pale);color:var(--blue);font-size:12px;font-weight:800;margin-bottom:14px}
+/* calculator */
+.calc-shell{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.72fr);gap:24px;align-items:stretch}
+.calc-card{background:#fff;border:1px solid rgba(255,255,255,.95);border-radius:32px;box-shadow:var(--shadow);overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.calc-form{padding:34px}.calc-form h3{font-size:26px;margin-bottom:8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.presets button{border:1px solid #dbeafe;background:var(--ice);color:var(--navy);border-radius:999px;padding:9px 14px;font-weight:700;font-size:13px}
+.presets button:hover,.presets button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+.field{margin-top:20px}.field label{display:block;color:var(--navy);font-weight:700;font-size:14px;margin-bottom:8px}
+.input-wrap{display:flex;align-items:center;border:1px solid #d8cfbd;border-radius:14px;background:#fff;overflow:hidden}
+.input-wrap span{padding-left:16px;color:var(--muted);font-weight:700}
+.input-wrap input{width:100%;min-width:0;border:0;outline:0;padding:15px 16px;color:var(--navy);font-weight:600;background:#fff}
+.fineprint{font-size:13px;color:var(--muted);margin-top:16px}
+.results{background:linear-gradient(155deg,var(--navy),var(--blue) 62%,#0284c7);color:#dbeafe;padding:34px;display:flex;flex-direction:column}
+.results .label{font-size:14px;font-weight:700;color:#bfdbfe}
+.net{font-family:'Plus Jakarta Sans';font-size:clamp(44px,5vw,60px);line-height:1;color:#fff;font-weight:800;letter-spacing:-.04em;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.breakdown{margin-top:20px}
+.breakdown div{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid rgba(255,255,255,.18);font-size:14px}
+.breakdown strong{color:#fff;font-variant-numeric:tabular-nums;text-align:right}
+.bar-row{display:grid;grid-template-columns:92px 1fr 84px;gap:12px;align-items:center;margin:10px 0;font-size:13px}
+.bar{height:14px;background:rgba(255,255,255,.22);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--green));border-radius:999px;transition:width .35s}
+.bar-row strong{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+/* table */
+.table-scroll{overflow-x:auto;border-radius:26px;box-shadow:var(--shadow);background:#fff}
+table{width:100%;border-collapse:collapse;background:#fff;min-width:640px}
+th,td{padding:13px 18px;text-align:left;border-bottom:1px solid #f0e9db;font-size:15px;font-variant-numeric:tabular-nums}
+th{background:var(--navy);color:#fff;font-family:'Plus Jakarta Sans';font-size:14px}
+tr.hl td{background:#eff6ff;color:var(--navy)}
+td strong{color:var(--blue)}
+.note{font-size:14px;color:var(--muted)}
+/* two col prose */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.split img.side{width:100%;height:100%;min-height:420px;object-fit:cover;border-radius:34% 66% 30% 70% / 8% 12% 10% 12%;box-shadow:0 0 0 9px rgba(255,255,255,.65),18px 20px 44px rgba(112,91,65,.2)}
+.prose h3{margin:26px 0 8px}.prose h4{margin:20px 0 6px;color:var(--navy);font-size:17px}.prose h3:first-child{margin-top:0}
+/* quote + panel */
+.inspiration{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.quote-panel{position:relative;min-height:380px;overflow:hidden;border-radius:38px;box-shadow:16px 16px 38px rgba(174,156,128,.2)}
+.quote-panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.quote-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,253,249,.95),rgba(255,253,249,.6) 58%,rgba(255,253,249,.05))}
+.quote-copy{position:relative;z-index:2;padding:40px;max-width:540px}
+.quote-copy .big{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1.08;color:var(--navy);margin:18px 0 12px;font-weight:600}
+.map-panel{background:linear-gradient(145deg,#e0f2fe,#fffdf9);border:1px solid rgba(255,255,255,.95);border-radius:38px;padding:34px;box-shadow:var(--shadow);overflow:hidden;position:relative}
+.map-panel h3{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:600;margin-bottom:10px}
+.map-dots{display:grid;grid-template-columns:repeat(10,1fr);gap:12px;margin:24px 0}
+.map-dots i{width:9px;height:9px;border-radius:50%;background:#93c5fd;display:block}
+.map-dots i.ready{background:var(--blue);box-shadow:0 0 0 6px rgba(29,78,216,.14)}
+.mini-row{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid #e8e0cf;font-size:14px}
+.mini-row strong{color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;align-items:start}
+.faq-side img{width:100%;height:340px;object-fit:cover;border-radius:32px;box-shadow:var(--shadow);margin-bottom:20px}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:20px;padding:0 22px;box-shadow:8px 8px 22px rgba(174,156,128,.12)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;color:var(--navy);font-weight:700;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"-"}
+.faq details p{padding:0 0 20px;margin:0}
+/* footer */
+footer{background:var(--navy);color:#bfdbfe;padding:44px 0 0;margin-top:72px;border-radius:38px 38px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;padding-bottom:30px}
+footer .logo{color:#fff;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:800}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#dbeafe}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+/* ask guide */
+.mascot-btn{position:fixed;right:20px;bottom:20px;z-index:65;height:58px;padding:0 24px;border-radius:999px;background:linear-gradient(90deg,var(--blue),#0284c7);color:#fff;border:3px solid #fff;box-shadow:0 14px 32px rgba(11,42,91,.3);font-weight:800}
+.mascot-panel{position:fixed;right:20px;bottom:90px;z-index:65;width:min(370px,calc(100vw - 40px));background:var(--card);border:1px solid rgba(255,255,255,.95);border-radius:26px;box-shadow:0 24px 55px rgba(11,42,91,.25);padding:22px;display:none}
+.mascot-panel.open{display:block}
+.mascot-panel h3{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+.mascot-panel .ans{background:var(--ice);border-radius:14px;padding:13px 15px;margin:14px 0;min-height:54px;font-size:15px}
+.mascot-panel input{width:100%;padding:12px 14px;border:1px solid #d8cfbd;border-radius:12px;color:var(--navy);background:#fff}
+.chip-btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border:1px solid #dbeafe;border-radius:999px;background:#fff;cursor:pointer;font-size:13px;color:var(--navy);font-weight:600}
+.mobile-nav{display:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;background:var(--navy);color:#fff;border-radius:999px;padding:12px 20px;box-shadow:0 16px 36px rgba(11,42,91,.3);opacity:0;pointer-events:none;transition:.25s;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1080px){.bento{grid-template-columns:repeat(2,1fr)}.bento .card,.bento .featured,.bento .wide{grid-column:auto}.hero-bento{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr}.featured-blob{min-height:560px}.calc-shell{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){
+ body{padding-left:0;padding-bottom:86px}.sidebar{display:none}.wrap{width:calc(100% - 28px)}
+ .dashboard-top{display:block;padding-top:26px}.top-tools{margin-top:20px;justify-content:flex-start}.avatar{display:none}
+ .featured-blob{min-height:560px;border-radius:34px}.featured-copy{padding:42px 28px 118px}.featured-copy h1{font-size:50px}.answer{font-size:17px}.thumb-row{left:28px;bottom:26px}
+ .hero-side{grid-template-columns:1fr}.pay-widget{min-height:310px;border-radius:38px}
+ .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid #efe7d8}
+ .shortcuts{grid-template-columns:repeat(2,1fr)}.section{padding:52px 0 4px}.section-head{display:block}
+ .calc-card{grid-template-columns:1fr}.calc-form,.results{padding:26px}
+ .g2,.g3,.split,.inspiration,.faq-grid{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bento .card,.bento .featured,.bento .wide{grid-column:auto}
+ .split img.side{min-height:280px;border-radius:32px}.banner{height:190px}
+ .footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}
+ .mobile-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:rgba(255,253,249,.96);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.95);border-radius:22px;box-shadow:0 16px 36px rgba(112,91,65,.25);padding:8px}
+ .mobile-nav a{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:7px 2px;border-radius:14px}
+ .mobile-nav a.active{background:var(--pale);color:var(--blue)}.mobile-nav .icon{display:block;margin:0 auto 3px;width:20px;height:20px}
+}
+@media print{.sidebar,.mobile-nav,.mascot-btn,.mascot-panel,.toolbar,.top-tools,.shortcuts{display:none}body{padding:0;background:#fff}}
+.shortcut{display:flex;flex-direction:column;height:100%}.shortcut img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px;display:block}
+/* Card images (28 Dec): every card carries a real image, no icon boxes */
+.card-img{width:100%;height:150px;object-fit:cover;border-radius:20px;margin-bottom:16px;display:block}
+article.tool-card,article.guide-card,article.cat-card,article.card,article.platform-card{display:flex;flex-direction:column;height:100%}
+article.tool-card .card-foot,article.guide-card .card-foot{margin-top:auto}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:760px){.guides{grid-template-columns:1fr}}.guide-card{background:#fffdf9;border:1px solid rgba(255,255,255,.95);border-radius:28px;padding:24px;box-shadow:0 14px 34px rgba(174,156,128,.18)}.guide-card p{font-size:15px;margin-top:9px}.chip{display:inline-flex;padding:5px 9px;border-radius:999px;background:#e0eeff;color:#1d4ed8;font-size:12px;font-weight:800;margin-bottom:14px}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "8 Hour Shift Calculator 2027: Pay, Breaks and Overtime", "description": "Work out gross pay for an 8 hour shift with unpaid lunch, shifts per week and overtime at time and a half. Formula, end times and a free PDF example.", "url": "https://hrtoolshub.com/8-hour-shift-calculator/", "inLanguage": "en-US", "dateModified": "2026-12-31"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hrtoolshub.com/"}, {"@type": "ListItem", "position": 2, "name": "Pay & Salary", "item": "https://hrtoolshub.com/pay-and-salary/"}, {"@type": "ListItem", "position": 3, "name": "8 Hour Shift Calculator", "item": "https://hrtoolshub.com/8-hour-shift-calculator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much do you make on an 8 hour shift?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply paid hours by your hourly rate. An 8 hour scheduled shift with a 30 minute unpaid lunch has 7.5 paid hours, so at $20 an hour you make $150.00 gross per shift before tax. With no unpaid break, 8 paid hours at $20 equals $160.00."}}, {"@type": "Question", "name": "Is lunch included in an 8 hour shift?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how your employer schedules it. If you are on site 8 hours and lunch is unpaid, paid time is 7.5 hours with a 30 minute lunch. If you work 8 paid hours plus unpaid lunch, you are on site 8.5 hours. Check your schedule or pay stub wording."}}, {"@type": "Question", "name": "What time does an 8 hour shift end if it starts at 8 AM?", "acceptedAnswer": {"@type": "Answer", "text": "Eight paid hours starting at 8:00 AM end at 4:00 PM with no unpaid break, 4:30 PM with a 30 minute unpaid lunch, and 5:00 PM with a 60 minute unpaid lunch. The unpaid break is added to the clock out time, not paid."}}, {"@type": "Question", "name": "How many paid hours are in five 8 hour shifts?", "acceptedAnswer": {"@type": "Answer", "text": "Five scheduled 8 hour shifts with a 30 minute unpaid lunch each give 37.5 paid hours a week. Five shifts of 8 paid hours give 40 paid hours. That half hour a day is the difference between a 37.5 hour week and a 40 hour week."}}, {"@type": "Question", "name": "When does overtime start on 8 hour shifts?", "acceptedAnswer": {"@type": "Answer", "text": "Under the federal Fair Labor Standards Act, covered nonexempt employees earn at least time and a half after 40 hours worked in a workweek. Six shifts of 7.5 paid hours total 45 hours, so 5 hours are overtime at the federal threshold. Some states set a lower or daily threshold."}}, {"@type": "Question", "name": "How is overtime pay worked out here?", "acceptedAnswer": {"@type": "Answer", "text": "Hours above your overtime threshold are paid at 1.5 times your hourly rate. At $20 an hour, the overtime rate is $30 an hour. The calculator shows overtime hours and overtime pay separately, and the weekly total includes the extra half rate premium."}}, {"@type": "Question", "name": "Are breaks required during an 8 hour shift?", "acceptedAnswer": {"@type": "Answer", "text": "Federal law under the Fair Labor Standards Act does not require meal or rest breaks for adult workers. Some states do require them, and employer policy or a union agreement can add breaks. Check your state labor department and your handbook for your situation."}}, {"@type": "Question", "name": "Are short rest breaks paid?", "acceptedAnswer": {"@type": "Answer", "text": "Short rest breaks of about 5 to 20 minutes are generally treated as paid hours worked under federal rules when an employer allows them. A bona fide meal period of 30 minutes or more can be unpaid when you are completely relieved of duty."}}, {"@type": "Question", "name": "How much is $15 an hour for an 8 hour shift?", "acceptedAnswer": {"@type": "Answer", "text": "At $15 an hour, 8 paid hours equal $120.00 gross. With a 30 minute unpaid lunch inside an 8 hour scheduled shift, paid time is 7.5 hours and gross pay is $112.50 per shift, or $562.50 for five shifts before tax."}}, {"@type": "Question", "name": "How much is $25 an hour for five 8 hour shifts?", "acceptedAnswer": {"@type": "Answer", "text": "At $25 an hour with a 30 minute unpaid lunch, each shift pays 7.5 hours, which is $187.50 gross. Five shifts pay $937.50 a week before tax. With no unpaid break, five 8 hour paid shifts pay $1,000.00 a week."}}, {"@type": "Question", "name": "What is an 8 hour shift schedule for 7 days a week?", "acceptedAnswer": {"@type": "Answer", "text": "Seven scheduled 8 hour shifts with a 30 minute unpaid lunch each give 52.5 paid hours. At $20 an hour and a 40 hour overtime threshold, weekly gross pay is $1,175.00: 40 hours at $20 plus 12.5 overtime hours at $30."}}, {"@type": "Question", "name": "Does this calculator show take home pay?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every figure is gross pay before federal and state tax, Social Security, Medicare and other deductions. Your paycheck will be lower. Use the gross figures to check hours, breaks and overtime first, then apply your own deductions."}}, {"@type": "Question", "name": "Can I use this for 10 hour or 12 hour shifts?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Change the shift hours field to 10 or 12 and keep your unpaid break minutes and shifts per week. Paid hours, weekly totals and overtime above your threshold update in the same way as for an 8 hour shift."}}, {"@type": "Question", "name": "What if my lunch break is paid?", "acceptedAnswer": {"@type": "Answer", "text": "Set unpaid break minutes to 0. Paid lunch stays inside paid hours, so an 8 hour shift pays the full 8 hours. Only subtract break time that your employer actually deducts from your pay."}}, {"@type": "Question", "name": "Can I download the example as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The free one page PDF on this page works through a $20 an hour example with a 30 minute unpaid lunch, five shifts a week, step by step so you can check the method offline."}}]}]}</script>
+<script type="application/json" id="faq-data">[{"q": "How much do you make on an 8 hour shift?", "a": "Multiply paid hours by your hourly rate. An 8 hour scheduled shift with a 30 minute unpaid lunch has 7.5 paid hours, so at $20 an hour you make $150.00 gross per shift before tax. With no unpaid break, 8 paid hours at $20 equals $160.00."}, {"q": "Is lunch included in an 8 hour shift?", "a": "It depends on how your employer schedules it. If you are on site 8 hours and lunch is unpaid, paid time is 7.5 hours with a 30 minute lunch. If you work 8 paid hours plus unpaid lunch, you are on site 8.5 hours. Check your schedule or pay stub wording."}, {"q": "What time does an 8 hour shift end if it starts at 8 AM?", "a": "Eight paid hours starting at 8:00 AM end at 4:00 PM with no unpaid break, 4:30 PM with a 30 minute unpaid lunch, and 5:00 PM with a 60 minute unpaid lunch. The unpaid break is added to the clock out time, not paid."}, {"q": "How many paid hours are in five 8 hour shifts?", "a": "Five scheduled 8 hour shifts with a 30 minute unpaid lunch each give 37.5 paid hours a week. Five shifts of 8 paid hours give 40 paid hours. That half hour a day is the difference between a 37.5 hour week and a 40 hour week."}, {"q": "When does overtime start on 8 hour shifts?", "a": "Under the federal Fair Labor Standards Act, covered nonexempt employees earn at least time and a half after 40 hours worked in a workweek. Six shifts of 7.5 paid hours total 45 hours, so 5 hours are overtime at the federal threshold. Some states set a lower or daily threshold."}, {"q": "How is overtime pay worked out here?", "a": "Hours above your overtime threshold are paid at 1.5 times your hourly rate. At $20 an hour, the overtime rate is $30 an hour. The calculator shows overtime hours and overtime pay separately, and the weekly total includes the extra half rate premium."}, {"q": "Are breaks required during an 8 hour shift?", "a": "Federal law under the Fair Labor Standards Act does not require meal or rest breaks for adult workers. Some states do require them, and employer policy or a union agreement can add breaks. Check your state labor department and your handbook for your situation."}, {"q": "Are short rest breaks paid?", "a": "Short rest breaks of about 5 to 20 minutes are generally treated as paid hours worked under federal rules when an employer allows them. A bona fide meal period of 30 minutes or more can be unpaid when you are completely relieved of duty."}, {"q": "How much is $15 an hour for an 8 hour shift?", "a": "At $15 an hour, 8 paid hours equal $120.00 gross. With a 30 minute unpaid lunch inside an 8 hour scheduled shift, paid time is 7.5 hours and gross pay is $112.50 per shift, or $562.50 for five shifts before tax."}, {"q": "How much is $25 an hour for five 8 hour shifts?", "a": "At $25 an hour with a 30 minute unpaid lunch, each shift pays 7.5 hours, which is $187.50 gross. Five shifts pay $937.50 a week before tax. With no unpaid break, five 8 hour paid shifts pay $1,000.00 a week."}, {"q": "What is an 8 hour shift schedule for 7 days a week?", "a": "Seven scheduled 8 hour shifts with a 30 minute unpaid lunch each give 52.5 paid hours. At $20 an hour and a 40 hour overtime threshold, weekly gross pay is $1,175.00: 40 hours at $20 plus 12.5 overtime hours at $30."}, {"q": "Does this calculator show take home pay?", "a": "No. Every figure is gross pay before federal and state tax, Social Security, Medicare and other deductions. Your paycheck will be lower. Use the gross figures to check hours, breaks and overtime first, then apply your own deductions."}, {"q": "Can I use this for 10 hour or 12 hour shifts?", "a": "Yes. Change the shift hours field to 10 or 12 and keep your unpaid break minutes and shifts per week. Paid hours, weekly totals and overtime above your threshold update in the same way as for an 8 hour shift."}, {"q": "What if my lunch break is paid?", "a": "Set unpaid break minutes to 0. Paid lunch stays inside paid hours, so an 8 hour shift pays the full 8 hours. Only subtract break time that your employer actually deducts from your pay."}, {"q": "Can I download the example as a PDF?", "a": "Yes. The free one page PDF on this page works through a $20 an hour example with a 30 minute unpaid lunch, five shifts a week, step by step so you can check the method offline."}]</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HRToolsHub","url":"https://hrtoolshub.com/"}</script></head><body>
+<aside class="sidebar" aria-label="Site">
+<a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub<br>Hub</a>
+<nav class="side-nav">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator" aria-current="page"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg>Calc</a>
+<a href="../how-many-hours-is-part-time/"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Hours</a>
+<a href="../event-workforce-management-software/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/><path d="M9 20v-6h6v6"/></svg>Software</a>
+</nav>
+<nav class="side-nav side-bottom"><button type="button" data-ask><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>Ask</button></nav>
+</aside>
+<main id="main"><div class="wrap">
+<div class="dashboard-top">
+<div class="greeting">
+<p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../pay-and-salary/">Pay &amp; Salary</a> &rsaquo; 8 Hour Shift Calculator</p>
+<p class="greet">Hello, <em>shift worker</em></p>
+<p class="greeting-sub">See what an 8 hour shift really pays once unpaid lunch and overtime are counted.</p>
+</div>
+<div class="top-tools">
+<div class="top-search"><form class="search" id="site-search" role="search">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input id="search-input" type="search" placeholder="Search pay tools and guides" aria-label="Search pay tools and guides" autocomplete="off">
+<button type="submit">Search</button></form>
+<div class="suggestions" id="suggestions" aria-label="Search suggestions"></div></div>
+<img class="avatar" src="../assets/hr-team-2.jpg" alt="HR team member" width="56" height="56">
+</div></div>
+
+<div class="hero-bento">
+<div class="featured-blob">
+<img src="../assets/hr-team-3.jpg" alt="Shift workers reviewing a schedule" width="1200" height="800">
+<div class="featured-copy">
+<span class="eyebrow"><i></i>Shift pay calculator 2027</span>
+<h1>8 Hour Shift Calculator</h1>
+<p class="answer">An 8 hour shift scheduled from 9:00 AM to 5:00 PM with a 30 minute unpaid lunch pays for 7.5 hours, not 8. At $20 an hour that is $150.00 gross per shift and $750.00 for five shifts a week before tax. If your 8 hours are paid work plus lunch on top, set the shift to 8.5 hours instead.</p>
+<p class="note" style="color:#dbeafe;margin-top:12px">By the HRToolsHub team &middot; Figures checked 31 December 2026</p>
+<p class="toolbar"><button type="button" onclick="sharePage()">Share</button><button type="button" onclick="window.print()">Print</button><button type="button" onclick="listenPage()">Listen</button></p>
+<div class="hero-actions"><a class="btn btn-primary" href="#calculator">Use the calculator</a><a class="btn btn-glass" href="8-hour-shift-one-example-guide.pdf" download>Free PDF example</a></div>
+</div>
+<div class="thumb-row"><img src="../assets/hr-team-1.jpg" alt="People at work" width="58" height="58"><img src="../assets/hr-team-2.jpg" alt="HR team at work" width="58" height="58"><img src="../assets/hr-team-4.jpg" alt="People reviewing shift pay" width="58" height="58"><span>7.5 paid hours = $150.00</span></div>
+</div>
+<div class="hero-side">
+<div class="pay-widget">
+<img src="../assets/hr-team-4.jpg" alt="" width="800" height="600">
+<div class="sun" aria-hidden="true"></div>
+<div class="pay-widget-copy"><small>Your gross shift pay</small>
+<strong id="hero-shift">$150.00</strong>
+<span class="per">per shift, <span id="hero-weekly">$750.00</span> a week</span><br>
+<span class="chip">Before tax, updates as you type</span></div>
+</div>
+<div class="next-card">
+<div class="next-head"><h3>Take it with you</h3><span class="tag" style="margin:0">Free PDF</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="People checking a shift pay example" width="76" height="76">
+<div><strong>One worked example, one page</strong><span>The $20 an hour shift with unpaid lunch, worked step by step.</span></div></div>
+<a class="btn btn-primary" href="8-hour-shift-one-example-guide.pdf" download>Download the free PDF</a>
+</div>
+</div>
+</div>
+
+<div class="stats" aria-label="Key shift figures">
+<div class="stat"><strong>7.5</strong><span>paid hours in an 8 hour shift with 30 minute unpaid lunch</span></div>
+<div class="stat"><strong>37.5</strong><span>paid hours in five such shifts a week</span></div>
+<div class="stat"><strong>40</strong><span>hours a week before federal overtime for covered workers</span></div>
+<div class="stat"><strong>1.5x</strong><span>overtime rate on hours above the threshold</span></div>
+</div>
+
+<nav class="shortcuts" aria-label="Contents">
+<a class="shortcut" href="#calculator"><img src="../assets/hr-team-1.jpg" alt="Calculator" loading="lazy">Calculator</a>
+<a class="shortcut" href="#end-times"><img src="../assets/hr-team-2.jpg" alt="Shift end times" loading="lazy">Shift end times</a>
+<a class="shortcut" href="#with-lunch"><img src="../assets/hr-team-3.jpg" alt="8 hour shift with lunch" loading="lazy">Shift with lunch</a>
+<a class="shortcut" href="#faq"><img src="../assets/hr-team-4.jpg" alt="Questions" loading="lazy">Questions</a>
+</nav>
+
+<section class="section" id="calculator">
+<div class="section-head"><div><span class="eyebrow"><i></i>Calculator</span><h2>8 hour shift calculator hourly pay</h2><p>Enter your hourly rate, scheduled shift length, shifts per week, unpaid break minutes and overtime threshold. Shift hours include the unpaid break, so an 8 hour shift with a 30 minute unpaid lunch pays 7.5 hours. If your 8 hours are paid work plus lunch, enter 8.5 shift hours.</p></div></div>
+<div class="calc-shell">
+<div class="calc-card">
+<div class="calc-form">
+<h3>Your shift and rate</h3>
+<p class="note">Presets fill common schedules. Every figure is gross pay before tax and deductions.</p>
+<div class="presets">
+<button type="button" data-preset="20,8,5,30,40" class="active">8 hr, 30 min lunch, 5 shifts</button>
+<button type="button" data-preset="20,8.5,5,30,40">8 paid hr plus lunch</button>
+<button type="button" data-preset="20,8,6,30,40">6 shifts with overtime</button>
+<button type="button" data-preset="15,8,5,0,40">Paid lunch, no deduction</button>
+</div>
+<div class="field"><label for="t-rate">Hourly rate (USD)</label><div class="input-wrap"><span>$</span><input id="t-rate" type="number" inputmode="decimal" min="0" step="0.25" value="20"></div></div>
+<div class="field"><label for="t-shift">Shift hours, including unpaid break</label><div class="input-wrap"><input id="t-shift" type="number" inputmode="decimal" min="0" max="24" step="0.25" value="8"></div></div>
+<div class="field"><label for="t-shifts">Shifts per week</label><div class="input-wrap"><input id="t-shifts" type="number" inputmode="decimal" min="0" max="14" step="1" value="5"></div></div>
+<div class="field"><label for="t-break">Unpaid break minutes per shift</label><div class="input-wrap"><input id="t-break" type="number" inputmode="numeric" min="0" step="5" value="30"></div></div>
+<div class="field"><label for="t-threshold">Overtime threshold, paid hours per week</label><div class="input-wrap"><input id="t-threshold" type="number" inputmode="decimal" min="0" max="168" step="1" value="40"></div></div>
+<p class="fineprint" id="t-error" role="alert" hidden></p>
+<p class="fineprint">Overtime hours are paid at 1.5 times your hourly rate. Month uses weekly pay times 52 divided by 12, and year uses weekly pay times 52, so both assume the same schedule all year.</p>
+</div>
+<div class="results">
+<span class="label">Gross pay per shift, straight time</span>
+<div class="net" id="t-per-shift">$150.00</div>
+<p id="t-summary" style="margin:0">7.5 paid hours at $20.00 an hour, 5 shifts a week.</p>
+<div class="breakdown">
+<div><span>Paid hours per shift</span><strong id="t-paid-shift">7.5</strong></div>
+<div><span>Paid hours per week</span><strong id="t-paid-week">37.5</strong></div>
+<div><span>Gross per day, one shift</span><strong id="t-per-day">$150.00</strong></div>
+<div><span>Gross per week</span><strong id="t-weekly">$750.00</strong></div>
+<div><span>Gross biweekly</span><strong id="t-biweekly">$1,500.00</strong></div>
+<div><span>Gross per month</span><strong id="t-monthly">$3,250.00</strong></div>
+<div><span>Gross per year</span><strong id="t-annual">$39,000.00</strong></div>
+<div><span>Overtime hours per week</span><strong id="t-ot-hours">0</strong></div>
+<div><span>Overtime pay per week at 1.5x</span><strong id="t-ot-pay">$0.00</strong></div>
+</div>
+<div id="t-chart" style="margin-top:18px"></div>
+</div>
+</div>
+<div class="next-card">
+<div class="next-head"><h3>Check the reading</h3><span class="tag" style="margin:0">Two meanings</span></div>
+<div class="next-row"><img src="../assets/hr-team-5.jpg" alt="Worker checking a schedule" width="76" height="76">
+<div><strong>On site 8 hours, lunch inside</strong><span>Paid time is 7.5 hours. This is the 9:00 AM to 5:00 PM schedule with unpaid lunch.</span></div></div>
+<div class="next-row" style="margin-top:16px"><img src="../assets/hr-team-1.jpg" alt="Worker starting a shift" width="76" height="76">
+<div><strong>8 paid hours, lunch on top</strong><span>On site 8.5 hours, paid 8. Enter 8.5 shift hours with a 30 minute unpaid break.</span></div></div>
+<a class="btn btn-soft" href="8-hour-shift-one-example-guide.pdf" download>Download the free PDF example</a>
+</div>
+</div>
+</section>
+
+<section class="section" id="end-times">
+<div class="section-head"><div><span class="eyebrow"><i></i>End times</span><h2>What time does an 8 hour shift end?</h2><p>For 8 paid hours, clock out time is start time plus 8 hours plus any unpaid break. Paid short rest breaks stay inside the 8 hours and do not move the end time.</p></div></div>
+<img class="banner" src="../assets/hr-team-2.jpg" alt="Team planning shift start and end times" loading="lazy">
+<div class="table-scroll"><table>
+<thead><tr><th>Shift type</th><th>Start time</th><th>End, no unpaid break</th><th>End, 30 minute unpaid lunch</th><th>End, 60 minute unpaid lunch</th></tr></thead>
+<tbody><tr><td>Early shift</td><td>6:00 AM</td><td>2:00 PM</td><td>2:30 PM</td><td>3:00 PM</td></tr><tr><td>Morning shift</td><td>7:00 AM</td><td>3:00 PM</td><td>3:30 PM</td><td>4:00 PM</td></tr><tr><td>Standard shift</td><td>8:00 AM</td><td>4:00 PM</td><td>4:30 PM</td><td>5:00 PM</td></tr><tr><td>Standard 9 to 5</td><td>9:00 AM</td><td>5:00 PM</td><td>5:30 PM</td><td>6:00 PM</td></tr><tr><td>Swing shift</td><td>2:00 PM</td><td>10:00 PM</td><td>10:30 PM</td><td>11:00 PM</td></tr><tr><td>Overnight shift</td><td>10:00 PM</td><td>6:00 AM next day</td><td>6:30 AM next day</td><td>7:00 AM next day</td></tr></tbody></table></div>
+<p class="note" style="margin-top:14px">Overnight shifts cross midnight, so a 10:00 PM start with 8 paid hours and a 30 minute unpaid lunch ends at 6:30 AM the next day. If instead you are scheduled on site for exactly 8 hours including unpaid lunch, you clock out 8 hours after you start and are paid for 7.5 hours.</p>
+</section>
+
+<section class="section" id="with-lunch">
+<div class="section-head"><div><span class="eyebrow"><i></i>Breaks and lunch</span><h2>8-hour shift calculator with lunch</h2><p>The unpaid lunch is where most shift pay surprises happen. The same 8 hour label can mean 7.5 or 8 paid hours, a difference of $10.00 a shift at $20 an hour and $2,600.00 a year over five shifts a week.</p></div></div>
+<div class="grid g3">
+<article class="card"><img src="../assets/hr-team-1.jpg" alt="Worker taking a lunch break" loading="lazy"><span class="tag">Unpaid lunch</span><h3>30 minute unpaid lunch</h3><p>An 8 hour scheduled shift pays 7.5 hours. At $20 an hour that is $150.00 a shift, $750.00 a week for five shifts and $39,000.00 a year before tax.</p></article>
+<article class="card"><img src="../assets/hr-team-3.jpg" alt="Workers on a paid break" loading="lazy"><span class="tag">Paid lunch</span><h3>Paid lunch, nothing deducted</h3><p>Set unpaid break minutes to 0 and the full 8 hours are paid. At $20 an hour that is $160.00 a shift and $800.00 for five shifts before tax.</p></article>
+<article class="card"><img src="../assets/hr-team-4.jpg" alt="Worker on a short rest break" loading="lazy"><span class="tag">Rest breaks</span><h3>Short rest breaks stay paid</h3><p>Short rest breaks of about 5 to 20 minutes are generally paid hours worked under federal rules. Do not subtract them as unpaid break minutes.</p></article>
+</div>
+<div class="split" style="margin-top:26px">
+<div class="prose card">
+<h3>What federal law says about breaks</h3>
+<p>The U.S. Department of Labor states that the Fair Labor Standards Act does not require breaks or meal periods for workers, although some states may require them. That means your break rights can come from state law, employer policy or a union agreement rather than federal law. Source checked 31 December 2026.</p>
+<h4>When a meal break can be unpaid</h4>
+<p>A bona fide meal period, typically 30 minutes or more, can be unpaid when you are completely relieved of duty. If you must keep working, answer calls or stay at your station, that time is generally work time and should be paid. Enter only break minutes your employer actually deducts.</p>
+<h4>Decimal hours for timesheets</h4>
+<p>Payroll often records breaks as decimal hours: 15 minutes is 0.25 hours, 30 minutes is 0.50 hours, 45 minutes is 0.75 hours and 60 minutes is 1.00 hour. That is why 8 hours minus a 30 minute lunch shows as 7.50 paid hours on a timesheet.</p>
+</div>
+<img class="side" src="../assets/hr-team-5.jpg" alt="HR team checking break rules" loading="lazy">
+</div>
+</section>
+
+<section class="section" id="pay-chart">
+<div class="section-head"><div><span class="eyebrow"><i></i>Pay chart</span><h2>8-hour shift examples at common hourly rates</h2><p>Each row uses five shifts a week. The lunch columns show an 8 hour scheduled shift with a 30 minute unpaid lunch, so 7.5 paid hours a shift and 37.5 paid hours a week. The last columns show no unpaid break.</p></div></div>
+<div class="table-scroll"><table>
+<thead><tr><th>Hourly rate</th><th>Per shift, 7.5 paid hr</th><th>Per week, 5 shifts</th><th>Per year, 52 weeks</th><th>Per shift, 8 paid hr</th><th>Per week, 8 paid hr</th></tr></thead>
+<tbody><tr><td>$15.00</td><td>$112.50</td><td>$562.50</td><td>$29,250.00</td><td>$120.00</td><td>$600.00</td></tr><tr><td>$18.00</td><td>$135.00</td><td>$675.00</td><td>$35,100.00</td><td>$144.00</td><td>$720.00</td></tr><tr><td>$20.00</td><td>$150.00</td><td>$750.00</td><td>$39,000.00</td><td>$160.00</td><td>$800.00</td></tr><tr><td>$22.00</td><td>$165.00</td><td>$825.00</td><td>$42,900.00</td><td>$176.00</td><td>$880.00</td></tr><tr><td>$25.00</td><td>$187.50</td><td>$937.50</td><td>$48,750.00</td><td>$200.00</td><td>$1,000.00</td></tr><tr><td>$30.00</td><td>$225.00</td><td>$1,125.00</td><td>$58,500.00</td><td>$240.00</td><td>$1,200.00</td></tr></tbody></table></div>
+<p class="note" style="margin-top:14px">All figures are gross pay before tax and deductions, with no overtime, because 37.5 and 40 paid hours are at or below the federal 40 hour overtime threshold.</p>
+</section>
+
+<section class="section" id="schedule">
+<div class="section-head"><div><span class="eyebrow"><i></i>Weekly schedule</span><h2>8-hour shift schedule for 7 days a week</h2><p>More shifts change the overtime picture, because federal overtime is counted by paid hours in a workweek, not by days worked. These examples use $20 an hour, a 30 minute unpaid lunch in each 8 hour scheduled shift, and a 40 hour threshold.</p></div></div>
+<div class="bento">
+<article class="card featured"><img class="card-img" src="../assets/hr-team-2.jpg" alt="Five day shift schedule" loading="lazy"><span class="tag">5 shifts</span><h3>Five shifts: 37.5 paid hours</h3><p>5 times 7.5 paid hours equals 37.5 hours, all at straight time. Weekly gross pay is 37.5 times $20, which equals $750.00, with no overtime.</p></article>
+<article class="card wide"><img class="card-img" src="../assets/hr-team-3.jpg" alt="Six day shift schedule" loading="lazy"><span class="tag">6 shifts</span><h3>Six shifts: 45 paid hours, 5 overtime</h3><p>6 times 7.5 paid hours equals 45 hours. Weekly gross pay is 40 hours at $20 plus 5 overtime hours at $30, which equals $950.00. The overtime pay alone is $150.00.</p></article>
+<article class="card"><img class="card-img" src="../assets/hr-team-4.jpg" alt="Seven day shift schedule" loading="lazy"><span class="tag">7 shifts</span><h3>Seven shifts: 52.5 paid hours</h3><p>7 times 7.5 paid hours equals 52.5 hours. Weekly gross pay is 40 hours at $20 plus 12.5 overtime hours at $30, which equals $1,175.00.</p></article>
+<article class="card"><img class="card-img" src="../assets/hr-team-1.jpg" alt="Part time shift schedule" loading="lazy"><span class="tag">3 shifts</span><h3>Three shifts: 22.5 paid hours</h3><p>3 times 7.5 paid hours equals 22.5 hours, all at straight time. Weekly gross pay is 22.5 times $20, which equals $450.00 before tax.</p></article>
+<article class="card"><img class="card-img" src="../assets/hr-team-5.jpg" alt="Overtime threshold explained" loading="lazy"><span class="tag">Threshold</span><h3>Daily overtime in some states</h3><p>Federal overtime starts after 40 hours in a workweek for covered nonexempt workers. Some states also require overtime after 8 hours in a day. Lower the threshold field if your state or contract uses a different rule.</p></article>
+</div>
+</section>
+
+<section class="section" id="problems">
+<div class="section-head"><div><span class="eyebrow"><i></i>Common problems</span><h2>Shift pay problems people run into</h2><p>Most disagreements about an 8 hour shift come from paid versus scheduled hours, working through lunch, and overtime counted by the week rather than the day.</p></div></div>
+<div class="grid g3">
+<article class="card"><img src="../assets/hr-team-3.jpg" alt="Worker checking a pay stub" loading="lazy"><h3>Scheduled 8 hours, paid 7.5</h3><p>A 9:00 AM to 5:00 PM schedule with unpaid lunch looks like 8 hours but pays 7.5. Over five shifts that is 37.5 paid hours, so the weekly check is built on 37.5 hours, not 40.</p></article>
+<article class="card"><img src="../assets/hr-team-1.jpg" alt="Worker eating at a desk" loading="lazy"><h3>Working through unpaid lunch</h3><p>If you work through a lunch that is deducted from pay, those minutes are hours worked. Five worked-through lunches add 2.5 hours a week, which can also push the week into overtime.</p></article>
+<article class="card"><img src="../assets/hr-team-2.jpg" alt="Worker comparing weekly hours" loading="lazy"><h3>Overtime counted by the week</h3><p>A long day alone does not create federal overtime. Covered nonexempt workers earn time and a half after 40 hours in a workweek, so a sixth shift is often where overtime appears.</p></article>
+</div>
+</section>
+
+<section class="section" id="more-questions">
+<div class="section-head"><div><span class="eyebrow"><i></i>More questions</span><h2>More 8 hour shift questions</h2><p>Start times, clock out times and lunch questions that decide what an 8 hour shift pays.</p></div></div>
+<div class="grid g2">
+<article class="card"><img src="../assets/hr-team-1.jpg" alt="Early morning shift start" loading="lazy"><h3>What is an 8 hour shift starting at 7am?</h3><p>Eight paid hours from 7:00 AM end at 3:00 PM with no unpaid break, 3:30 PM with a 30 minute unpaid lunch, and 4:00 PM with a 60 minute unpaid lunch. If you are scheduled on site until 3:00 PM including unpaid lunch, paid time is 7.5 hours.</p></article>
+<article class="card"><img src="../assets/hr-team-2.jpg" alt="Morning shift start" loading="lazy"><h3>What is an 8 hour shift starting at 8:30am?</h3><p>Eight paid hours from 8:30 AM end at 4:30 PM with no unpaid break, 5:00 PM with a 30 minute unpaid lunch, and 5:30 PM with a 60 minute unpaid lunch. The unpaid break moves clock out later without adding pay.</p></article>
+<article class="card"><img src="../assets/hr-team-3.jpg" alt="Worker clocking out" loading="lazy"><h3>What time should I clock out to get 8 hours today?</h3><p>Add 8 hours and your unpaid break to your clock in time. Clock in at 9:00 AM with a 30 minute unpaid lunch and you reach 8 paid hours at 5:30 PM. Clocking out at 5:00 PM gives 7.5 paid hours.</p></article>
+<article class="card"><img src="../assets/hr-team-4.jpg" alt="Hourly pay for a shift" loading="lazy"><h3>How do I work out 8 hour shift pay hourly?</h3><p>Subtract unpaid break hours from shift hours, then multiply by your hourly rate. An 8 hour shift minus 0.5 hours of unpaid lunch is 7.5 paid hours, and 7.5 times $20 equals $150.00 gross per shift.</p></article>
+<article class="card"><img src="../assets/hr-team-5.jpg" alt="Lunch break during a shift" loading="lazy"><h3>How long is lunch for an 8 hour shift?</h3><p>Common unpaid meal breaks are 30 or 60 minutes, but federal law does not require a meal break for adult workers. State law, employer policy or a union agreement decides the length and whether it is paid.</p></article>
+<article class="card"><img src="../assets/hr-team-1.jpg" alt="Weekly shift rota" loading="lazy"><h3>How many hours is a week of 8 hour shifts?</h3><p>Five shifts with a 30 minute unpaid lunch pay 37.5 hours a week. Five shifts of 8 paid hours pay 40 hours. Six shifts with unpaid lunch pay 45 hours, with 5 hours above the federal overtime threshold.</p></article>
+<article class="card"><img src="../assets/hr-team-2.jpg" alt="Overnight shift worker" loading="lazy"><h3>How does an overnight 8 hour shift work?</h3><p>The math is the same, only the clock crosses midnight. A 10:00 PM start with 8 paid hours and a 30 minute unpaid lunch ends at 6:30 AM the next day, and paid time is still 8 hours.</p></article>
+<article class="card"><img src="../assets/hr-team-3.jpg" alt="Checking gross pay" loading="lazy"><h3>Is shift pay shown before or after tax?</h3><p>Before tax. Gross shift pay is paid hours times your rate, plus any overtime premium. Tax and other deductions come out afterwards, so take home pay is lower than the figures here.</p></article>
+</div>
+</section>
+
+<section class="section" id="worked-examples">
+<div class="section-head"><div><span class="eyebrow"><i></i>Worked examples</span><h2>Three shifts worked step by step</h2><p>Each example can be checked with the calculator fields above.</p></div></div>
+<div class="grid g3">
+<article class="card"><img src="../assets/hr-team-4.jpg" alt="Standard weekday shift example" loading="lazy"><span class="tag">Example 1</span><h3>$20 an hour, five shifts, unpaid lunch</h3><p>Paid hours per shift: 8 minus 0.5 equals 7.5. Per shift: 7.5 times $20 equals $150.00. Per week: $150.00 times 5 equals $750.00. Per year: $750.00 times 52 equals $39,000.00 gross.</p></article>
+<article class="card"><img src="../assets/hr-team-5.jpg" alt="Six shift overtime example" loading="lazy"><span class="tag">Example 2</span><h3>$20 an hour, six shifts, overtime</h3><p>Paid hours: 6 times 7.5 equals 45. Straight time: 40 times $20 equals $800.00. Overtime: 5 hours at $30 equals $150.00. Weekly gross pay equals $950.00, and yearly pay at that pace equals $49,400.00.</p></article>
+<article class="card"><img src="../assets/hr-team-1.jpg" alt="Eight paid hours example" loading="lazy"><span class="tag">Example 3</span><h3>$18 an hour, 8 paid hours plus lunch</h3><p>Enter 8.5 shift hours and a 30 minute unpaid break, so paid time is 8 hours. Per shift: 8 times $18 equals $144.00. Five shifts equal $720.00 a week and $37,440.00 a year gross, with no overtime at 40 hours.</p></article>
+</div>
+</section>
+
+<section class="section" id="related-pages">
+<div class="section-head"><div><span class="eyebrow"><i></i>Related pages</span><h2>Related pages</h2><p>Pay, hours and shift guides that sit next to this calculator.</p></div></div>
+<div class="grid g3"><article class="card"><img src="../assets/hr-team-1.jpg" alt="People reviewing pay and salary tools" loading="lazy"><span class="tag">Hub</span><h3><a href="../pay-and-salary/">Pay and Salary</a></h3><p>Pay calculators and guides for hourly, salary and shift work in one place.</p></article><article class="card"><img src="../assets/hr-team-2.jpg" alt="People converting salary to hourly pay" loading="lazy"><span class="tag">Calculator</span><h3><a href="../salary-to-hourly-calculator/">Salary to Hourly Calculator</a></h3><p>Turn an annual salary into an hourly rate at your real weekly hours.</p></article><article class="card"><img src="../assets/hr-team-3.jpg" alt="People checking part time hours" loading="lazy"><span class="tag">Guide</span><h3><a href="../how-many-hours-is-part-time/">How Many Hours Is Part Time?</a></h3><p>Where part time ends and full time begins, and why the label matters.</p></article><article class="card"><img src="../assets/hr-team-4.jpg" alt="Event team planning shifts" loading="lazy"><span class="tag">Software</span><h3><a href="../event-workforce-management-software/">Event Workforce Management Software</a></h3><p>Scheduling and staffing software for event teams and shift workers.</p></article><article class="card"><img src="../assets/hr-team-5.jpg" alt="HRToolsHub home" loading="lazy"><span class="tag">Home</span><h3><a href="../">HRToolsHub Home</a></h3><p>Free HR calculators and guides with shown formulas and named sources.</p></article><article class="card"><img src="../assets/hr-team-1.jpg" alt="Worker checking overtime pay" loading="lazy"><span class="tag">Calculator</span><h3><a href="../no-tax-on-overtime-calculator/">No Tax on Overtime Calculator</a></h3><p>Estimate how the overtime deduction affects your gross overtime pay.</p></article><article class="card"><img src="../assets/hr-team-2.jpg" alt="People reviewing severance pay" loading="lazy"><span class="tag">Calculator</span><h3><a href="../severance-pay-calculator/">Severance Pay Calculator</a></h3><p>Estimate severance from your pay, years of service and employer formula.</p></article><article class="card"><img src="../assets/hr-team-3.jpg" alt="People checking a pay raise" loading="lazy"><span class="tag">Calculator</span><h3><a href="../raise-calculator/">Raise Calculator</a></h3><p>See what a percentage or flat raise does to hourly and yearly pay.</p></article><article class="card"><img src="../assets/hr-team-4.jpg" alt="People planning paid time off" loading="lazy"><span class="tag">Calculator</span><h3><a href="../pto-calculator/">PTO Calculator</a></h3><p>Work out paid time off accrual from hours worked and your policy rate.</p></article><article class="card"><img src="../assets/hr-team-5.jpg" alt="Morning shift workers starting the day" loading="lazy"><span class="tag">Guide</span><h3><a href="../1st-shift/">1st Shift</a></h3><p>What first shift hours usually look like and how the schedule works.</p></article></div>
+</section>
+
+<section class="section" id="faq">
+<div class="faq-grid">
+<div class="faq-side">
+<img src="../assets/hr-team-5.jpg" alt="People answering shift pay questions" loading="lazy">
+<h2>Frequently asked questions</h2>
+<p style="margin-top:12px">Answers use gross pay before tax. Federal rules are summarized from the U.S. Department of Labor, checked 31 December 2026. State rules and employer policy can differ.</p>
+<h3 style="margin-top:22px">Sources</h3>
+<p class="note">U.S. Department of Labor, Wage and Hour Division: <a href="https://www.dol.gov/agencies/whd/flsa/faq">Questions and Answers About the Fair Labor Standards Act</a>, overtime after 40 hours in a workweek and no federal meal or rest break requirement, checked 31 December 2026. U.S. Department of Labor: <a href="https://www.dol.gov/agencies/whd/fact-sheets/23-flsa-overtime-pay">Fact Sheet 23, Overtime Pay Requirements of the FLSA</a>, checked 31 December 2026.</p>
+<p class="note">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice.</p>
+</div>
+<div class="faq"><details><summary>How much do you make on an 8 hour shift?</summary><p>Multiply paid hours by your hourly rate. An 8 hour scheduled shift with a 30 minute unpaid lunch has 7.5 paid hours, so at $20 an hour you make $150.00 gross per shift before tax. With no unpaid break, 8 paid hours at $20 equals $160.00.</p></details><details><summary>Is lunch included in an 8 hour shift?</summary><p>It depends on how your employer schedules it. If you are on site 8 hours and lunch is unpaid, paid time is 7.5 hours with a 30 minute lunch. If you work 8 paid hours plus unpaid lunch, you are on site 8.5 hours. Check your schedule or pay stub wording.</p></details><details><summary>What time does an 8 hour shift end if it starts at 8 AM?</summary><p>Eight paid hours starting at 8:00 AM end at 4:00 PM with no unpaid break, 4:30 PM with a 30 minute unpaid lunch, and 5:00 PM with a 60 minute unpaid lunch. The unpaid break is added to the clock out time, not paid.</p></details><details><summary>How many paid hours are in five 8 hour shifts?</summary><p>Five scheduled 8 hour shifts with a 30 minute unpaid lunch each give 37.5 paid hours a week. Five shifts of 8 paid hours give 40 paid hours. That half hour a day is the difference between a 37.5 hour week and a 40 hour week.</p></details><details><summary>When does overtime start on 8 hour shifts?</summary><p>Under the federal Fair Labor Standards Act, covered nonexempt employees earn at least time and a half after 40 hours worked in a workweek. Six shifts of 7.5 paid hours total 45 hours, so 5 hours are overtime at the federal threshold. Some states set a lower or daily threshold.</p></details><details><summary>How is overtime pay worked out here?</summary><p>Hours above your overtime threshold are paid at 1.5 times your hourly rate. At $20 an hour, the overtime rate is $30 an hour. The calculator shows overtime hours and overtime pay separately, and the weekly total includes the extra half rate premium.</p></details><details><summary>Are breaks required during an 8 hour shift?</summary><p>Federal law under the Fair Labor Standards Act does not require meal or rest breaks for adult workers. Some states do require them, and employer policy or a union agreement can add breaks. Check your state labor department and your handbook for your situation.</p></details><details><summary>Are short rest breaks paid?</summary><p>Short rest breaks of about 5 to 20 minutes are generally treated as paid hours worked under federal rules when an employer allows them. A bona fide meal period of 30 minutes or more can be unpaid when you are completely relieved of duty.</p></details><details><summary>How much is $15 an hour for an 8 hour shift?</summary><p>At $15 an hour, 8 paid hours equal $120.00 gross. With a 30 minute unpaid lunch inside an 8 hour scheduled shift, paid time is 7.5 hours and gross pay is $112.50 per shift, or $562.50 for five shifts before tax.</p></details><details><summary>How much is $25 an hour for five 8 hour shifts?</summary><p>At $25 an hour with a 30 minute unpaid lunch, each shift pays 7.5 hours, which is $187.50 gross. Five shifts pay $937.50 a week before tax. With no unpaid break, five 8 hour paid shifts pay $1,000.00 a week.</p></details><details><summary>What is an 8 hour shift schedule for 7 days a week?</summary><p>Seven scheduled 8 hour shifts with a 30 minute unpaid lunch each give 52.5 paid hours. At $20 an hour and a 40 hour overtime threshold, weekly gross pay is $1,175.00: 40 hours at $20 plus 12.5 overtime hours at $30.</p></details><details><summary>Does this calculator show take home pay?</summary><p>No. Every figure is gross pay before federal and state tax, Social Security, Medicare and other deductions. Your paycheck will be lower. Use the gross figures to check hours, breaks and overtime first, then apply your own deductions.</p></details><details><summary>Can I use this for 10 hour or 12 hour shifts?</summary><p>Yes. Change the shift hours field to 10 or 12 and keep your unpaid break minutes and shifts per week. Paid hours, weekly totals and overtime above your threshold update in the same way as for an 8 hour shift.</p></details><details><summary>What if my lunch break is paid?</summary><p>Set unpaid break minutes to 0. Paid lunch stays inside paid hours, so an 8 hour shift pays the full 8 hours. Only subtract break time that your employer actually deducts from your pay.</p></details><details><summary>Can I download the example as a PDF?</summary><p>Yes. The free one page PDF on this page works through a $20 an hour example with a 30 minute unpaid lunch, five shifts a week, step by step so you can check the method offline.</p></details></div>
+</div>
+</section>
+</div></main>
+<footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer>
+<nav class="mobile-nav" aria-label="Site">
+<a href="../"><svg class="icon" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+<a href="../pay-and-salary/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10h18"/></svg>Pay</a>
+<a class="active" href="#calculator"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01"/></svg>Calc</a>
+<a href="#faq"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1"/><path d="M12 17h.01"/></svg>FAQ</a>
+<a href="../event-workforce-management-software/"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12"/></svg>Software</a>
+</nav>
+<div class="mascot-panel" role="dialog" aria-label="Ask guide">
+<h3>Ask guide</h3>
+<div class="ans" id="mascot-ans">Ask about shift pay, unpaid lunch, end times or overtime. Answers come from this page only.</div>
+<input id="mascot-q" type="text" placeholder="Type your question" aria-label="Your question">
+<button type="button" class="btn btn-primary" id="mascot-go" style="margin-top:12px">Ask</button>
+<div><button type="button" class="chip-btn">Is lunch included in an 8 hour shift?</button><button type="button" class="chip-btn">When does overtime start on 8 hour shifts?</button><button type="button" class="chip-btn">Are breaks required during an 8 hour shift?</button></div>
+</div>
+<button type="button" class="mascot-btn" data-ask>Ask guide</button>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const toast=document.getElementById('toast');
+function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2600)}
+function sharePage(){const d={title:document.title,url:location.href};if(navigator.share){navigator.share(d).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(()=>showToast('Link copied.'))}else{prompt('Copy this link:',location.href)}}
+function listenPage(){if(!('speechSynthesis' in window)){showToast('Read aloud is not supported in this browser.');return}speechSynthesis.cancel();const t=document.querySelector('.answer').innerText;const u=new SpeechSynthesisUtterance(t);u.rate=.98;speechSynthesis.speak(u);showToast('Reading the direct answer aloud.')}
+const FAQDATA=JSON.parse(document.getElementById('faq-data').textContent);
+const panel=document.querySelector('.mascot-panel');
+document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>panel.classList.toggle('open')));
+function askMascot(q){const box=document.getElementById('mascot-ans');const stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many']);const words=q.toLowerCase().replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2&&!stop.has(w));let best=null,score=0;FAQDATA.forEach(f=>{let s=0;words.forEach(w=>{if(f.q.toLowerCase().replace(/,/g,'').includes(w))s+=2;if(f.a.toLowerCase().replace(/,/g,'').includes(w))s+=1});if(s>score){score=s;best=f}});box.textContent=(best&&score>=4)?best.a:"I do not know that from this page. Please check the FAQ section or the sources listed on this page."}
+document.getElementById('mascot-go').addEventListener('click',()=>askMascot(document.getElementById('mascot-q').value));
+document.getElementById('mascot-q').addEventListener('keydown',e=>{if(e.key==='Enter')askMascot(e.target.value)});
+document.querySelectorAll('.chip-btn').forEach(c=>c.addEventListener('click',()=>{document.getElementById('mascot-q').value=c.textContent;askMascot(c.textContent)}));
+const PAGES=[['8 Hour Shift Calculator','#calculator','This page'],['Shift end times','#end-times','Table'],['8 hour shift with lunch','#with-lunch','Guide'],['More 8 hour shift questions','#more-questions','Questions'],['Frequently asked questions','#faq','Questions'],['Pay and Salary Hub','../pay-and-salary/','Hub'],['Salary to Hourly Calculator','../salary-to-hourly-calculator/','Calculator'],['How Many Hours Is Part Time','../how-many-hours-is-part-time/','Guide'],['Event Workforce Management Software','../event-workforce-management-software/','Software'],['HRToolsHub Home','../','Home']];
+const sInput=document.getElementById('search-input'),sBox=document.getElementById('suggestions');
+function renderSearch(){const q=sInput.value.trim().toLowerCase();const hits=PAGES.filter(p=>!q||p[0].toLowerCase().includes(q));sBox.innerHTML=hits.map(p=>'<a href="'+p[1]+'">'+p[0]+'<small>'+p[2]+'</small></a>').join('')||'<a href="#faq">No match. Try the questions<small>FAQ</small></a>';sBox.classList.add('open')}
+sInput.addEventListener('focus',renderSearch);sInput.addEventListener('input',renderSearch);
+document.addEventListener('click',e=>{if(!e.target.closest('.top-search'))sBox.classList.remove('open')});
+document.getElementById('site-search').addEventListener('submit',e=>{e.preventDefault();const q=sInput.value.trim().toLowerCase();const hit=PAGES.find(p=>p[0].toLowerCase().includes(q));if(hit)location.href=hit[1];else showToast('No matching page found. Try shift, lunch or overtime.')});
+const fmt=v=>'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const num=v=>Number.isInteger(v)?String(v):String(Math.round(v*100)/100);
+const OUT=['t-per-shift','t-paid-shift','t-paid-week','t-per-day','t-weekly','t-biweekly','t-monthly','t-annual','t-ot-hours','t-ot-pay','hero-shift','hero-weekly'];
+function clearResults(msg){const err=document.getElementById('t-error');err.textContent=msg;err.hidden=false;
+OUT.forEach(id=>document.getElementById(id).textContent='n/a');
+document.getElementById('t-summary').textContent='Fix the inputs above to see your result.';
+document.getElementById('t-chart').innerHTML=''}
+function toolCalc(){
+const rate=parseFloat(document.getElementById('t-rate').value),shift=parseFloat(document.getElementById('t-shift').value),shifts=parseFloat(document.getElementById('t-shifts').value),brk=parseFloat(document.getElementById('t-break').value),thr=parseFloat(document.getElementById('t-threshold').value);
+const errors=[];
+const badRate=!(rate>=0),badShift=!(shift>0&&shift<=24),badShifts=!(shifts>0&&shifts<=14),badBreak=!(brk>=0&&(!badShift?brk<shift*60:true)),badThr=!(thr>0&&thr<=168);
+if(badRate)errors.push('Hourly rate must be $0 or more.');
+if(badShift)errors.push('Shift hours must be more than 0 and no more than 24.');
+if(badShifts)errors.push('Shifts per week must be more than 0 and no more than 14.');
+if(badBreak)errors.push('Unpaid break minutes must be 0 or more and less than the whole shift.');
+if(badThr)errors.push('Overtime threshold must be more than 0 and no more than 168 hours.');
+[['t-rate',badRate],['t-shift',badShift],['t-shifts',badShifts],['t-break',badBreak],['t-threshold',badThr]].forEach(([id,bad])=>{const el=document.getElementById(id);if(bad)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')});
+if(errors.length){clearResults(errors.join(' '));return}
+const err=document.getElementById('t-error');err.textContent='';err.hidden=true;
+const paidShift=shift-brk/60,paidWeek=paidShift*shifts;
+const otHours=Math.max(0,paidWeek-thr),regHours=paidWeek-otHours;
+const otPay=otHours*rate*1.5,weekly=regHours*rate+otPay;
+const perShift=paidShift*rate;
+document.getElementById('t-per-shift').textContent=fmt(perShift);
+document.getElementById('hero-shift').textContent=fmt(perShift);
+document.getElementById('hero-weekly').textContent=fmt(weekly);
+document.getElementById('t-summary').textContent=num(paidShift)+' paid hours at '+fmt(rate)+' an hour, '+num(shifts)+' shifts a week'+(otHours>0?', including '+num(otHours)+' overtime hours at '+fmt(rate*1.5)+' an hour.':'.');
+document.getElementById('t-paid-shift').textContent=num(paidShift);
+document.getElementById('t-paid-week').textContent=num(paidWeek);
+document.getElementById('t-per-day').textContent=fmt(perShift);
+document.getElementById('t-weekly').textContent=fmt(weekly);
+document.getElementById('t-biweekly').textContent=fmt(weekly*2);
+document.getElementById('t-monthly').textContent=fmt(weekly*52/12);
+document.getElementById('t-annual').textContent=fmt(weekly*52);
+document.getElementById('t-ot-hours').textContent=num(otHours);
+document.getElementById('t-ot-pay').textContent=fmt(otPay);
+const data=[['Weekly',weekly],['Biweekly',weekly*2],['Monthly',weekly*52/12]];const mx=Math.max(...data.map(d=>d[1]),1);
+document.getElementById('t-chart').innerHTML=data.map(d=>'<div class="bar-row"><span>'+d[0]+'</span><span class="bar"><i style="width:'+Math.round(d[1]/mx*100)+'%"></i></span><strong>'+fmt(d[1])+'</strong></div>').join('')}
+['t-rate','t-shift','t-shifts','t-break','t-threshold'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(b=>b.classList.remove('active'));toolCalc()}));
+document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.preset.split(',');document.getElementById('t-rate').value=v[0];document.getElementById('t-shift').value=v[1];document.getElementById('t-shifts').value=v[2];document.getElementById('t-break').value=v[3];document.getElementById('t-threshold').value=v[4];document.querySelectorAll('[data-preset]').forEach(x=>x.classList.remove('active'));b.classList.add('active');toolCalc()}));
+toolCalc();
+</script>
+<script>
+(function(){var old=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);
+function nums(t){return t.replace(/,/g,'').match(/\d+(\.\d+)?/g)||[]}
+function norm(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')}
+askMascot=function(q){old(q);var box=document.getElementById('mascot-ans'),n=nums(q),same=faq.find(function(f){return norm(f.q)===norm(q)});if(same){box.textContent=same.a;return}if(!n.length)return;
+var hit=faq.find(function(f){return f.a===box.textContent});
+if(hit&&!n.every(function(x){return nums(hit.q).indexOf(x)>-1}))box.textContent='I do not know that from this page.';};})();
+</script>
+<script>
+(function(){var prev=askMascot,faq=JSON.parse(document.getElementById('faq-data').textContent);var stop=new Set(['the','what','how','does','is','are','can','you','this','that','with','for','and','per','much','many','does','work','works']);
+askMascot=function(q){prev(q);var box=document.getElementById('mascot-ans');var norm=function(t){return t.toLowerCase().replace(/[^a-z0-9]/g,'')};
+if(faq.some(function(f){return norm(f.q)===norm(q)}))return;
+var hit=faq.find(function(f){return f.a===box.textContent});if(!hit)return;
+var words=q.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(' ').filter(function(w){return w.length>2&&!stop.has(w)});
+var hay=(hit.q+' '+hit.a).toLowerCase().replace(/,/g,'');
+if(words.some(function(w){return hay.indexOf(w)<0}))box.textContent='I do not know that from this page.';};})();
+</script>
+</body></html>

@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1800 >>
+stream
+BT /F1 20 Tf 56 760 Td (No Tax on Overtime: One Worked Example) Tj /F1 12 Tf 0 -22 Td (HRToolsHub team - Figures checked 31 December 2026) Tj /F1 12 Tf 0 -22 Td () Tj /F1 12 Tf 0 -22 Td (Example: $25 an hour, 500 overtime hours, single filer,) Tj /F1 12 Tf 0 -22 Td (MAGI $65,000, marginal federal tax rate 22%.) Tj /F1 12 Tf 0 -22 Td () Tj /F1 12 Tf 0 -22 Td (Step 1. Overtime rate at time and a half:) Tj /F1 12 Tf 0 -22 Td ($25.00 x 1.5 = $37.50 for each overtime hour.) Tj /F1 12 Tf 0 -22 Td (Total overtime pay: $37.50 x 500 = $18,750.) Tj /F1 12 Tf 0 -22 Td () Tj /F1 12 Tf 0 -22 Td (Step 2. Qualified premium, the half part only:) Tj /F1 12 Tf 0 -22 Td ($25.00 x 0.5 x 500 = $6,250.) Tj /F1 12 Tf 0 -22 Td () Tj /F1 12 Tf 0 -22 Td (Step 3. Apply the cap:) Tj /F1 12 Tf 0 -22 Td (Single filer cap is $12,500. The smaller figure is $6,250.) Tj /F1 12 Tf 0 -22 Td () Tj /F1 12 Tf 0 -22 Td (Step 4. Apply the MAGI phaseout:) Tj /F1 12 Tf 0 -22 Td (MAGI $65,000 is under $150,000, so the reduction is $0.) Tj /F1 12 Tf 0 -22 Td (Allowed deduction: $6,250.) Tj /F1 12 Tf 0 -22 Td () Tj /F1 12 Tf 0 -22 Td (Step 5. Estimate the federal saving:) Tj /F1 12 Tf 0 -22 Td ($6,250 x 22% = $1,375.) Tj /F1 12 Tf 0 -22 Td () Tj /F1 12 Tf 0 -22 Td (Remember: Social Security and Medicare tax still apply) Tj /F1 12 Tf 0 -22 Td (to overtime pay, and state income tax may still apply.) Tj /F1 12 Tf 0 -22 Td (Claim the deduction on Schedule 1-A. For tax year 2026) Tj /F1 12 Tf 0 -22 Td (onward, qualified overtime is reported on Form W-2,) Tj /F1 12 Tf 0 -22 Td (Box 12, Code TT.) Tj /F1 12 Tf 0 -22 Td () Tj /F1 12 Tf 0 -22 Td (Source: Internal Revenue Service, Fact Sheet FS-2026-13,) Tj /F1 12 Tf 0 -22 Td (August 2026, checked 31 December 2026.) Tj /F1 12 Tf 0 -22 Td (Estimate only, not tax advice.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002093 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2163
+%%EOF

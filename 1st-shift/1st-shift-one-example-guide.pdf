@@ -1,0 +1,66 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2212 >>
+stream
+BT /F1 20 Tf 56 760 Td (1st Shift, One Worked Example) Tj ET
+BT /F1 12 Tf 56 738 Td (HRToolsHub guide, figures checked 31 December 2026) Tj ET
+BT /F1 12 Tf 56 716 Td () Tj ET
+BT /F1 12 Tf 56 694 Td (Example schedule) Tj ET
+BT /F1 12 Tf 56 672 Td (Start: 7:00am on 1st shift) Tj ET
+BT /F1 12 Tf 56 650 Td (Paid hours: 8 hours) Tj ET
+BT /F1 12 Tf 56 628 Td (Unpaid meal break: 30 minutes) Tj ET
+BT /F1 12 Tf 56 606 Td (Finish: 7:00am plus 8 hours plus 30 minutes = 3:30pm) Tj ET
+BT /F1 12 Tf 56 584 Td (Time on site: 8.5 hours for 8 paid hours) Tj ET
+BT /F1 12 Tf 56 562 Td () Tj ET
+BT /F1 12 Tf 56 540 Td (Wake and sleep) Tj ET
+BT /F1 12 Tf 56 518 Td (Commute: 30 minutes each way) Tj ET
+BT /F1 12 Tf 56 496 Td (Time to get ready: 45 minutes) Tj ET
+BT /F1 12 Tf 56 474 Td (Wake: 7:00am minus 30 minutes minus 45 minutes = 5:45am) Tj ET
+BT /F1 12 Tf 56 452 Td (Sleep for 8 hours: asleep by 9:45pm, wake 5:45am) Tj ET
+BT /F1 12 Tf 56 430 Td () Tj ET
+BT /F1 12 Tf 56 408 Td (Weekly hours) Tj ET
+BT /F1 12 Tf 56 386 Td (Five shifts at 8 paid hours = 40 hours a week) Tj ET
+BT /F1 12 Tf 56 364 Td () Tj ET
+BT /F1 12 Tf 56 342 Td (Overtime example) Tj ET
+BT /F1 12 Tf 56 320 Td (Example rate only: $20 an hour. Your rate will differ.) Tj ET
+BT /F1 12 Tf 56 298 Td (45 hours in one week: 40 x $20 = $800) Tj ET
+BT /F1 12 Tf 56 276 Td (Overtime: 5 hours x $30 = $150) Tj ET
+BT /F1 12 Tf 56 254 Td (Total before tax and deductions: $950) Tj ET
+BT /F1 12 Tf 56 232 Td () Tj ET
+BT /F1 12 Tf 56 210 Td (Official line) Tj ET
+BT /F1 12 Tf 56 188 Td (United States Department of Labor: for covered, nonexempt) Tj ET
+BT /F1 12 Tf 56 166 Td (workers, overtime is at least one and one-half times the) Tj ET
+BT /F1 12 Tf 56 144 Td (regular rate after 40 hours in a workweek. Extra pay for) Tj ET
+BT /F1 12 Tf 56 122 Td (night work is a matter of agreement.) Tj ET
+BT /F1 12 Tf 56 100 Td (Source: https://www.dol.gov/general/topic/workhours/overtime) Tj ET
+BT /F1 12 Tf 56 78 Td () Tj ET
+BT /F1 12 Tf 56 56 Td (Shift differential is set by employer policy or agreement.) Tj ET
+BT /F1 12 Tf 56 34 Td (Ask for the exact amount in writing.) Tj ET
+BT /F1 12 Tf 56 12 Td (General information only, not legal, tax or payroll advice.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002505 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2575
+%%EOF

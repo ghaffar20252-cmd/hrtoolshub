@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2062 >>
+stream
+BT
+/F1 20 Tf 56 700 Td (Raise Calculator: One Worked Example) Tj -56 -700 Td
+/F1 11 Tf 56 672 Td (HRToolsHub  |  Figures checked 31 December 2026) Tj -56 -672 Td
+/F1 14 Tf 56 632 Td (Example: $60,000 salary with a 4 percent raise) Tj -56 -632 Td
+/F1 12 Tf 56 600 Td (Step 1: Turn the percent into a decimal. 4 percent is 0.04.) Tj -56 -600 Td
+/F1 12 Tf 56 576 Td (Step 2: Multiply current pay by the decimal.) Tj -56 -576 Td
+/F1 12 Tf 56 552 Td (         $60,000 x 0.04 = $2,400 gain per year.) Tj -56 -552 Td
+/F1 12 Tf 56 524 Td (Step 3: Add the gain to current pay.) Tj -56 -524 Td
+/F1 12 Tf 56 500 Td (         $60,000 + $2,400 = $62,400 new annual pay.) Tj -56 -500 Td
+/F1 12 Tf 56 472 Td (Step 4: Split the gain by pay period \(before tax\).) Tj -56 -472 Td
+/F1 12 Tf 56 448 Td (         Per month: $2,400 / 12 = $200.00) Tj -56 -448 Td
+/F1 12 Tf 56 424 Td (         Per biweekly paycheck: $2,400 / 26 = $92.31) Tj -56 -424 Td
+/F1 12 Tf 56 400 Td (         Per hour at 2,080 hours: $2,400 / 2,080 = $1.15) Tj -56 -400 Td
+/F1 12 Tf 56 376 Td (         New hourly pay: $62,400 / 2,080 = $30.00) Tj -56 -376 Td
+/F1 12 Tf 56 344 Td (Step 5: Check the raise against inflation.) Tj -56 -344 Td
+/F1 12 Tf 56 320 Td (         Prices rose 3.7 percent in the 12 months ending) Tj -56 -320 Td
+/F1 12 Tf 56 296 Td (         November 2026 \(US Bureau of Labor Statistics, CPI\).) Tj -56 -296 Td
+/F1 12 Tf 56 272 Td (         Real raise = 1.04 / 1.037 - 1 = about +0.29 percent.) Tj -56 -272 Td
+/F1 12 Tf 56 248 Td (         Matching prices on $60,000 takes $62,220 a year.) Tj -56 -248 Td
+/F1 14 Tf 56 208 Td (Formulas) Tj -56 -208 Td
+/F1 12 Tf 56 184 Td (New pay = current pay x \(1 + raise percent / 100\)) Tj -56 -184 Td
+/F1 12 Tf 56 160 Td (Raise percent = \(new pay - old pay\) / old pay x 100) Tj -56 -160 Td
+/F1 12 Tf 56 136 Td (Real raise = \(1 + raise\) / \(1 + inflation\) - 1) Tj -56 -136 Td
+/F1 10 Tf 56 104 Td (Gross pay only, before tax and deductions. Estimates only,) Tj -56 -104 Td
+/F1 10 Tf 56 88 Td (not legal, tax or payroll advice.) Tj -56 -88 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002355 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2425
+%%EOF
