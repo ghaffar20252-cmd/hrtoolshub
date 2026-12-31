@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HR Tools 2027: Free Calculators and HR Guides | HRToolsHub</title>
 <meta name="description" content="HR tools for pay, hours, benefits, hiring and HR software in 2027, with free calculators, shown formulas and official sources named.">
-<link rel="canonical" href="https://hrtoolshub.com/">
+<link rel="canonical" href="https://hrtoolshub.com/"><link rel="icon" type="image/jpeg" href="https://hrtoolshub.com/assets/hr-team-1.jpg"><meta property="og:image" content="https://hrtoolshub.com/assets/hr-team-1.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -840,7 +840,7 @@ var searchData=[
   ["California Wage Calculator",'Page',"california-wage-calculator/"],
   ["Case Connect Compensation Calculator",'Page',"case-connect-compensation-calculator/"],
   ["Chief of Staff Job Description",'Page',"chief-of-staff-job-description/"],
-  ["Coefficient of Determination Calculator",'Page',"coefficient-of-determination-calculator/"],
+  ["Coefficient of Determination Calculator",'Page',"coefficient-of-determination-calculator/",'r squared r-squared r2'],
   ["Commission Calculator",'Page',"commission-calculator/"],
   ["Corporate Training Programs",'Page',"corporate-training-programs/"],
   ["Data Entry Job Description",'Page',"data-entry-job-description/"],
@@ -895,7 +895,7 @@ var searchData=[
 var input=document.getElementById('searchInput'),box=document.getElementById('suggestions');
 function renderSuggestions(){
   var q=input.value.trim().toLowerCase();
-  var matches=searchData.filter(function(item){return !q||item[0].toLowerCase().indexOf(q)>-1}).slice(0,6);
+  var matches=searchData.filter(function(item){return !q||(item[0]+' '+(item[3]||'')).toLowerCase().indexOf(q)>-1}).slice(0,6);
   box.innerHTML=matches.map(function(item){return '<button type="button" data-target="'+item[2]+'"><span>'+item[0]+'</span><small>'+item[1]+'</small></button>'}).join('');
   box.classList.toggle('open',matches.length>0&&document.activeElement===input);
   Array.prototype.forEach.call(box.querySelectorAll('button'),function(btn){
@@ -917,12 +917,14 @@ document.getElementById('heroSearch').addEventListener('submit',function(e){
 
 /* Mini salary to hourly tool with donut */
 function homeCalc(){
-  var s=Math.max(0,+document.getElementById('h-salary').value||0),
-      h=Math.max(0,+document.getElementById('h-hours').value||0),
-      w=Math.max(0,+document.getElementById('h-weeks').value||0);
+  var rawS=+document.getElementById('h-salary').value||0,
+      rawH=+document.getElementById('h-hours').value||0,
+      rawW=+document.getElementById('h-weeks').value||0;
+  var s=Math.max(0,rawS), h=Math.max(0,rawH), w=Math.max(0,rawW);
+  [['h-salary',rawS],['h-hours',rawH],['h-weeks',rawW]].forEach(function(pair){var el=document.getElementById(pair[0]);if(pair[1]<0)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid')});
   var hrs=h*w, r=hrs>0?s/hrs:0;
   document.getElementById('h-result').textContent='$'+r.toFixed(2);
-  document.getElementById('h-detail').textContent=s.toLocaleString()+' divided by '+hrs.toLocaleString()+' hours a year.';
+  document.getElementById('h-detail').textContent=(rawS<0||rawH<0||rawW<0)?'Negative values cannot be used here, so they are treated as 0. Enter 0 or more to see your hourly pay.':s.toLocaleString()+' divided by '+hrs.toLocaleString()+' hours a year.';
   var pct=Math.min(hrs,8760)/8760*100;
   document.getElementById('h-donut').style.background='conic-gradient(var(--green) 0 '+pct.toFixed(1)+'%, rgba(255,255,255,.28) '+pct.toFixed(1)+'% 100%)';
   document.getElementById('h-donut-t').textContent=hrs.toLocaleString()+' h';

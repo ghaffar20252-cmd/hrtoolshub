@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What Does Consider Mean on a Background Check? 2027</title><meta name="description" content="Consider on a background check is not a rejection. It means the employer must review a record first. See triggers, next steps and how to dispute errors.">
-<link rel="canonical" href="https://hrtoolshub.com/what-does-consider-mean-on-a-background-check/">
+<link rel="canonical" href="https://hrtoolshub.com/what-does-consider-mean-on-a-background-check/"><link rel="icon" type="image/jpeg" href="https://hrtoolshub.com/assets/hr-team-1.jpg"><meta property="og:image" content="https://hrtoolshub.com/assets/hr-team-1.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -420,7 +420,7 @@ HRToolsHub</a>
 <div class="result-big" id="i-headline">Start with the report</div>
 <div class="verdicts">
 <div class="verdict"><strong id="i-first">Find the flagged section</strong><span id="i-first-sub">The label alone does not tell you which item needs review.</span></div>
-<div class="verdict"><strong id="i-clock">No dispute clock yet</strong><span id="i-clock-sub">The 30 day reinvestigation period starts when the screening company receives a dispute.</span></div>
+<div class="verdict"><strong id="i-dispute-clock">No dispute clock yet</strong><span id="i-clock-sub">The 30 day reinvestigation period starts when the screening company receives a dispute.</span></div>
 </div>
 <ol class="steps" id="i-steps">
 <li>Open the candidate portal or ask the employer for the report copy.</li>
@@ -649,7 +649,7 @@ function runChecker(){
  document.getElementById('i-headline').textContent=p.head;
  document.getElementById('i-first').textContent=p.first;
  document.getElementById('i-first-sub').textContent=p.sub;
- document.getElementById('i-clock').textContent=(notice.value==='yes')?'Notice deadline is running':'Dispute clock starts on filing';
+ document.getElementById('i-dispute-clock').textContent=(notice.value==='yes')?'Notice deadline is running':'Dispute clock starts on filing';
  document.getElementById('i-clock-sub').textContent=(notice.value==='yes')?'Read the deadline in your notice. A dispute reinvestigation generally takes 30 days from receipt.':'The screening company generally has 30 days to reinvestigate once it receives your dispute.';
  document.getElementById('i-steps').innerHTML=steps.map(function(s){return '<li>'+s+'</li>'}).join('');
 }
