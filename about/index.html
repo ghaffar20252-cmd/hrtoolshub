@@ -20,4 +20,16 @@ input,select,textarea{max-width:100%}
 .bar-row{grid-template-columns:minmax(0,92px) minmax(0,1fr) minmax(0,84px)!important}.bar-row>*{min-width:0;overflow-wrap:anywhere}.calc-result>*,.result-grid>*{min-width:0}
 .mini-row{grid-template-columns:minmax(0,1fr) minmax(0,auto)!important}.mini-row>*,.breakdown>div>*{min-width:0;overflow-wrap:anywhere}.breakdown>div{grid-template-columns:minmax(0,1fr) minmax(0,auto)!important}
 </style>
+<style id="audit3-layout-fix">
+.breakdown strong,.mini-row strong{white-space:normal;overflow-wrap:break-word;min-width:min-content}
+.pay-widget-copy strong{font-size:min(52px,13vw)}
+@media(min-width:900px){.pay-widget-copy strong{font-size:44px}}
+@media(max-width:480px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat strong{font-size:22px}
+  .featured-copy h1{font-size:clamp(32px,10.5vw,42px)}
+  .results .net{font-size:36px}
+  .big{overflow-wrap:break-word;max-width:100%;font-size:clamp(28px,9vw,44px)}
+}
+</style>
 </head><body><main><p><a href="/">HRToolsHub</a></p><h1>About HRToolsHub</h1><p>By the HRToolsHub team. Figures on this site are checked against named official sources.</p><p>HRToolsHub is a free HR tools and guides website for employees, managers and small teams in the United States. We publish calculators with the formula shown, guides that name their official sources, and software comparisons based on published pricing with no invented ratings.</p><h2>How figures are checked</h2><p>Calculator results are recomputed by hand before publishing. Tax, wage and hours figures are checked against official sources such as the IRS, the Bureau of Labor Statistics and the Department of Labor, and the source is named on the page. Where sources disagree, we show the disagreement instead of hiding it.</p><h2>What we do not do</h2><p>We do not publish invented reviews, ratings, prices or statistics. If a figure cannot be verified, it does not go on the page. Pages are written by the HRToolsHub team.</p></main><footer style="background:#0b2a5b;color:#dbeafe;padding:48px 24px;margin-top:64px"><div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px"><div><strong style="color:#fff;font-size:20px">HRToolsHub</strong><p>Free HR calculators and guides with shown formulas and named official sources.</p></div><div><strong style="color:#fff">Tools and guides</strong><p><a href="/pay-and-salary/" style="color:#dbeafe">Pay and Salary</a><br><a href="/salary-to-hourly-calculator/" style="color:#dbeafe">Salary to Hourly Calculator</a><br><a href="/how-many-hours-is-part-time/" style="color:#dbeafe">Part Time Hours</a><br><a href="/event-workforce-management-software/" style="color:#dbeafe">Event Workforce Software</a></p></div><div><strong style="color:#fff">Company</strong><p><a href="/about/" style="color:#dbeafe">About</a><br><a href="/contact/" style="color:#dbeafe">Contact</a><br><a href="/privacy/" style="color:#dbeafe">Privacy</a><br><a href="/terms/" style="color:#dbeafe">Terms</a></p></div></div><p style="max-width:1100px;margin:28px auto 0;font-size:14px">By the HRToolsHub team. Estimates only, not legal, tax or payroll advice. Check official sources for your situation.</p></footer></body></html>

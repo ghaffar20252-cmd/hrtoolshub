@@ -20,6 +20,18 @@ input,select,textarea{max-width:100%}
 .bar-row{grid-template-columns:minmax(0,92px) minmax(0,1fr) minmax(0,84px)!important}.bar-row>*{min-width:0;overflow-wrap:anywhere}.calc-result>*,.result-grid>*{min-width:0}
 .mini-row{grid-template-columns:minmax(0,1fr) minmax(0,auto)!important}.mini-row>*,.breakdown>div>*{min-width:0;overflow-wrap:anywhere}.breakdown>div{grid-template-columns:minmax(0,1fr) minmax(0,auto)!important}
 </style>
+<style id="audit3-layout-fix">
+.breakdown strong,.mini-row strong{white-space:normal;overflow-wrap:break-word;min-width:min-content}
+.pay-widget-copy strong{font-size:min(52px,13vw)}
+@media(min-width:900px){.pay-widget-copy strong{font-size:44px}}
+@media(max-width:480px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat strong{font-size:22px}
+  .featured-copy h1{font-size:clamp(32px,10.5vw,42px)}
+  .results .net{font-size:36px}
+  .big{overflow-wrap:break-word;max-width:100%;font-size:clamp(28px,9vw,44px)}
+}
+</style>
 </head><body><main><p><a href="/">HRToolsHub</a></p><h1>Contact HRToolsHub</h1><p>By the HRToolsHub team. Figures on this site are checked against named official sources.</p><p>Found a number that looks wrong, or a guide that needs a correction? We want to know. Send a message with the form below and include the page name and the figure you checked. Please do not send passwords, payroll records, or other sensitive personal information.</p>
 <section aria-labelledby="send-message" style="background:#fff;border:1px solid #e7ddcd;border-radius:24px;padding:32px;margin:32px 0;box-shadow:0 18px 45px rgba(11,42,91,.08)">
 <h2 id="send-message" style="margin-top:0">Send a message</h2>

@@ -233,6 +233,18 @@ input,select,textarea{max-width:100%}
 .bar-row{grid-template-columns:minmax(0,92px) minmax(0,1fr) minmax(0,84px)!important}.bar-row>*{min-width:0;overflow-wrap:anywhere}.calc-result>*,.result-grid>*{min-width:0}
 .mini-row{grid-template-columns:minmax(0,1fr) minmax(0,auto)!important}.mini-row>*,.breakdown>div>*{min-width:0;overflow-wrap:anywhere}.breakdown>div{grid-template-columns:minmax(0,1fr) minmax(0,auto)!important}
 </style>
+<style id="audit3-layout-fix">
+.breakdown strong,.mini-row strong{white-space:normal;overflow-wrap:break-word;min-width:min-content}
+.pay-widget-copy strong{font-size:min(52px,13vw)}
+@media(min-width:900px){.pay-widget-copy strong{font-size:44px}}
+@media(max-width:480px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat strong{font-size:22px}
+  .featured-copy h1{font-size:clamp(32px,10.5vw,42px)}
+  .results .net{font-size:36px}
+  .big{overflow-wrap:break-word;max-width:100%;font-size:clamp(28px,9vw,44px)}
+}
+</style>
 </head><body>
 <aside class="sidebar" aria-label="Site">
 <a class="side-logo" href="../"><svg viewBox="0 0 36 26" aria-hidden="true"><path d="M2 24 L18 4 L34 24" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/><path d="M11 24 L18 15 L25 24" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/></svg>HRToolsHub</a>
