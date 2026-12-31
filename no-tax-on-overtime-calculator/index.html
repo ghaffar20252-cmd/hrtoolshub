@@ -244,6 +244,15 @@ input,select,textarea{max-width:100%}
   .results .net{font-size:36px}
   .big{overflow-wrap:break-word;max-width:100%;font-size:clamp(28px,9vw,44px)}
 }
+
+/* audit round 4: no mid-word breaks */
+.breakdown span,.bar-row span,.bar-row strong{overflow-wrap:break-word;min-width:min-content}
+.bar-row{grid-template-columns:minmax(92px,max-content) minmax(40px,1fr) minmax(84px,max-content)}
+@media(max-width:480px){
+  .big{font-size:min(44px,9.4vw)!important}
+  .pay-widget-copy strong{font-size:min(44px,11vw)}
+}
+@media(min-width:900px){.pay-widget-copy strong{font-size:40px}}
 </style>
 </head><body>
 <aside class="sidebar" aria-label="Site">

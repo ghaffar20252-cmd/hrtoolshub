@@ -31,6 +31,15 @@ input,select,textarea{max-width:100%}
   .results .net{font-size:36px}
   .big{overflow-wrap:break-word;max-width:100%;font-size:clamp(28px,9vw,44px)}
 }
+
+/* audit round 4: no mid-word breaks */
+.breakdown span,.bar-row span,.bar-row strong{overflow-wrap:break-word;min-width:min-content}
+.bar-row{grid-template-columns:minmax(92px,max-content) minmax(40px,1fr) minmax(84px,max-content)}
+@media(max-width:480px){
+  .big{font-size:min(44px,9.4vw)!important}
+  .pay-widget-copy strong{font-size:min(44px,11vw)}
+}
+@media(min-width:900px){.pay-widget-copy strong{font-size:40px}}
 </style>
 </head><body><main><p><a href="/">HRToolsHub</a></p><h1>Contact HRToolsHub</h1><p>By the HRToolsHub team. Figures on this site are checked against named official sources.</p><p>Found a number that looks wrong, or a guide that needs a correction? We want to know. Send a message with the form below and include the page name and the figure you checked. Please do not send passwords, payroll records, or other sensitive personal information.</p>
 <section aria-labelledby="send-message" style="background:#fff;border:1px solid #e7ddcd;border-radius:24px;padding:32px;margin:32px 0;box-shadow:0 18px 45px rgba(11,42,91,.08)">

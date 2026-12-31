@@ -241,6 +241,15 @@ input,select,textarea{max-width:100%}
   .results .net{font-size:36px}
   .big{overflow-wrap:break-word;max-width:100%;font-size:clamp(28px,9vw,44px)}
 }
+
+/* audit round 4: no mid-word breaks */
+.breakdown span,.bar-row span,.bar-row strong{overflow-wrap:break-word;min-width:min-content}
+.bar-row{grid-template-columns:minmax(92px,max-content) minmax(40px,1fr) minmax(84px,max-content)}
+@media(max-width:480px){
+  .big{font-size:min(44px,9.4vw)!important}
+  .pay-widget-copy strong{font-size:min(44px,11vw)}
+}
+@media(min-width:900px){.pay-widget-copy strong{font-size:40px}}
 </style>
 </head><body>
 <aside class="sidebar" aria-label="Site">
@@ -519,10 +528,11 @@ const gross=r2(reg*rate+ot*rate*1.5);
 const fica=r2(gross*0.0765);
 const net=r2(gross-fed-state-fica-other);
 if(net<0)errors.push(name+': withholdings and deductions are more than gross pay, so net pay is below $0.');
-row.querySelector('.o-gross').textContent=fmt(gross);
-row.querySelector('.o-fica').textContent=fmt(fica);
-row.querySelector('.o-net').textContent=fmt(net);
-row.querySelector('.o-ytd').textContent=fmt(r2(prior+gross));
+const rowBad=!(reg>=0&&reg<=400)||!(ot>=0&&ot<=400)||!(rate>=0)||!(fed>=0&&state>=0&&other>=0&&prior>=0)||net<0;
+row.querySelector('.o-gross').textContent=rowBad?'n/a':fmt(gross);
+row.querySelector('.o-fica').textContent=rowBad?'n/a':fmt(fica);
+row.querySelector('.o-net').textContent=rowBad?'n/a':fmt(net);
+row.querySelector('.o-ytd').textContent=rowBad?'n/a':fmt(r2(prior+gross));
 T.reg+=reg;T.ot+=ot;T.gross+=gross;T.fed+=fed;T.state+=state;T.fica+=fica;T.other+=other;T.net+=net;T.ytd+=prior+gross;
 });
 const err=document.getElementById('reg-error');

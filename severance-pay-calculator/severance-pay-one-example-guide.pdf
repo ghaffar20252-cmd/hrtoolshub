@@ -6,59 +6,55 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
 endobj
 4 0 obj
-<< /Length 2268 >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1626 >>
 stream
-BT
-1 0 0 1 56 780 Tm /F2 16 Tf (Severance Pay Calculator: One Worked Example) Tj
-1 0 0 1 56 755 Tm /F1 10 Tf (HRToolsHub team - figures checked 31 December 2026) Tj
-1 0 0 1 56 736 Tm /F1 10 Tf () Tj
-1 0 0 1 56 717 Tm /F2 12 Tf (Example: $75,000 annual salary, 5 years of service) Tj
-1 0 0 1 56 696 Tm /F1 11 Tf (Step 1: Weekly pay = $75,000 / 52 = $1,442.31) Tj
-1 0 0 1 56 676 Tm /F1 11 Tf (Step 2: Total weeks = years x weeks per year) Tj
-1 0 0 1 56 656 Tm /F1 11 Tf (Step 3: Gross severance = weekly pay x total weeks) Tj
-1 0 0 1 56 636 Tm /F1 10 Tf () Tj
-1 0 0 1 56 617 Tm /F1 11 Tf (Low scenario, 1 week per year: 5 weeks x $1,442.31 = $7,211.54 \(about $7,212\)) Tj
-1 0 0 1 56 597 Tm /F1 11 Tf (Typical scenario, 2 weeks per year: 10 weeks x $1,442.31 = $14,423.08) Tj
-1 0 0 1 56 577 Tm /F1 11 Tf (High scenario, 3 weeks per year: 15 weeks x $1,442.31 = $21,634.62) Tj
-1 0 0 1 56 557 Tm /F1 10 Tf () Tj
-1 0 0 1 56 538 Tm /F2 12 Tf (Withholding check on the low scenario) Tj
-1 0 0 1 56 517 Tm /F1 11 Tf (Federal withholding estimate at 22%: $7,211.54 x 0.22 = $1,586.54) Tj
-1 0 0 1 56 497 Tm /F1 11 Tf (Social Security and Medicare estimate at 7.65%: $551.68) Tj
-1 0 0 1 56 477 Tm /F1 11 Tf (After withholding estimate: $7,211.54 - $1,586.54 - $551.68 = $5,073.32) Tj
-1 0 0 1 56 457 Tm /F1 10 Tf (This is a withholding estimate, not final tax. State tax is not included.) Tj
-1 0 0 1 56 438 Tm /F1 10 Tf () Tj
-1 0 0 1 56 419 Tm /F2 12 Tf (Rules to remember) Tj
-1 0 0 1 56 398 Tm /F1 10 Tf (No federal law requires private employers to pay severance \(US Department of Labor\).) Tj
-1 0 0 1 56 379 Tm /F1 10 Tf (Federal employees: 1 week per year for first 10 years, 2 weeks after, age) Tj
-1 0 0 1 56 360 Tm /F1 10 Tf (adjustment over 40, capped at 52 weeks \(Office of Personnel Management\).) Tj
-1 0 0 1 56 341 Tm /F1 10 Tf (Severance is taxed as wages. Supplemental withholding is 22%, and 37% on) Tj
-1 0 0 1 56 322 Tm /F1 10 Tf (supplemental wages over $1 million in the year \(IRS Publication 15, 2026\).) Tj
-1 0 0 1 56 303 Tm /F1 10 Tf () Tj
-1 0 0 1 56 284 Tm /F1 10 Tf (Estimates only, not legal, tax or payroll advice. Check your contract,) Tj
-1 0 0 1 56 265 Tm /F1 10 Tf (plan and state rules. Full calculator: hrtoolshub.com/severance-pay-calculator/) Tj
+BT /F1 13 Tf 56 736 Td 17 TL
+(Severance Pay Calculator: One Worked Example) Tj /F1 11 Tf
+T* (HRToolsHub team - figures checked 31 December 2026) Tj
+T* () Tj
+T* (Example: $75,000 annual salary, 5 years of service) Tj
+T* (Step 1: Weekly pay = $75,000 / 52 = $1,442.31) Tj
+T* (Step 2: Total weeks = years x weeks per year) Tj
+T* (Step 3: Gross severance = weekly pay x total weeks) Tj
+T* () Tj
+T* (Low scenario, 1 week per year: 5 weeks x $1,442.31 = $7,211.54 \(about $7,212\)) Tj
+T* (Typical scenario, 2 weeks per year: 10 weeks x $1,442.31 = $14,423.08) Tj
+T* (High scenario, 3 weeks per year: 15 weeks x $1,442.31 = $21,634.62) Tj
+T* () Tj
+T* (Withholding check on the low scenario) Tj
+T* (Federal withholding estimate at 22%: $7,211.54 x 0.22 = $1,586.54) Tj
+T* (Social Security and Medicare estimate at 7.65%: $551.68) Tj
+T* (After withholding estimate: $7,211.54 - $1,586.54 - $551.68 = $5,073.32) Tj
+T* (This is a withholding estimate, not final tax. State tax is not included.) Tj
+T* () Tj
+T* (Rules to remember) Tj
+T* (No federal law requires private employers to pay severance \(US Department of Labor\).) Tj
+T* (Federal employees: 1 week per year for first 10 years, 2 weeks after, age) Tj
+T* (adjustment over 40, capped at 52 weeks \(Office of Personnel Management\).) Tj
+T* (Severance is taxed as wages. Supplemental withholding is 22%, and 37% on) Tj
+T* (supplemental wages over $1 million in the year \(IRS Publication 15, 2027\).) Tj
+T* () Tj
+T* (Estimates only, not legal, tax or payroll advice. Check your contract,) Tj
+T* (plan and state rules. Full calculator: hrtoolshub.com/severance-pay-calculator/) Tj
 ET
 endstream
 endobj
-5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
-endobj
-6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
-endobj
 xref
-0 7
+0 6
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000251 00000 n 
-0000002571 00000 n 
-0000002641 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<< /Size 6 /Root 1 0 R >>
 startxref
-2716
+1989
 %%EOF
